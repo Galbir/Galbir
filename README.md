@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-5be2d2-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-5be2d2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Q6vVLxQ6gl6NFMQka3Q9X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-5be2d2-dark.svg"><img alt="BADDER · Angrybaby" src="assets/track-0-5be2d2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Q6vVLxQ6gl6NFMQka3Q9X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-5be2d2-dark.svg"><img alt="BADDER · Angrybaby" src="assets/track-1-5be2d2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0r1XJKU4JtydCYO5SAF5vb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-5be2d2-dark.svg"><img alt="Keep You · Distant Matter, Transviolet" src="assets/track-2-5be2d2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7zV1nVIqzSvoRKfdRdN853"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-5be2d2-dark.svg"><img alt="MEMORY · Alex LeMirage, Fi Sullivan" src="assets/track-3-5be2d2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7cVAv9b6kxgCWsNkmwTV9p"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-5be2d2-dark.svg"><img alt="Driving Me Psycho · H:dn" src="assets/track-4-5be2d2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5AXIJEOBnZZAwuTVak0kZf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-5be2d2-dark.svg"><img alt="a part of · butter" src="assets/track-5-5be2d2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4Y1mAByDwHpo7S5XEAPGcz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-5be2d2-dark.svg"><img alt="Sabotage · Koastle, Talia Rose" src="assets/track-6-5be2d2-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d9cc47-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3bf4UV5w8QFjaADvEgxl3Y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d9cc47-dark.svg"><img alt="Old Friend · Elderbrook" src="assets/track-0-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0UGIjLMawW9ZLP7OJ8Bu9T"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d9cc47-dark.svg"><img alt="Stuck In My Heart · HVSH" src="assets/track-1-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5z6okaKaL8RpMxWrTbkKt3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d9cc47-dark.svg"><img alt="It Ain&#39;t Right · LIUFO, Kian O&#39;Gorman" src="assets/track-2-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6s7rKyTxVBC3LQze4TDNEZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d9cc47-dark.svg"><img alt="Andromeda · AKA AKA, Justin Credible" src="assets/track-3-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6FqGxJBWE3KOcpY7HodwiA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d9cc47-dark.svg"><img alt="Until We Die · WATEVA, Next to Neon" src="assets/track-4-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/51t4KpMubQMCQXV8T4lK3F"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d9cc47-dark.svg"><img alt="Self Love · BLOND:ISH" src="assets/track-5-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Q6vVLxQ6gl6NFMQka3Q9X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d9cc47-dark.svg"><img alt="BADDER · Angrybaby" src="assets/track-6-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 2,899 commits</summary>
+<summary><b>2026</b> · 2,901 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>November 2026 · 1,262 commits</summary>
+<summary>November 2026 · 1,264 commits</summary>
 <br>
 
 <picture>
