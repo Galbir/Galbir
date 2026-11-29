@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d9cc47-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3bf4UV5w8QFjaADvEgxl3Y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d9cc47-dark.svg"><img alt="Old Friend · Elderbrook" src="assets/track-0-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0UGIjLMawW9ZLP7OJ8Bu9T"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d9cc47-dark.svg"><img alt="Stuck In My Heart · HVSH" src="assets/track-1-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5z6okaKaL8RpMxWrTbkKt3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d9cc47-dark.svg"><img alt="It Ain&#39;t Right · LIUFO, Kian O&#39;Gorman" src="assets/track-2-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6s7rKyTxVBC3LQze4TDNEZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d9cc47-dark.svg"><img alt="Andromeda · AKA AKA, Justin Credible" src="assets/track-3-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6FqGxJBWE3KOcpY7HodwiA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d9cc47-dark.svg"><img alt="Until We Die · WATEVA, Next to Neon" src="assets/track-4-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/51t4KpMubQMCQXV8T4lK3F"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d9cc47-dark.svg"><img alt="Self Love · BLOND:ISH" src="assets/track-5-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Q6vVLxQ6gl6NFMQka3Q9X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d9cc47-dark.svg"><img alt="BADDER · Angrybaby" src="assets/track-6-d9cc47-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ba489c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ba489c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2Buieq5kZfpkXViGbaPtzm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ba489c-dark.svg"><img alt="Sweet &amp; Bitter · Kush Kush" src="assets/track-0-ba489c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3bf4UV5w8QFjaADvEgxl3Y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ba489c-dark.svg"><img alt="Old Friend · Elderbrook" src="assets/track-1-ba489c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0UGIjLMawW9ZLP7OJ8Bu9T"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ba489c-dark.svg"><img alt="Stuck In My Heart · HVSH" src="assets/track-2-ba489c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5z6okaKaL8RpMxWrTbkKt3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ba489c-dark.svg"><img alt="It Ain&#39;t Right · LIUFO, Kian O&#39;Gorman" src="assets/track-3-ba489c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6s7rKyTxVBC3LQze4TDNEZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ba489c-dark.svg"><img alt="Andromeda · AKA AKA, Justin Credible" src="assets/track-4-ba489c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6FqGxJBWE3KOcpY7HodwiA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ba489c-dark.svg"><img alt="Until We Die · WATEVA, Next to Neon" src="assets/track-5-ba489c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/51t4KpMubQMCQXV8T4lK3F"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ba489c-dark.svg"><img alt="Self Love · BLOND:ISH" src="assets/track-6-ba489c-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 2,907 commits</summary>
+<summary><b>2026</b> · 2,908 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>November 2026 · 1,270 commits</summary>
+<summary>November 2026 · 1,271 commits</summary>
 <br>
 
 <picture>
