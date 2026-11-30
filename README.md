@@ -70,13 +70,24 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 2,940 commits</summary>
+<summary><b>2026</b> · 2,942 commits</summary>
 <br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/period-2026-dark.svg">
   <img alt="2026" src="assets/period-2026-light.svg" width="100%">
 </picture>
+
+<details>
+<summary>December 2026 · 2 commits</summary>
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/period-2026-12-dark.svg">
+  <img alt="December 2026" src="assets/period-2026-12-light.svg" width="100%">
+</picture>
+
+</details>
 
 <details>
 <summary>November 2026 · 1,303 commits</summary>
