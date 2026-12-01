@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-7374f7-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-7374f7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5FRXoG9pNlLHtm5FtIUsUs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-7374f7-dark.svg"><img alt="Before It&#39;s All Gone · Jean Juan, Blinded Hearts" src="assets/track-0-7374f7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4Yofykr3pfx4t10HAI7Pj9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-7374f7-dark.svg"><img alt="DAYLIGHT · TELYKAST, One True God" src="assets/track-1-7374f7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/00Upm4pa1QzZiWyhKJc1bb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-7374f7-dark.svg"><img alt="Missing · LIUFO, GARRY B, SLORAX" src="assets/track-2-7374f7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1GQes2twg7y9M833mwqXb6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-7374f7-dark.svg"><img alt="Caught Up · WOXX" src="assets/track-3-7374f7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6ngn5Zu5tn3Bnkm27jK7TB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-7374f7-dark.svg"><img alt="Lovely Day (feat. The High) · Raaban, The High" src="assets/track-4-7374f7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3lyZ3wS81yeUx8V8ORjeeB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-7374f7-dark.svg"><img alt="Amnesia · WATEVA, Alia" src="assets/track-5-7374f7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3lyZ3wS81yeUx8V8ORjeeB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-7374f7-dark.svg"><img alt="Amnesia · WATEVA, Alia" src="assets/track-6-7374f7-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-7a4cf5-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-7a4cf5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3VnDqI4usrXZF2eTJIx2cs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-7a4cf5-dark.svg"><img alt="I Wanna Know You · PBH &amp; JACK" src="assets/track-0-7a4cf5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6NydsCI8SeWONQQURZ4NRW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-7a4cf5-dark.svg"><img alt="For Your Love · Khapter Two, Wallaby, SOUNDR" src="assets/track-1-7a4cf5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/50FgvkfShOwcm0QZ55GJgn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-7a4cf5-dark.svg"><img alt="Like the Plug · Basada, TITUS" src="assets/track-2-7a4cf5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1tbslOgn5wYeo5O43S5eod"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-7a4cf5-dark.svg"><img alt="Hate n&#39; Love · LIUFO" src="assets/track-3-7a4cf5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1qsexgIQui6hZ8tAGoEg4G"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-7a4cf5-dark.svg"><img alt="Black Gasoline [Provi Remix] · Mark Mendy, The Beamish Brothers, Provi" src="assets/track-4-7a4cf5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1AmIUj1xbXKSrWYpwBSM7m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-7a4cf5-dark.svg"><img alt="Everlasting Love - Back2Black Remix · Ben DJ, HIISAK, Back2Black" src="assets/track-5-7a4cf5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2anII3P3z1liigla0dKqrb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-7a4cf5-dark.svg"><img alt="Teenage Minds · Jubël" src="assets/track-6-7a4cf5-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 2,957 commits</summary>
+<summary><b>2026</b> · 2,977 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 17 commits</summary>
+<summary>December 2026 · 37 commits</summary>
 <br>
 
 <picture>
