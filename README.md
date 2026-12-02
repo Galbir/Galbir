@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e182de-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e182de-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2yYASbXnAV71CLbNY1HCWf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e182de-dark.svg"><img alt="The Bitter End · Placebo" src="assets/track-0-e182de-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5fiAcdpYAhZjl4tzTGrgQw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e182de-dark.svg"><img alt="Pioneer To The Falls · Interpol" src="assets/track-1-e182de-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/630CQp2prewTfH1UAvMgCA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e182de-dark.svg"><img alt="Big Freeze · Muse" src="assets/track-2-e182de-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6r9tjMWLv8fNdZKKTnqCEr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e182de-dark.svg"><img alt="Follow Me · Muse" src="assets/track-3-e182de-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6Vkn98iI3sfATzdacZ307z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e182de-dark.svg"><img alt="Song to Say Goodbye · Placebo" src="assets/track-4-e182de-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/15Trb1S2FDZSMLDzWfnlbg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e182de-dark.svg"><img alt="Promises · The Cranberries" src="assets/track-5-e182de-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0dMYPDqcI4ca4cjqlmp9mE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e182de-dark.svg"><img alt="The Dark Side · Muse" src="assets/track-6-e182de-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-4f6272-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-4f6272-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6y4ySPeb68KGoAi1dk130F"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-4f6272-dark.svg"><img alt="Oblivius · The Strokes" src="assets/track-0-4f6272-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4MR9iW77LJoPPDjwAYbIZZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-4f6272-dark.svg"><img alt="You Know My Name - From &quot;Casino Royale&quot; Soundtrack · Chris Cornell" src="assets/track-1-4f6272-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/52wkxz0pUQVw7LhrtJ9pWE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-4f6272-dark.svg"><img alt="Can&#39;t Deny My Love · Brandon Flowers" src="assets/track-2-4f6272-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1esX5rtwwssnsEQNQk0HGg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-4f6272-dark.svg"><img alt="Something Human · Muse" src="assets/track-3-4f6272-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6r9tjMWLv8fNdZKKTnqCEr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-4f6272-dark.svg"><img alt="Follow Me · Muse" src="assets/track-4-4f6272-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2yYASbXnAV71CLbNY1HCWf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-4f6272-dark.svg"><img alt="The Bitter End · Placebo" src="assets/track-5-4f6272-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5fiAcdpYAhZjl4tzTGrgQw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-4f6272-dark.svg"><img alt="Pioneer To The Falls · Interpol" src="assets/track-6-4f6272-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,031 commits</summary>
+<summary><b>2026</b> · 3,032 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 87 commits</summary>
+<summary>December 2026 · 88 commits</summary>
 <br>
 
 <picture>
