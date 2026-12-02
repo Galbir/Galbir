@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0f855c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0f855c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0z85gew8SrMCbKobMWvSCL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0f855c-dark.svg"><img alt="Raya - Slowed · Zericxxn" src="assets/track-0-0f855c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4w47YE9rjhmZUdtZjSCb82"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0f855c-dark.svg"><img alt="J&#39;me tire · GIMS" src="assets/track-1-0f855c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5UDv726vPnY2diGOkY1DkS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0f855c-dark.svg"><img alt="Where Have You Been (Orchestra) · Lune, mikeeysmind, Unjaps" src="assets/track-2-0f855c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1A6AH7Rq1x4mDCUF9HmJt9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0f855c-dark.svg"><img alt="CARRÉ OK · Soolking, GIMS" src="assets/track-3-0f855c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/054oMPfh3IRxGQMiwbHT47"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0f855c-dark.svg"><img alt="Headlights (feat. KIDDO) - Slowed Version · Alok, Alan Walker, KIDDO" src="assets/track-4-0f855c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5hphuBmK2LHrQvd6gfc0uX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0f855c-dark.svg"><img alt="Chubina - Slowed · East Duo" src="assets/track-5-0f855c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1K2RnVhm3eauKnA8PAcPu1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0f855c-dark.svg"><img alt="Heat Waves - Slowed · Glass Animals" src="assets/track-6-0f855c-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-54a815-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-54a815-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6xPfr99nsLrhed1BHJJoGw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-54a815-dark.svg"><img alt="Distance · Apashe, Geoffroy" src="assets/track-0-54a815-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/08E0TIudwefGjA27W4zrnf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-54a815-dark.svg"><img alt="Majesty · Apashe, Wasiu" src="assets/track-1-54a815-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/595d6FQZTXEOGZoSuPb9YI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-54a815-dark.svg"><img alt="Le pire · GIMS" src="assets/track-2-54a815-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6KGHsN5QI0qunsADx3e51i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-54a815-dark.svg"><img alt="C’est la vie · Khaled" src="assets/track-3-54a815-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1m0UFnuTktOkksvjbF9z0m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-54a815-dark.svg"><img alt="Ramenez la coupe à la maison · Vegedream" src="assets/track-4-54a815-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4yuOTsoisbFlrxMxikCVI0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-54a815-dark.svg"><img alt="Luminary - Sped Up · Joel Sunny" src="assets/track-5-54a815-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7wuBUScAozLxaN8TuWXHAF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-54a815-dark.svg"><img alt="PERFECT MATCH · NOISY NEIGHBOR" src="assets/track-6-54a815-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 2,992 commits</summary>
+<summary><b>2026</b> · 2,993 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 52 commits</summary>
+<summary>December 2026 · 53 commits</summary>
 <br>
 
 <picture>
