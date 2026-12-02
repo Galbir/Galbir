@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-76bc47-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-76bc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/00TFDHSe7s8cWm5CzDY8UP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-76bc47-dark.svg"><img alt="Extreme Ways · Moby" src="assets/track-0-76bc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2qkmPUG7ARsRwhVICQVwQS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-76bc47-dark.svg"><img alt="Mercy · Muse" src="assets/track-1-76bc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7DzQAoFm8oJIZjXXif6mcn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-76bc47-dark.svg"><img alt="Do It, Try It · M83" src="assets/track-2-76bc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7kzKAuUzOITUauHAhoMoxA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-76bc47-dark.svg"><img alt="Last Nite · The Strokes" src="assets/track-3-76bc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1Thv8uCYzyOFC7PME9J936"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-76bc47-dark.svg"><img alt="The Island, Pt. I (Dawn) · Pendulum" src="assets/track-4-76bc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1AijhtpjC8wpmgjrdZehCz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-76bc47-dark.svg"><img alt="TIME FOR A CHANGE · Elephanz" src="assets/track-5-76bc47-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/46BsREwF4DDHJZcI3KOQRj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-76bc47-dark.svg"><img alt="I Had This Thing · Röyksopp, Jamie Irrepressible" src="assets/track-6-76bc47-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-9faef3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-9faef3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2sgBTNHz9ckmqj3rx3ez4M"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-9faef3-dark.svg"><img alt="Ruby · Kaiser Chiefs" src="assets/track-0-9faef3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1C2QJNTmsTxCDBuIgai8QV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-9faef3-dark.svg"><img alt="Resistance · Muse" src="assets/track-1-9faef3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6btlSd2RiI8TnHXOYkCs4L"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-9faef3-dark.svg"><img alt="Running to the Sea · Röyksopp, Susanne Sundfør" src="assets/track-2-9faef3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5o126gjHW5VqsPQb7Rf2IM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-9faef3-dark.svg"><img alt="Instant Crush (feat. Julian Casablancas) · Daft Punk, Julian Casablancas" src="assets/track-3-9faef3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3T1CEAG5ukgdqGvQuXWzqI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-9faef3-dark.svg"><img alt="Odd Look · Kavinsky" src="assets/track-4-9faef3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1oLMC3cBot39A4Kv4tHFf9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-9faef3-dark.svg"><img alt="Cough Syrup - 2020 Remaster · Young the Giant" src="assets/track-5-9faef3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6MpRH2AODF7OM2Md1zzaEV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-9faef3-dark.svg"><img alt="Daybreak · OVERWERK" src="assets/track-6-9faef3-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,009 commits</summary>
+<summary><b>2026</b> · 3,018 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 65 commits</summary>
+<summary>December 2026 · 74 commits</summary>
 <br>
 
 <picture>
