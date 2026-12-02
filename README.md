@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-00a66f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-00a66f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3sI0ekqQTE7NxdZhNFqF93"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-00a66f-dark.svg"><img alt="DAMN · JOYRYDE, Freddie Gibbs" src="assets/track-0-00a66f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4enNLfTLeyZLYtjfXzqYSZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-00a66f-dark.svg"><img alt="Day Dream · Apashe, SPLITBREED" src="assets/track-1-00a66f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/65ES1qwOB577ZnTkizMXJJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-00a66f-dark.svg"><img alt="HUMBLE. - SKRILLEX REMIX · Skrillex, Kendrick Lamar" src="assets/track-2-00a66f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/097ivRfD5gBHjqhwEMifOT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-00a66f-dark.svg"><img alt="Core · RL Grime" src="assets/track-3-00a66f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0T64SYe5jQTQq57E6d94N3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-00a66f-dark.svg"><img alt="Spaceman - Carnage Festival Trap Remix · Hardwell, Carnage" src="assets/track-4-00a66f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3iMgqf7gCjBhRdBrLm5WbM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-00a66f-dark.svg"><img alt="Sleep · One True God" src="assets/track-5-00a66f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1k3vKZLu3aaH7fjjIKt1MB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-00a66f-dark.svg"><img alt="Golden · Nonsens, Snavs" src="assets/track-6-00a66f-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-badcee-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-badcee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5WSL7UTa38jMWoBzObD4BD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-badcee-dark.svg"><img alt="I Can&#39;t Stop · Flux Pavilion" src="assets/track-0-badcee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1q3qh7hEJrPmPH7uOteYSr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-badcee-dark.svg"><img alt="No Fun · Armin van Buuren, The Stickmen Project" src="assets/track-1-badcee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3kX6cdhy9XQBPL81GvEt0Q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-badcee-dark.svg"><img alt="Sail - Unlimited Gravity Remix · AWOLNATION, Unlimited Gravity" src="assets/track-2-badcee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6oZ1jpQQGji8A0AwYAI3ZY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-badcee-dark.svg"><img alt="Lord &amp; Master - Gentlemens Club Remix · Apashe, Gentlemens Club" src="assets/track-3-badcee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4yFDKWjteK9IajPbLqizXh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-badcee-dark.svg"><img alt="Gomd · Sickick" src="assets/track-4-badcee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3qPXWPkEZgUhUgPifbE99z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-badcee-dark.svg"><img alt="WOW · Tiësto" src="assets/track-5-badcee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/75nFPm2wSIrNamc3Zs5psa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-badcee-dark.svg"><img alt="Bricks · Dr. Fresch" src="assets/track-6-badcee-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 2,995 commits</summary>
+<summary><b>2026</b> · 2,996 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 55 commits</summary>
+<summary>December 2026 · 56 commits</summary>
 <br>
 
 <picture>
