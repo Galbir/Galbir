@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-9faef3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-9faef3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2sgBTNHz9ckmqj3rx3ez4M"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-9faef3-dark.svg"><img alt="Ruby · Kaiser Chiefs" src="assets/track-0-9faef3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1C2QJNTmsTxCDBuIgai8QV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-9faef3-dark.svg"><img alt="Resistance · Muse" src="assets/track-1-9faef3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6btlSd2RiI8TnHXOYkCs4L"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-9faef3-dark.svg"><img alt="Running to the Sea · Röyksopp, Susanne Sundfør" src="assets/track-2-9faef3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5o126gjHW5VqsPQb7Rf2IM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-9faef3-dark.svg"><img alt="Instant Crush (feat. Julian Casablancas) · Daft Punk, Julian Casablancas" src="assets/track-3-9faef3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3T1CEAG5ukgdqGvQuXWzqI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-9faef3-dark.svg"><img alt="Odd Look · Kavinsky" src="assets/track-4-9faef3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1oLMC3cBot39A4Kv4tHFf9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-9faef3-dark.svg"><img alt="Cough Syrup - 2020 Remaster · Young the Giant" src="assets/track-5-9faef3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6MpRH2AODF7OM2Md1zzaEV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-9faef3-dark.svg"><img alt="Daybreak · OVERWERK" src="assets/track-6-9faef3-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0e3852-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0e3852-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2daZovie6pc2ZK7StayD1K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0e3852-dark.svg"><img alt="Dead Inside · Muse" src="assets/track-0-0e3852-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7FfdpPDQtO0gn1Kt3oSZ8H"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0e3852-dark.svg"><img alt="Just Say Yes · Snow Patrol" src="assets/track-1-0e3852-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4Wvr1YaxNsCujq77dKujys"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0e3852-dark.svg"><img alt="Believe · The Bravery" src="assets/track-2-0e3852-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4juzduULFJiZVIcrC1tkxE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0e3852-dark.svg"><img alt="Banquet · Bloc Party" src="assets/track-3-0e3852-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7w0FV6ViNDZFy9Mu90sQzl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0e3852-dark.svg"><img alt="Intro · M83" src="assets/track-4-0e3852-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6lbSAmO1adMTCdcZlCf44e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0e3852-dark.svg"><img alt="Panic Switch · Silversun Pickups" src="assets/track-5-0e3852-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2sgBTNHz9ckmqj3rx3ez4M"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0e3852-dark.svg"><img alt="Ruby · Kaiser Chiefs" src="assets/track-6-0e3852-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,018 commits</summary>
+<summary><b>2026</b> · 3,026 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 74 commits</summary>
+<summary>December 2026 · 82 commits</summary>
 <br>
 
 <picture>
