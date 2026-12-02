@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-badcee-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-badcee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5WSL7UTa38jMWoBzObD4BD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-badcee-dark.svg"><img alt="I Can&#39;t Stop · Flux Pavilion" src="assets/track-0-badcee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1q3qh7hEJrPmPH7uOteYSr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-badcee-dark.svg"><img alt="No Fun · Armin van Buuren, The Stickmen Project" src="assets/track-1-badcee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3kX6cdhy9XQBPL81GvEt0Q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-badcee-dark.svg"><img alt="Sail - Unlimited Gravity Remix · AWOLNATION, Unlimited Gravity" src="assets/track-2-badcee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6oZ1jpQQGji8A0AwYAI3ZY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-badcee-dark.svg"><img alt="Lord &amp; Master - Gentlemens Club Remix · Apashe, Gentlemens Club" src="assets/track-3-badcee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4yFDKWjteK9IajPbLqizXh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-badcee-dark.svg"><img alt="Gomd · Sickick" src="assets/track-4-badcee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3qPXWPkEZgUhUgPifbE99z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-badcee-dark.svg"><img alt="WOW · Tiësto" src="assets/track-5-badcee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/75nFPm2wSIrNamc3Zs5psa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-badcee-dark.svg"><img alt="Bricks · Dr. Fresch" src="assets/track-6-badcee-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-da544c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-da544c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4UrmmXStaqiT5sSC7QO6HK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-da544c-dark.svg"><img alt="Called Out In The Dark · Snow Patrol" src="assets/track-0-da544c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5lRzWDEe7UuedU2QPsFg0K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-da544c-dark.svg"><img alt="The Funeral · Band of Horses" src="assets/track-1-da544c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0It6VJoMAare1zdV2wxqZq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-da544c-dark.svg"><img alt="Undisclosed Desires · Muse" src="assets/track-2-da544c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6r9tjMWLv8fNdZKKTnqCEr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-da544c-dark.svg"><img alt="Follow Me · Muse" src="assets/track-3-da544c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6r9tjMWLv8fNdZKKTnqCEr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-da544c-dark.svg"><img alt="Follow Me · Muse" src="assets/track-4-da544c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2bCjaF7cRm53Wdq9RtkYJu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-da544c-dark.svg"><img alt="Neck And Neck - DNMO Remix · Zeds Dead, Dragonette, DNMO" src="assets/track-5-da544c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5WSL7UTa38jMWoBzObD4BD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-da544c-dark.svg"><img alt="I Can&#39;t Stop · Flux Pavilion" src="assets/track-6-da544c-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 2,996 commits</summary>
+<summary><b>2026</b> · 3,008 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 56 commits</summary>
+<summary>December 2026 · 64 commits</summary>
 <br>
 
 <picture>
@@ -90,7 +90,7 @@
 </details>
 
 <details>
-<summary>November 2026 · 1,303 commits</summary>
+<summary>November 2026 · 1,307 commits</summary>
 <br>
 
 <picture>
