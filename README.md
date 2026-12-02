@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1de534-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1de534-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/100pCH9jeWJKKyK2sYtasx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1de534-dark.svg"><img alt="Feeling Good - Bassnectar Remix · Nina Simone, Bassnectar" src="assets/track-0-1de534-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3qL63QvSTHvC4Uw8eEhz4z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1de534-dark.svg"><img alt="Supersonic (my existence) · Skrillex, Noisia, josh pan, Dylan Brady" src="assets/track-1-1de534-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6t0sQM20nfzukV8mzsFEWe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1de534-dark.svg"><img alt="Armageddon · Dr. Fresch" src="assets/track-2-1de534-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3jMeoTAxDrZfkVxMmWcWCg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1de534-dark.svg"><img alt="Light of Mine · WHIPPED CREAM, Jimorrow" src="assets/track-3-1de534-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3QdYdYTLk3fL3f9CJ4ZS59"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1de534-dark.svg"><img alt="Good News · Apashe" src="assets/track-4-1de534-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4obMuJXFa9APNiFtlQHFBh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1de534-dark.svg"><img alt="Tokyo · Dwin, Kush Kush" src="assets/track-5-1de534-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2IFUmKpBpgGxlPfBqprkmO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1de534-dark.svg"><img alt="Fresh Outta Japan · Yasko" src="assets/track-6-1de534-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c770dc-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c770dc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4lA4BffpqWGKF05R3j5zX4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c770dc-dark.svg"><img alt="No Introduction · Dr. Fresch" src="assets/track-0-c770dc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/09HjLlsBh3iqLEkOgH4Ac4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c770dc-dark.svg"><img alt="ON FIRE · JOYRYDE" src="assets/track-1-c770dc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2hOI8ROmKpjTIOQk1E4fmr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c770dc-dark.svg"><img alt="Vans - King Kavalier Remix · Arrested Youth, King Kavalier" src="assets/track-2-c770dc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1cEDPbmrlhoVK1h6BLwBYS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c770dc-dark.svg"><img alt="Loyal · ODESZA" src="assets/track-3-c770dc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5kMnvqShqC4CpCHbGKReId"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c770dc-dark.svg"><img alt="Leave Me Now · Devault" src="assets/track-4-c770dc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7uaSDIL9QzabF2Je0FyDZ7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c770dc-dark.svg"><img alt="Lacrimosa · Apashe" src="assets/track-5-c770dc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2M4gBVSuTLI1GIcM9vL6DH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c770dc-dark.svg"><img alt="Move Slow · One True God" src="assets/track-6-c770dc-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 2,994 commits</summary>
+<summary><b>2026</b> · 2,995 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 54 commits</summary>
+<summary>December 2026 · 55 commits</summary>
 <br>
 
 <picture>
