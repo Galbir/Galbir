@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-48bd61-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-48bd61-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0NNCkIadCP6VnV7LeGL1zx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-48bd61-dark.svg"><img alt="Natural Blues · Moby" src="assets/track-0-48bd61-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1xEYyOuRmhcjEDfmf3faG2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-48bd61-dark.svg"><img alt="Just Need Your Love · Hyphen Hyphen" src="assets/track-1-48bd61-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6tpl3yuDnYHAHb6dY60p5O"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-48bd61-dark.svg"><img alt="Compliance · Muse" src="assets/track-2-48bd61-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/18mNRyfNGQvVfwTJo27sNR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-48bd61-dark.svg"><img alt="Go! · M83, MAI LAN" src="assets/track-3-48bd61-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7i9763l5SSfOnqZ35VOcfy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-48bd61-dark.svg"><img alt="Heavydirtysoul · Twenty One Pilots" src="assets/track-4-48bd61-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4yffABDkB5A9flvr9vQFck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-48bd61-dark.svg"><img alt="Howlin&#39; for You · The Black Keys" src="assets/track-5-48bd61-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5FZxsHWIvUsmSK1IAvm2pp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-48bd61-dark.svg"><img alt="Best of You · Foo Fighters" src="assets/track-6-48bd61-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e182de-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e182de-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2yYASbXnAV71CLbNY1HCWf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e182de-dark.svg"><img alt="The Bitter End · Placebo" src="assets/track-0-e182de-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5fiAcdpYAhZjl4tzTGrgQw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e182de-dark.svg"><img alt="Pioneer To The Falls · Interpol" src="assets/track-1-e182de-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/630CQp2prewTfH1UAvMgCA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e182de-dark.svg"><img alt="Big Freeze · Muse" src="assets/track-2-e182de-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6r9tjMWLv8fNdZKKTnqCEr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e182de-dark.svg"><img alt="Follow Me · Muse" src="assets/track-3-e182de-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6Vkn98iI3sfATzdacZ307z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e182de-dark.svg"><img alt="Song to Say Goodbye · Placebo" src="assets/track-4-e182de-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/15Trb1S2FDZSMLDzWfnlbg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e182de-dark.svg"><img alt="Promises · The Cranberries" src="assets/track-5-e182de-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0dMYPDqcI4ca4cjqlmp9mE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e182de-dark.svg"><img alt="The Dark Side · Muse" src="assets/track-6-e182de-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,030 commits</summary>
+<summary><b>2026</b> · 3,031 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 86 commits</summary>
+<summary>December 2026 · 87 commits</summary>
 <br>
 
 <picture>
