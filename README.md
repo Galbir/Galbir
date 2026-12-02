@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0e3852-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0e3852-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2daZovie6pc2ZK7StayD1K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0e3852-dark.svg"><img alt="Dead Inside · Muse" src="assets/track-0-0e3852-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7FfdpPDQtO0gn1Kt3oSZ8H"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0e3852-dark.svg"><img alt="Just Say Yes · Snow Patrol" src="assets/track-1-0e3852-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4Wvr1YaxNsCujq77dKujys"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0e3852-dark.svg"><img alt="Believe · The Bravery" src="assets/track-2-0e3852-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4juzduULFJiZVIcrC1tkxE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0e3852-dark.svg"><img alt="Banquet · Bloc Party" src="assets/track-3-0e3852-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7w0FV6ViNDZFy9Mu90sQzl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0e3852-dark.svg"><img alt="Intro · M83" src="assets/track-4-0e3852-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6lbSAmO1adMTCdcZlCf44e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0e3852-dark.svg"><img alt="Panic Switch · Silversun Pickups" src="assets/track-5-0e3852-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2sgBTNHz9ckmqj3rx3ez4M"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0e3852-dark.svg"><img alt="Ruby · Kaiser Chiefs" src="assets/track-6-0e3852-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-36ff2a-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-36ff2a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6vi4I2vZkN5mDePmVSSVTq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-36ff2a-dark.svg"><img alt="Reunion · M83" src="assets/track-0-36ff2a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/32PIQZMbLl1p4DE9r9cW9l"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-36ff2a-dark.svg"><img alt="U-Turn (Lili) · AaRON" src="assets/track-1-36ff2a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6OQWPkRPWVMzTQsHOjIZVD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-36ff2a-dark.svg"><img alt="Lonely Boy - 2021 Remaster · The Black Keys" src="assets/track-2-36ff2a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0iWATsBQSmo5ATsPhs7ZhZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-36ff2a-dark.svg"><img alt="Chronicles of a Fallen Love · The Bloody Beetroots, Greta Svabo Bech" src="assets/track-3-36ff2a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6suRRwX61xSMfU7wJuCVdy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-36ff2a-dark.svg"><img alt="For Reasons Unknown · The Killers" src="assets/track-4-36ff2a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1H1d4dr7Hk5Rrd8Tb5y5yr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-36ff2a-dark.svg"><img alt="One More Time / Aerodynamic · Daft Punk" src="assets/track-5-36ff2a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7x8dCjCr0x6x2lXKujYD34"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-36ff2a-dark.svg"><img alt="The Pretender · Foo Fighters" src="assets/track-6-36ff2a-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,026 commits</summary>
+<summary><b>2026</b> · 3,029 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 82 commits</summary>
+<summary>December 2026 · 85 commits</summary>
 <br>
 
 <picture>
