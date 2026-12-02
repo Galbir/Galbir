@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-54a815-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-54a815-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6xPfr99nsLrhed1BHJJoGw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-54a815-dark.svg"><img alt="Distance · Apashe, Geoffroy" src="assets/track-0-54a815-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/08E0TIudwefGjA27W4zrnf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-54a815-dark.svg"><img alt="Majesty · Apashe, Wasiu" src="assets/track-1-54a815-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/595d6FQZTXEOGZoSuPb9YI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-54a815-dark.svg"><img alt="Le pire · GIMS" src="assets/track-2-54a815-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6KGHsN5QI0qunsADx3e51i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-54a815-dark.svg"><img alt="C’est la vie · Khaled" src="assets/track-3-54a815-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1m0UFnuTktOkksvjbF9z0m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-54a815-dark.svg"><img alt="Ramenez la coupe à la maison · Vegedream" src="assets/track-4-54a815-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4yuOTsoisbFlrxMxikCVI0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-54a815-dark.svg"><img alt="Luminary - Sped Up · Joel Sunny" src="assets/track-5-54a815-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7wuBUScAozLxaN8TuWXHAF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-54a815-dark.svg"><img alt="PERFECT MATCH · NOISY NEIGHBOR" src="assets/track-6-54a815-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-4a4e4c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-4a4e4c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1YthPGOHHO7274ySzUKzmi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-4a4e4c-dark.svg"><img alt="METANÖIA · Shöckface" src="assets/track-0-4a4e4c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5nafRIDshs3RwVO0sxxgac"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-4a4e4c-dark.svg"><img alt="Dies Irae feat. Black Prez · Apashe, Black Prez" src="assets/track-1-4a4e4c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5SXmji0iHvrjanTEWOgs02"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-4a4e4c-dark.svg"><img alt="WE&#39;RE BACK · Marten Hørger, Neon Steve" src="assets/track-2-4a4e4c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4s9cXCsUMO1n670Tw8Bp4r"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-4a4e4c-dark.svg"><img alt="Kung Fu · Dr. Fresch, BIJOU" src="assets/track-3-4a4e4c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/12tqBVgDHj9Rue21Hedhyg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-4a4e4c-dark.svg"><img alt="Take It Easy - Matstubs Remix · Jetta, Matstubs" src="assets/track-4-4a4e4c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0kD586ste6xyDRqUYhVlCh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-4a4e4c-dark.svg"><img alt="Savage (feat. Flux Pavilion &amp; MAX) · Whethan, Flux Pavilion, MAX" src="assets/track-5-4a4e4c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2XjPFBHDIKXNRzB1QrEhpP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-4a4e4c-dark.svg"><img alt="Notorious · Malaa" src="assets/track-6-4a4e4c-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 2,993 commits</summary>
+<summary><b>2026</b> · 2,994 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 53 commits</summary>
+<summary>December 2026 · 54 commits</summary>
 <br>
 
 <picture>
