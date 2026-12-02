@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1a0bb8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1a0bb8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1yf97yL1ll8FYXC27c9VTw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1a0bb8-dark.svg"><img alt="Trees · Twenty One Pilots" src="assets/track-0-1a0bb8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/23a2YTwcOFgfA7wnhe8OgS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1a0bb8-dark.svg"><img alt="My Desire · Interpol" src="assets/track-1-1a0bb8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2aZ2Co4NeQRsqWcU930zHT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1a0bb8-dark.svg"><img alt="Shot At The Night · The Killers" src="assets/track-2-1a0bb8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7f0vVL3xi4i78Rv5Ptn2s1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1a0bb8-dark.svg"><img alt="Algorithm · Muse" src="assets/track-3-1a0bb8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5jcrFtjW9dscpbkFjjLmyH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1a0bb8-dark.svg"><img alt="Moonchild · M83" src="assets/track-4-1a0bb8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4yjKZ7rNGjYRmIjqXVJqGm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1a0bb8-dark.svg"><img alt="Beautiful James · Placebo" src="assets/track-5-1a0bb8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/33Hgpos7EfwgEQOLrF8U30"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1a0bb8-dark.svg"><img alt="Make This Go On Forever · Snow Patrol" src="assets/track-6-1a0bb8-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-cd5bcd-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-cd5bcd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4JzWZpuYvxpRUiLpnwL2dB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-cd5bcd-dark.svg"><img alt="Want Me · Distant Matter, Emilia Ali" src="assets/track-0-cd5bcd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5GtLnXuHpycCFt1Abe8L6u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-cd5bcd-dark.svg"><img alt="Today · Cathleen Kleinert" src="assets/track-1-cd5bcd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4Mtnu5HSe1ckA5XcvW9O9U"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-cd5bcd-dark.svg"><img alt="Spiders · MIND" src="assets/track-2-cd5bcd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7ADkaL9vcA3wZAgxZIGy7M"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-cd5bcd-dark.svg"><img alt="Push It · MIND" src="assets/track-3-cd5bcd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0gwmifwzIBArZYYwUNCuJb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-cd5bcd-dark.svg"><img alt="BLUE · Tiësto, Stevie Appleton" src="assets/track-4-cd5bcd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6FqGxJBWE3KOcpY7HodwiA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-cd5bcd-dark.svg"><img alt="Until We Die · WATEVA, Next to Neon" src="assets/track-5-cd5bcd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6r9tjMWLv8fNdZKKTnqCEr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-cd5bcd-dark.svg"><img alt="Follow Me · Muse" src="assets/track-6-cd5bcd-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,032 commits</summary>
+<summary><b>2026</b> · 3,033 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 88 commits</summary>
+<summary>December 2026 · 89 commits</summary>
 <br>
 
 <picture>
