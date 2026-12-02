@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-46e02a-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-46e02a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3hyCO6zcu3pLlKSwep4n2a"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-46e02a-dark.svg"><img alt="Formidable - Instrumental - Slowed · fedo DJ, ciaffa" src="assets/track-0-46e02a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/52Y5nYBQgqawttJxxtUv1e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-46e02a-dark.svg"><img alt="Insomnia - King Topher Remix · Daya, King Topher" src="assets/track-1-46e02a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1OomEBeqPPdUhBUhdAxoz6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-46e02a-dark.svg"><img alt="Just Stay · Mauve" src="assets/track-2-46e02a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4MfvSQJ6armAMZKLxKkCPu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-46e02a-dark.svg"><img alt="Make Ü Mine · Lucky Luke, Austuzhe" src="assets/track-3-46e02a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6FqGxJBWE3KOcpY7HodwiA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-46e02a-dark.svg"><img alt="Until We Die · WATEVA, Next to Neon" src="assets/track-4-46e02a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6FqGxJBWE3KOcpY7HodwiA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-46e02a-dark.svg"><img alt="Until We Die · WATEVA, Next to Neon" src="assets/track-5-46e02a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4DBUmEIkg9xeiH7TbyxK3o"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-46e02a-dark.svg"><img alt="Energy · Ship Wrek" src="assets/track-6-46e02a-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0f855c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0f855c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0z85gew8SrMCbKobMWvSCL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0f855c-dark.svg"><img alt="Raya - Slowed · Zericxxn" src="assets/track-0-0f855c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4w47YE9rjhmZUdtZjSCb82"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0f855c-dark.svg"><img alt="J&#39;me tire · GIMS" src="assets/track-1-0f855c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5UDv726vPnY2diGOkY1DkS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0f855c-dark.svg"><img alt="Where Have You Been (Orchestra) · Lune, mikeeysmind, Unjaps" src="assets/track-2-0f855c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1A6AH7Rq1x4mDCUF9HmJt9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0f855c-dark.svg"><img alt="CARRÉ OK · Soolking, GIMS" src="assets/track-3-0f855c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/054oMPfh3IRxGQMiwbHT47"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0f855c-dark.svg"><img alt="Headlights (feat. KIDDO) - Slowed Version · Alok, Alan Walker, KIDDO" src="assets/track-4-0f855c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5hphuBmK2LHrQvd6gfc0uX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0f855c-dark.svg"><img alt="Chubina - Slowed · East Duo" src="assets/track-5-0f855c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1K2RnVhm3eauKnA8PAcPu1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0f855c-dark.svg"><img alt="Heat Waves - Slowed · Glass Animals" src="assets/track-6-0f855c-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 2,991 commits</summary>
+<summary><b>2026</b> · 2,992 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 51 commits</summary>
+<summary>December 2026 · 52 commits</summary>
 <br>
 
 <picture>
