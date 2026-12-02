@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-da544c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-da544c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4UrmmXStaqiT5sSC7QO6HK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-da544c-dark.svg"><img alt="Called Out In The Dark · Snow Patrol" src="assets/track-0-da544c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5lRzWDEe7UuedU2QPsFg0K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-da544c-dark.svg"><img alt="The Funeral · Band of Horses" src="assets/track-1-da544c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0It6VJoMAare1zdV2wxqZq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-da544c-dark.svg"><img alt="Undisclosed Desires · Muse" src="assets/track-2-da544c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6r9tjMWLv8fNdZKKTnqCEr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-da544c-dark.svg"><img alt="Follow Me · Muse" src="assets/track-3-da544c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6r9tjMWLv8fNdZKKTnqCEr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-da544c-dark.svg"><img alt="Follow Me · Muse" src="assets/track-4-da544c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2bCjaF7cRm53Wdq9RtkYJu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-da544c-dark.svg"><img alt="Neck And Neck - DNMO Remix · Zeds Dead, Dragonette, DNMO" src="assets/track-5-da544c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5WSL7UTa38jMWoBzObD4BD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-da544c-dark.svg"><img alt="I Can&#39;t Stop · Flux Pavilion" src="assets/track-6-da544c-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-73c223-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-73c223-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2oaK4JLVnmRGIO9ytBE1bt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-73c223-dark.svg"><img alt="Dark Necessities · Red Hot Chili Peppers" src="assets/track-0-73c223-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0c4IEciLCDdXEhhKxj4ThA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-73c223-dark.svg"><img alt="Madness · Muse" src="assets/track-1-73c223-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4ozBdncjTFpDqzpREZ4LR4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-73c223-dark.svg"><img alt="My Body - 2020 Remaster · Young the Giant" src="assets/track-2-73c223-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2ql1CiQoNuMmawuAo9mjbN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-73c223-dark.svg"><img alt="We Cut the Night · AaRON" src="assets/track-3-73c223-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5cbpoIu3YjoOwbBDGUEp3P"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-73c223-dark.svg"><img alt="Car Radio · Twenty One Pilots" src="assets/track-4-73c223-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1tXtGZuPA0JWNgdzk9SFyr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-73c223-dark.svg"><img alt="I Can Change · Brandon Flowers" src="assets/track-5-73c223-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4UrmmXStaqiT5sSC7QO6HK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-73c223-dark.svg"><img alt="Called Out In The Dark · Snow Patrol" src="assets/track-6-73c223-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,008 commits</summary>
+<summary><b>2026</b> · 3,009 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 64 commits</summary>
+<summary>December 2026 · 65 commits</summary>
 <br>
 
 <picture>
