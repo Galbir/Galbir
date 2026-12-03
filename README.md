@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-8c3919-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-8c3919-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/37mG6IjvmVd0bKf83D7ZGt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-8c3919-dark.svg"><img alt="Burning · NOTION" src="assets/track-0-8c3919-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3flWoQdYrWyqUsHbURIJby"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-8c3919-dark.svg"><img alt="Stephanie - HNTR Remix · Cloonee, Young M.A, InntRaw, HNTR" src="assets/track-1-8c3919-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5buLYI7YltI7txEVdOn1tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-8c3919-dark.svg"><img alt="Heads Will Roll X Give It To Me · kayvid" src="assets/track-2-8c3919-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0iB5f04XdJ2tcfhoVkeLV8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-8c3919-dark.svg"><img alt="LET&#39;S GET FKD UP · Alok, Mondello&#39;G, CERES, Tribbs" src="assets/track-3-8c3919-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4sMR8fuTzbUyzB0asxifV0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-8c3919-dark.svg"><img alt="Desire · Ian Asher, Olly Alexander (Years &amp; Years)" src="assets/track-4-8c3919-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0gRb5QXeE8bXRRRR06R8SW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-8c3919-dark.svg"><img alt="Drunk Wishing · Distant Matter, Arden Jones" src="assets/track-5-8c3919-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4oDzkgu5WCmcdGmnxlq7wp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-8c3919-dark.svg"><img alt="Where Do You Want To Go · skywave" src="assets/track-6-8c3919-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-434a42-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-434a42-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2o4jEBE8I1hk3BGkzcBGJP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-434a42-dark.svg"><img alt="Say My Name - Extended Remix · Morgan Seatree, Florence + The Machine" src="assets/track-0-434a42-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0cw2yWwjKsfrXRV6d9veuc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-434a42-dark.svg"><img alt="Real Love · Retrowaves" src="assets/track-1-434a42-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7aHchxAlDSkmmoa57CR3U5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-434a42-dark.svg"><img alt="I GOT U · FUZION" src="assets/track-2-434a42-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1gJbFyxVnTF8RTGCLyQxCL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-434a42-dark.svg"><img alt="Million Voices - Radio Edit · Otto Knows" src="assets/track-3-434a42-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5oWfXmdrVX0AMwEdJ8iSBf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-434a42-dark.svg"><img alt="Who do u? · JACK MARLOW, Phantom Records" src="assets/track-4-434a42-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3zEtrCrypOOIWKEapaTpq5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-434a42-dark.svg"><img alt="Think About Us · Sonny Fodera, D.O.D, Poppy Baskcomb" src="assets/track-5-434a42-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/37mG6IjvmVd0bKf83D7ZGt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-434a42-dark.svg"><img alt="Burning · NOTION" src="assets/track-6-434a42-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,092 commits</summary>
+<summary><b>2026</b> · 3,094 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 148 commits</summary>
+<summary>December 2026 · 150 commits</summary>
 <br>
 
 <picture>
