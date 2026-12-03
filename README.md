@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-23c9c5-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5buLYI7YltI7txEVdOn1tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-23c9c5-dark.svg"><img alt="Heads Will Roll X Give It To Me · kayvid" src="assets/track-0-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7MiYLZvbCDXWyxSxBGXOlI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-23c9c5-dark.svg"><img alt="Glow · nimino" src="assets/track-1-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5KBPDjFPi8kQdnsiTR1Nmy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-23c9c5-dark.svg"><img alt="U Da One · Velmar, Misdemeanor" src="assets/track-2-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7yNQ5oPcuCC4wTqTcMRIrE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-23c9c5-dark.svg"><img alt="Running Around · Ely Oaks" src="assets/track-3-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6R6hTWiAgxHrZ9NmO8bK5W"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-23c9c5-dark.svg"><img alt="Free Bird · MOONLGHT" src="assets/track-4-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0UyD9yZibV9w7iLTHpgOBL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-23c9c5-dark.svg"><img alt="Pool - Eminara Remix · kiki wera, Eminara" src="assets/track-5-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4oDzkgu5WCmcdGmnxlq7wp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-23c9c5-dark.svg"><img alt="Where Do You Want To Go · skywave" src="assets/track-6-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-83d735-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-83d735-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/42F7AY5a40owYmUeq0QQTl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-83d735-dark.svg"><img alt="The Thrill · Wiz Khalifa, Empire Of The Sun" src="assets/track-0-83d735-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4UrvsThnqGTyuqSKnxw0kK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-83d735-dark.svg"><img alt="u &amp; i · Distant Matter, fkblnde" src="assets/track-1-83d735-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4Nh7Umpl8YPFPcggcby6JW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-83d735-dark.svg"><img alt="Runaway (U &amp; I) · Ian Asher, Galantis" src="assets/track-2-83d735-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3WBeUXMYcRePMS2DwaNwUD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-83d735-dark.svg"><img alt="MERTHER · Mau P" src="assets/track-3-83d735-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5u4hhtZ7f4rWkMZEZcTKrH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-83d735-dark.svg"><img alt="Relax My Eyes · ANOTR, Abel Balder" src="assets/track-4-83d735-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7leW1Dmvs9A4oDh9i5Qwpz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-83d735-dark.svg"><img alt="These Words · Badger, Natasha Bedingfield" src="assets/track-5-83d735-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7F7N0yugLFgKXoEACgtzD8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-83d735-dark.svg"><img alt="Dance For Me (1, 2, 3) - Stutter Techno · Sonny Wern, Lyente, Quinten Circle, ZANA" src="assets/track-6-83d735-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,049 commits</summary>
+<summary><b>2026</b> · 3,057 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 105 commits</summary>
+<summary>December 2026 · 113 commits</summary>
 <br>
 
 <picture>
