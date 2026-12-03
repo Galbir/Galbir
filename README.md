@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1a89d3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1a89d3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1eazMLblFwx60PlH6e506v"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1a89d3-dark.svg"><img alt="Borderline · Ely Oaks, LAVINIA" src="assets/track-0-1a89d3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2gRcRlKTI8WSQhufYPlO1Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1a89d3-dark.svg"><img alt="s.o.s · jigitz, Tabi" src="assets/track-1-1a89d3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0eUP3XYOCAj7lGoz4LOhyQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1a89d3-dark.svg"><img alt="Talk To You (ft. 54 Ultra) · ANOTR, 54 Ultra" src="assets/track-2-1a89d3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2jwpT2tPlP8HYVpFXfZMqM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1a89d3-dark.svg"><img alt="LEGACY · PIXY" src="assets/track-3-1a89d3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4jSrN7kXdQUmbVxJe5x6Xg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1a89d3-dark.svg"><img alt="Makina Time · Dimitri Vegas &amp; Like Mike, Marlon Hoffstadt, Dj Konik, Dimitri Vegas, Like Mike" src="assets/track-4-1a89d3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7czFYbkjbMdgbUXbkt7jUU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1a89d3-dark.svg"><img alt="I Run · HAVEN., Kaitlin Aragon" src="assets/track-5-1a89d3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4Yv3uFcvb6QEQaEzb5GqtK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1a89d3-dark.svg"><img alt="GET OUT MY HEAD · NOTION, Redlight" src="assets/track-6-1a89d3-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e0a71c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e0a71c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6ux2llhjAuhSLggEaBoaLY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e0a71c-dark.svg"><img alt="i think i&#39;m addicted · oskar med k, Haley Joelle" src="assets/track-0-e0a71c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5owJ3Q8Y6MIcoCpWSgQiPp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e0a71c-dark.svg"><img alt="make believe · jigitz" src="assets/track-1-e0a71c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0cw2yWwjKsfrXRV6d9veuc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e0a71c-dark.svg"><img alt="Real Love · Retrowaves" src="assets/track-2-e0a71c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0agQ9vIV7NP4dntGKLcCXO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e0a71c-dark.svg"><img alt="Somebody (2024) · Gotye, FISHER, Chris Lake, Kimbra, Sante Sansone" src="assets/track-3-e0a71c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4slBllHFZYlpg3IjeX5CBl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e0a71c-dark.svg"><img alt="How Deep Is Your Love · Calvin Harris, Disciples" src="assets/track-4-e0a71c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1NeKGzcnnQi6kD20pdBwU1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e0a71c-dark.svg"><img alt="I Only Smoke When I Drink - Badger Remix · nimino, Badger" src="assets/track-5-e0a71c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3JSvhRC3hjIf2MxNhgGN68"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e0a71c-dark.svg"><img alt="kids x the spins · bbygirl" src="assets/track-6-e0a71c-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,059 commits</summary>
+<summary><b>2026</b> · 3,060 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 115 commits</summary>
+<summary>December 2026 · 116 commits</summary>
 <br>
 
 <picture>
