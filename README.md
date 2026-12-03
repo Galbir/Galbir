@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-fe8a1a-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-fe8a1a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2JvLmiS4H73HqYVso7pql5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-fe8a1a-dark.svg"><img alt="FLOWING · AVSTN" src="assets/track-0-fe8a1a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3eSyMBd7ERw68NVB3jlRmW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-fe8a1a-dark.svg"><img alt="Pressure · Muse" src="assets/track-1-fe8a1a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6r9tjMWLv8fNdZKKTnqCEr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-fe8a1a-dark.svg"><img alt="Follow Me · Muse" src="assets/track-2-fe8a1a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4NtQwxR7o3ixPVKLyOTS66"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-fe8a1a-dark.svg"><img alt="This Rhythm (feat. RAHH) · Prospa, RAHH" src="assets/track-3-fe8a1a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1ylAagblXaekleEan37UQR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-fe8a1a-dark.svg"><img alt="GML (thank fuck it’s the weekend) · JACK MARLOW, Phantom Records" src="assets/track-4-fe8a1a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0eFqPUbuiobmOEiotEFxGy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-fe8a1a-dark.svg"><img alt="R 2 ME · BL3SS, Tchami" src="assets/track-5-fe8a1a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4atLPkcljMp14JBaigYFKC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-fe8a1a-dark.svg"><img alt="We Are The People - southstar Remix · Empire Of The Sun, southstar" src="assets/track-6-fe8a1a-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d942c2-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d942c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0am7uLivhU1mwPNYpK30al"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d942c2-dark.svg"><img alt="Monica Lewinsky [Feat. A Boogie Wit da Hoodie] · SAINt JHN, A Boogie Wit da Hoodie" src="assets/track-0-d942c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6vipRUtpYO7kv29TIp4c8U"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d942c2-dark.svg"><img alt="Far Alone (feat. Jay Ant) · G-Eazy, Jay Anthony" src="assets/track-1-d942c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/08zt4rqVjqahvXaWAuEBbP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d942c2-dark.svg"><img alt="Cold Feet · Loud Luxury" src="assets/track-2-d942c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0odHj0qIf86vHBsXB30IkZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d942c2-dark.svg"><img alt="So High (feat. Ghost Loft) · Wiz Khalifa, Ghost Loft" src="assets/track-3-d942c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5RyFbMmfQ70WThTT6g4Vx0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d942c2-dark.svg"><img alt="Drew Barrymore (feat. Wale) · Bryce Vine, Wale" src="assets/track-4-d942c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0p9PFNegaYphvUuKbU9LQm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d942c2-dark.svg"><img alt="Trap - Rompasso Remix · SAINt JHN, Rompasso" src="assets/track-5-d942c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0wRr1vAqGhzBFa2wHHHlG9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d942c2-dark.svg"><img alt="I Don&#39;t Wanna Know · BOVSKI, Eltee" src="assets/track-6-d942c2-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,060 commits</summary>
+<summary><b>2026</b> · 3,070 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 116 commits</summary>
+<summary>December 2026 · 126 commits</summary>
 <br>
 
 <picture>
