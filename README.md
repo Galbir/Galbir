@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f7eab9-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f7eab9-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0JvUjekRwmDcQq4S0Sxocf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f7eab9-dark.svg"><img alt="Drew Barrymore · Bryce Vine" src="assets/track-0-f7eab9-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2ZrP7EChG1N7IUrke7a0pW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f7eab9-dark.svg"><img alt="Undecided · SAINt JHN" src="assets/track-1-f7eab9-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6yxM0CFoIYZWxH8yujRUnL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f7eab9-dark.svg"><img alt="Benz | I Know · Kelvyn Colt" src="assets/track-2-f7eab9-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3AEIBUSgiDySFx9djl1Obs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f7eab9-dark.svg"><img alt="$omething Special · Respect All Life Preach Hope" src="assets/track-3-f7eab9-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6987xuwy23A7nCVi4AJ2Zf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f7eab9-dark.svg"><img alt="Loaded · Blake Yung, Supah Mario" src="assets/track-4-f7eab9-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/28bBFB4xgt1IwWEM4R2pvN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f7eab9-dark.svg"><img alt="LUST DRUNK · SEBASTIAN PAUL" src="assets/track-5-f7eab9-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2NZ4qvYRUp8BXfWDodQ85r"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f7eab9-dark.svg"><img alt="I Can Fvcking Tell · SAINt JHN" src="assets/track-6-f7eab9-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-23a519-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-23a519-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4MQIDIQjNWkUvpXe5Je7TO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-23a519-dark.svg"><img alt="APOLOGIZE · Baby Keem" src="assets/track-0-23a519-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6l6vsrPwhBdjKx0deIENXd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-23a519-dark.svg"><img alt="Hunting Nirvana · SAINt JHN" src="assets/track-1-23a519-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4JuZQeSRYJfLCqBgBIxxrR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-23a519-dark.svg"><img alt="Ocean Eyes - Blackbear Remix · Billie Eilish, blackbear" src="assets/track-2-23a519-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0TCnOEVeLQMXOUrpPlM7uY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-23a519-dark.svg"><img alt="Guatemala - From Swaecation · Rae Sremmurd, Swae Lee, Slim Jxmmi" src="assets/track-3-23a519-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3Che0Dm9dlytqujcprVAwE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-23a519-dark.svg"><img alt="Heat Waves · Glass Animals, iann dior" src="assets/track-4-23a519-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3RhaE3JGd1mNYbpTOzxSzu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-23a519-dark.svg"><img alt="Running Wild (Tumblr Girls 2) (feat. Kossisko) · G-Eazy, Kossisko" src="assets/track-5-23a519-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/580VDxu67H9yZyBFyfpUrZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-23a519-dark.svg"><img alt="Taking You Home · Tujamo, Kelvyn Colt" src="assets/track-6-23a519-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,085 commits</summary>
+<summary><b>2026</b> · 3,086 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 141 commits</summary>
+<summary>December 2026 · 142 commits</summary>
 <br>
 
 <picture>
