@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e3d472-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e3d472-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4sMR8fuTzbUyzB0asxifV0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e3d472-dark.svg"><img alt="Desire · Ian Asher, Olly Alexander (Years &amp; Years)" src="assets/track-0-e3d472-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6twB0uYXJYW9t5GHfYaQ3i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e3d472-dark.svg"><img alt="ten · Fred again.., Jozzy" src="assets/track-1-e3d472-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4Bl7u2Q9Tj3VQn89i3aNYm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e3d472-dark.svg"><img alt="sicklysweet - Tobiahs Remix · Jetta, Tobiahs" src="assets/track-2-e3d472-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5Yqqm8RJ5Rm7FDAv3g1obU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e3d472-dark.svg"><img alt="In My Room · Julia Wolf, Badger" src="assets/track-3-e3d472-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5mF7p5mwgaPZyIykUhO3PN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e3d472-dark.svg"><img alt="Last Night · Loofy" src="assets/track-4-e3d472-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2FAZskT9yRjp2Oow9szJD8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e3d472-dark.svg"><img alt="The Days - NOTION Remix · Chrystal, NOTION" src="assets/track-5-e3d472-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6kesIBNAY17BoAz28pnWMC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e3d472-dark.svg"><img alt="Run · Snow Patrol" src="assets/track-6-e3d472-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ad76c2-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ad76c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3GiORO0zRwRT3g9CCklzkQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ad76c2-dark.svg"><img alt="It&#39;s That Time - FISHER Remix · Marlon Hoffstadt, FISHER" src="assets/track-0-ad76c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6GOOcBV0wLoHrH5D9AWA32"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ad76c2-dark.svg"><img alt="Say My Name - Remix · Morgan Seatree, Florence + The Machine" src="assets/track-1-ad76c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/37mG6IjvmVd0bKf83D7ZGt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ad76c2-dark.svg"><img alt="Burning · NOTION" src="assets/track-2-ad76c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3bTZqvSjLOcNmbkpmdhNM1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ad76c2-dark.svg"><img alt="Out Of My Life · Baika" src="assets/track-3-ad76c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1gJbFyxVnTF8RTGCLyQxCL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ad76c2-dark.svg"><img alt="Million Voices - Radio Edit · Otto Knows" src="assets/track-4-ad76c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0iB5f04XdJ2tcfhoVkeLV8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ad76c2-dark.svg"><img alt="LET&#39;S GET FKD UP · Alok, Mondello&#39;G, CERES, Tribbs" src="assets/track-5-ad76c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0SZKacJ8DMFQjmdUfSJX2C"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ad76c2-dark.svg"><img alt="Seratonin · James Hype" src="assets/track-6-ad76c2-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,042 commits</summary>
+<summary><b>2026</b> · 3,044 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 98 commits</summary>
+<summary>December 2026 · 100 commits</summary>
 <br>
 
 <picture>
