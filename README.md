@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-7209e1-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-7209e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5TidpShGz6Jxsbx8fzKDlC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-7209e1-dark.svg"><img alt="WISH YOU WELL · Amir Obe" src="assets/track-0-7209e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/01gNiOqg8u7vT90uVgOVmz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-7209e1-dark.svg"><img alt="Whole Lotta Lovin&#39; · Mustard, Travis Scott" src="assets/track-1-7209e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3s4mrPrEFFPF0LmAfutW0n"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-7209e1-dark.svg"><img alt="The London (feat. J. Cole &amp; Travis Scott) · Young Thug, J. Cole, Travis Scott" src="assets/track-2-7209e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3HD3JJPE7iWKLV0zf86ShQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-7209e1-dark.svg"><img alt="Faithfully · Shaboozey" src="assets/track-3-7209e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/04M7fW8peW0d9iaJQKWdBn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-7209e1-dark.svg"><img alt="High School Reunion · SAINt JHN" src="assets/track-4-7209e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7odPgNsaaKKJ1cImYAmNRO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-7209e1-dark.svg"><img alt="Switching Sides · SAINt JHN" src="assets/track-5-7209e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6Rz7TXNHJpsyUs0Jcls38b"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-7209e1-dark.svg"><img alt="Wait For Me (feat. G-Eazy, Wiz Khalifa &amp; Prinze George) · Carnage, G-Eazy, Wiz Khalifa, Prinze George" src="assets/track-6-7209e1-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-8c3919-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-8c3919-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/37mG6IjvmVd0bKf83D7ZGt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-8c3919-dark.svg"><img alt="Burning · NOTION" src="assets/track-0-8c3919-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3flWoQdYrWyqUsHbURIJby"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-8c3919-dark.svg"><img alt="Stephanie - HNTR Remix · Cloonee, Young M.A, InntRaw, HNTR" src="assets/track-1-8c3919-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5buLYI7YltI7txEVdOn1tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-8c3919-dark.svg"><img alt="Heads Will Roll X Give It To Me · kayvid" src="assets/track-2-8c3919-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0iB5f04XdJ2tcfhoVkeLV8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-8c3919-dark.svg"><img alt="LET&#39;S GET FKD UP · Alok, Mondello&#39;G, CERES, Tribbs" src="assets/track-3-8c3919-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4sMR8fuTzbUyzB0asxifV0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-8c3919-dark.svg"><img alt="Desire · Ian Asher, Olly Alexander (Years &amp; Years)" src="assets/track-4-8c3919-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0gRb5QXeE8bXRRRR06R8SW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-8c3919-dark.svg"><img alt="Drunk Wishing · Distant Matter, Arden Jones" src="assets/track-5-8c3919-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4oDzkgu5WCmcdGmnxlq7wp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-8c3919-dark.svg"><img alt="Where Do You Want To Go · skywave" src="assets/track-6-8c3919-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,087 commits</summary>
+<summary><b>2026</b> · 3,092 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 143 commits</summary>
+<summary>December 2026 · 148 commits</summary>
 <br>
 
 <picture>
