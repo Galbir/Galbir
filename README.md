@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d942c2-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d942c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0am7uLivhU1mwPNYpK30al"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d942c2-dark.svg"><img alt="Monica Lewinsky [Feat. A Boogie Wit da Hoodie] · SAINt JHN, A Boogie Wit da Hoodie" src="assets/track-0-d942c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6vipRUtpYO7kv29TIp4c8U"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d942c2-dark.svg"><img alt="Far Alone (feat. Jay Ant) · G-Eazy, Jay Anthony" src="assets/track-1-d942c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/08zt4rqVjqahvXaWAuEBbP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d942c2-dark.svg"><img alt="Cold Feet · Loud Luxury" src="assets/track-2-d942c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0odHj0qIf86vHBsXB30IkZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d942c2-dark.svg"><img alt="So High (feat. Ghost Loft) · Wiz Khalifa, Ghost Loft" src="assets/track-3-d942c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5RyFbMmfQ70WThTT6g4Vx0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d942c2-dark.svg"><img alt="Drew Barrymore (feat. Wale) · Bryce Vine, Wale" src="assets/track-4-d942c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0p9PFNegaYphvUuKbU9LQm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d942c2-dark.svg"><img alt="Trap - Rompasso Remix · SAINt JHN, Rompasso" src="assets/track-5-d942c2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0wRr1vAqGhzBFa2wHHHlG9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d942c2-dark.svg"><img alt="I Don&#39;t Wanna Know · BOVSKI, Eltee" src="assets/track-6-d942c2-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-18d10f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-18d10f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/67WaBCQI59Bl1XlIPKQ5ps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-18d10f-dark.svg"><img alt="music when i&#39;m high - stripped · Stevie Daniels" src="assets/track-0-18d10f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4ZrutH1rzpA4v3Bg9nma55"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-18d10f-dark.svg"><img alt="Thrusting (feat. Swae Lee &amp; Future) · Internet Money, Swae Lee, Future" src="assets/track-1-18d10f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4vb777iaycnlFxVkJMmtfd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-18d10f-dark.svg"><img alt="Peru · Fireboy DML, Ed Sheeran" src="assets/track-2-18d10f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6jIpfTmCaebJyQxfrZb749"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-18d10f-dark.svg"><img alt="The Best Part of Life · SAINt JHN" src="assets/track-3-18d10f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4ttUkTQOGQNMp7m0PgHdZR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-18d10f-dark.svg"><img alt="You Got Me · Dillistone, Moorland" src="assets/track-4-18d10f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/64c7VPaG2oVXyhfq57peBd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-18d10f-dark.svg"><img alt="Empty Room - Cabu Remix · Big Wild, Yuna, Cabu" src="assets/track-5-18d10f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7joS3BUd2pr7JsN4A3gjn1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-18d10f-dark.svg"><img alt="rodman · mike." src="assets/track-6-18d10f-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,070 commits</summary>
+<summary><b>2026</b> · 3,077 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 126 commits</summary>
+<summary>December 2026 · 133 commits</summary>
 <br>
 
 <picture>
