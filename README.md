@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0ab5a3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7EndbU8k1aS9WBsWk3iom1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0ab5a3-dark.svg"><img alt="Poseidon · gavn!" src="assets/track-0-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/10KQrsptNFQ0rwr7rHYjeu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0ab5a3-dark.svg"><img alt="GFY · Dennis Lloyd" src="assets/track-1-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3ISiZ0GzocM9ssIwqRn1AW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0ab5a3-dark.svg"><img alt="All of Me (feat. Logic, ROZES) · Big Gigantic, Logic, ROZES" src="assets/track-2-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4vjflp3ZHBCnIetwDAt44Q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0ab5a3-dark.svg"><img alt="I Heard You Got Too Litt Last Night · SAINt JHN" src="assets/track-3-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/57uNXnf4ciHYP4HktbIbzC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0ab5a3-dark.svg"><img alt="The Business · Tiësto" src="assets/track-4-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3w1WjD2zJqjBjDz5fwqQPJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0ab5a3-dark.svg"><img alt="Tyler Herro · Jack Harlow" src="assets/track-5-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6eCEfEhJfYnqbmXTlFuvIU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0ab5a3-dark.svg"><img alt="Talking · Elderbrook" src="assets/track-6-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-8bb755-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-8bb755-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3qpGsZHqMN56A2mNgOioQC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-8bb755-dark.svg"><img alt="Winning Streak · Shaboozey" src="assets/track-0-8bb755-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3gZcntOVys6X9bSGHv9Mpk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-8bb755-dark.svg"><img alt="The Only One · RITUAL, Skizzy Mars" src="assets/track-1-8bb755-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3XoHMXsHWP4g2vdqBMuU8G"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-8bb755-dark.svg"><img alt="Brilliant Bitch · SAINt JHN" src="assets/track-2-8bb755-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1aopm2A6hoIFS1nv6PexoM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-8bb755-dark.svg"><img alt="Gold (feat. Lil Wayne) - Remix · Kiiara, Lil Wayne" src="assets/track-3-8bb755-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4PdLup4OaCGktZG8cvbkBz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-8bb755-dark.svg"><img alt="go with u · BAYNK" src="assets/track-4-8bb755-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6jPi4gFcGQ0j2SEi5UnfEs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-8bb755-dark.svg"><img alt="Arriba · Spence Lee" src="assets/track-5-8bb755-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2xoig80eoQj4zsfd8N2d9l"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-8bb755-dark.svg"><img alt="BACK AND FORTH · SEBASTIAN PAUL" src="assets/track-6-8bb755-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,083 commits</summary>
+<summary><b>2026</b> · 3,084 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 139 commits</summary>
+<summary>December 2026 · 140 commits</summary>
 <br>
 
 <picture>
