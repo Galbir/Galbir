@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-8bb755-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-8bb755-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3qpGsZHqMN56A2mNgOioQC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-8bb755-dark.svg"><img alt="Winning Streak · Shaboozey" src="assets/track-0-8bb755-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3gZcntOVys6X9bSGHv9Mpk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-8bb755-dark.svg"><img alt="The Only One · RITUAL, Skizzy Mars" src="assets/track-1-8bb755-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3XoHMXsHWP4g2vdqBMuU8G"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-8bb755-dark.svg"><img alt="Brilliant Bitch · SAINt JHN" src="assets/track-2-8bb755-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1aopm2A6hoIFS1nv6PexoM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-8bb755-dark.svg"><img alt="Gold (feat. Lil Wayne) - Remix · Kiiara, Lil Wayne" src="assets/track-3-8bb755-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4PdLup4OaCGktZG8cvbkBz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-8bb755-dark.svg"><img alt="go with u · BAYNK" src="assets/track-4-8bb755-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6jPi4gFcGQ0j2SEi5UnfEs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-8bb755-dark.svg"><img alt="Arriba · Spence Lee" src="assets/track-5-8bb755-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2xoig80eoQj4zsfd8N2d9l"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-8bb755-dark.svg"><img alt="BACK AND FORTH · SEBASTIAN PAUL" src="assets/track-6-8bb755-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-2668e1-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-2668e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5FFVCYuBDztqDMWDrqAJAo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-2668e1-dark.svg"><img alt="Ghost · Ryan Caraveo" src="assets/track-0-2668e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0GA850AWIBdMW3Cfd4ptds"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-2668e1-dark.svg"><img alt="Reflex · SAINt JHN" src="assets/track-1-2668e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Vknaozd6sBtJIbu1yeme7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-2668e1-dark.svg"><img alt="Wrong Time · Hippie Sabotage" src="assets/track-2-2668e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7yZH8R7o0gWYLT4zjRugKS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-2668e1-dark.svg"><img alt="Benz | I Know Remix · Kelvyn Colt, GASHI" src="assets/track-3-2668e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4YDMkAQvJFDNjtjAlCDgP1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-2668e1-dark.svg"><img alt="Meet Freedom · MEMBA, Levus Alone" src="assets/track-4-2668e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Ph1Ptj4r31cQsUQ4oICNB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-2668e1-dark.svg"><img alt="Bliss City · ODIE" src="assets/track-5-2668e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5Qq1Mr332yO6NGyuQBhmDC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-2668e1-dark.svg"><img alt="Wedding Day · SAINt JHN" src="assets/track-6-2668e1-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,084 commits</summary>
+<summary><b>2026</b> · 3,085 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 140 commits</summary>
+<summary>December 2026 · 141 commits</summary>
 <br>
 
 <picture>
