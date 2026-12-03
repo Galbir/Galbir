@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-69f6ec-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-69f6ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1cg0Bjty4pREh3ej5uOnrV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-69f6ec-dark.svg"><img alt="YOU · AVAL" src="assets/track-0-69f6ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3t9fTHk1YjvwY3qer0ldgy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-69f6ec-dark.svg"><img alt="Fragile Soul · Lonelysoul." src="assets/track-1-69f6ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/30f8OoQXsRG13P03b896Ub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-69f6ec-dark.svg"><img alt="Two Things · MIND" src="assets/track-2-69f6ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2g0wLlfKqPU1xuYgNWwqoi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-69f6ec-dark.svg"><img alt="i&#39;m feeling low again · Aylone" src="assets/track-3-69f6ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0kkbThggJteiUSqtHxyhZ6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-69f6ec-dark.svg"><img alt="Choose me · Cathleen Kleinert" src="assets/track-4-69f6ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4hA1bk7IVY3B0rJM8VOzvg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-69f6ec-dark.svg"><img alt="STAY A LITTLE · emerge" src="assets/track-5-69f6ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6I96oT2ZcOypVJkmqSujtr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-69f6ec-dark.svg"><img alt="Drugs I Like · nate band" src="assets/track-6-69f6ec-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a35a70-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a35a70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6cnw3JOLMgBYA2PLydO8mU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a35a70-dark.svg"><img alt="All the Rage Back Home · Interpol" src="assets/track-0-a35a70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3aVyHFxRkf8lSjhWdJ68AW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a35a70-dark.svg"><img alt="Just Another Girl · The Killers" src="assets/track-1-a35a70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3skn2lauGk7Dx6bVIt5DVj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a35a70-dark.svg"><img alt="Starlight · Muse" src="assets/track-2-a35a70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6r9tjMWLv8fNdZKKTnqCEr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a35a70-dark.svg"><img alt="Follow Me · Muse" src="assets/track-3-a35a70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/06fqBUtCFsSomwcG1Mvgzr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a35a70-dark.svg"><img alt="Jump · MIND" src="assets/track-4-a35a70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4GtIgrYCuJFKbq96f1nIYe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a35a70-dark.svg"><img alt="WAY2U · Texture" src="assets/track-5-a35a70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0kQVJkTYYc2H5at56jHfB9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a35a70-dark.svg"><img alt="Underwater · Hyzteria" src="assets/track-6-a35a70-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,034 commits</summary>
+<summary><b>2026</b> · 3,036 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 90 commits</summary>
+<summary>December 2026 · 92 commits</summary>
 <br>
 
 <picture>
