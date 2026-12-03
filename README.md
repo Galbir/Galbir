@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-bd1b14-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-bd1b14-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4AqN8IdKCfItCSbuaFch81"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-bd1b14-dark.svg"><img alt="Thank You [Not So Bad] · VIZE, felix jaehn" src="assets/track-0-bd1b14-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5sPJPiDr73PgyVvhjiLvQQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-bd1b14-dark.svg"><img alt="Monica Lewinsky, Election Year [Feat. DaBaby, A Boogie Wit da Hoodie] · SAINt JHN, DaBaby, A Boogie Wit da Hoodie" src="assets/track-1-bd1b14-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1cQCdozRmaErXowT6iDQML"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-bd1b14-dark.svg"><img alt="TROJAN HORSE · SEBASTIAN PAUL" src="assets/track-2-bd1b14-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/59LUh4amaXhgrWh6mWKbCn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-bd1b14-dark.svg"><img alt="Aries (YuGo) (feat. Pharrell &amp; Station Wagon P) · Mike WiLL Made-It, Pharrell Williams, Station Wagon P" src="assets/track-3-bd1b14-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7iMDaY1LnASwCk2uUpMtii"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-bd1b14-dark.svg"><img alt="High (feat. Elton John) · Young Thug, Elton John" src="assets/track-4-bd1b14-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6eF9HLVa6k163wJyHjbN4V"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-bd1b14-dark.svg"><img alt="Still Wiz · Wiz Khalifa" src="assets/track-5-bd1b14-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/13BS30104CZClOqq3NSyNs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-bd1b14-dark.svg"><img alt="Go Again · RIZ LA VIE" src="assets/track-6-bd1b14-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-7cc523-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-7cc523-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5YzuZm8Lq9HTxx2tjI2Khq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-7cc523-dark.svg"><img alt="Beretta Lake · Teflon Sega, SAINt JHN" src="assets/track-0-7cc523-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6CVrnuMvknlW7OXmY1zgX4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-7cc523-dark.svg"><img alt="Death In My Pocket · mgk" src="assets/track-1-7cc523-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2MA6YoaFF7fnWqkuOAWjUg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-7cc523-dark.svg"><img alt="Tokyo Drifting · Glass Animals, Denzel Curry" src="assets/track-2-7cc523-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/46fMrJ434vAgKCikLUdr24"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-7cc523-dark.svg"><img alt="BMW · Alec King" src="assets/track-3-7cc523-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2cIgc7BGVotRfM64VPsRCH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-7cc523-dark.svg"><img alt="94 Bentley · SAINt JHN" src="assets/track-4-7cc523-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0741N487QVIKOvKGJCYGU0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-7cc523-dark.svg"><img alt="Tesla · RIZ LA VIE" src="assets/track-5-7cc523-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5To3UtP7q2TMwzYN3bElZs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-7cc523-dark.svg"><img alt="Move With Me · Locals Only Sound" src="assets/track-6-7cc523-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,086 commits</summary>
+<summary><b>2026</b> · 3,087 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 142 commits</summary>
+<summary>December 2026 · 143 commits</summary>
 <br>
 
 <picture>
