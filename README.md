@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a35a70-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a35a70-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6cnw3JOLMgBYA2PLydO8mU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a35a70-dark.svg"><img alt="All the Rage Back Home · Interpol" src="assets/track-0-a35a70-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3aVyHFxRkf8lSjhWdJ68AW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a35a70-dark.svg"><img alt="Just Another Girl · The Killers" src="assets/track-1-a35a70-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3skn2lauGk7Dx6bVIt5DVj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a35a70-dark.svg"><img alt="Starlight · Muse" src="assets/track-2-a35a70-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6r9tjMWLv8fNdZKKTnqCEr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a35a70-dark.svg"><img alt="Follow Me · Muse" src="assets/track-3-a35a70-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/06fqBUtCFsSomwcG1Mvgzr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a35a70-dark.svg"><img alt="Jump · MIND" src="assets/track-4-a35a70-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4GtIgrYCuJFKbq96f1nIYe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a35a70-dark.svg"><img alt="WAY2U · Texture" src="assets/track-5-a35a70-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0kQVJkTYYc2H5at56jHfB9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a35a70-dark.svg"><img alt="Underwater · Hyzteria" src="assets/track-6-a35a70-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e3d472-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e3d472-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4sMR8fuTzbUyzB0asxifV0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e3d472-dark.svg"><img alt="Desire · Ian Asher, Olly Alexander (Years &amp; Years)" src="assets/track-0-e3d472-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6twB0uYXJYW9t5GHfYaQ3i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e3d472-dark.svg"><img alt="ten · Fred again.., Jozzy" src="assets/track-1-e3d472-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4Bl7u2Q9Tj3VQn89i3aNYm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e3d472-dark.svg"><img alt="sicklysweet - Tobiahs Remix · Jetta, Tobiahs" src="assets/track-2-e3d472-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5Yqqm8RJ5Rm7FDAv3g1obU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e3d472-dark.svg"><img alt="In My Room · Julia Wolf, Badger" src="assets/track-3-e3d472-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5mF7p5mwgaPZyIykUhO3PN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e3d472-dark.svg"><img alt="Last Night · Loofy" src="assets/track-4-e3d472-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2FAZskT9yRjp2Oow9szJD8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e3d472-dark.svg"><img alt="The Days - NOTION Remix · Chrystal, NOTION" src="assets/track-5-e3d472-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6kesIBNAY17BoAz28pnWMC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e3d472-dark.svg"><img alt="Run · Snow Patrol" src="assets/track-6-e3d472-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,036 commits</summary>
+<summary><b>2026</b> · 3,042 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 92 commits</summary>
+<summary>December 2026 · 98 commits</summary>
 <br>
 
 <picture>
