@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3980f8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3980f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3sh2q76qsc7yLkQNmHKfQf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3980f8-dark.svg"><img alt="Stephanie · Cloonee, Young M.A, InntRaw" src="assets/track-0-3980f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0gRb5QXeE8bXRRRR06R8SW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3980f8-dark.svg"><img alt="Drunk Wishing · Distant Matter, Arden Jones" src="assets/track-1-3980f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7lDGg8CFySbkKUrjgzcLlY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3980f8-dark.svg"><img alt="The Less I Know The Better · Mau P" src="assets/track-2-3980f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/20iODoi8eZUC1sBS5C01GF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3980f8-dark.svg"><img alt="Down Low - YDG Remix · it&#39;s murph, YDG" src="assets/track-3-3980f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/354Cv7huFJnlEdVAHvhH3Q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3980f8-dark.svg"><img alt="Stars On The Roof (feat. MOMO) · Alcemist, MoMo" src="assets/track-4-3980f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3980f8-dark.svg"><img alt="Love Me Not · Ravyn Lenae" src="assets/track-5-3980f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3980f8-dark.svg"><img alt="Love Me Not · Ravyn Lenae" src="assets/track-6-3980f8-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-23c9c5-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5buLYI7YltI7txEVdOn1tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-23c9c5-dark.svg"><img alt="Heads Will Roll X Give It To Me · kayvid" src="assets/track-0-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7MiYLZvbCDXWyxSxBGXOlI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-23c9c5-dark.svg"><img alt="Glow · nimino" src="assets/track-1-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5KBPDjFPi8kQdnsiTR1Nmy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-23c9c5-dark.svg"><img alt="U Da One · Velmar, Misdemeanor" src="assets/track-2-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7yNQ5oPcuCC4wTqTcMRIrE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-23c9c5-dark.svg"><img alt="Running Around · Ely Oaks" src="assets/track-3-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6R6hTWiAgxHrZ9NmO8bK5W"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-23c9c5-dark.svg"><img alt="Free Bird · MOONLGHT" src="assets/track-4-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0UyD9yZibV9w7iLTHpgOBL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-23c9c5-dark.svg"><img alt="Pool - Eminara Remix · kiki wera, Eminara" src="assets/track-5-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4oDzkgu5WCmcdGmnxlq7wp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-23c9c5-dark.svg"><img alt="Where Do You Want To Go · skywave" src="assets/track-6-23c9c5-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,044 commits</summary>
+<summary><b>2026</b> · 3,049 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 100 commits</summary>
+<summary>December 2026 · 105 commits</summary>
 <br>
 
 <picture>
