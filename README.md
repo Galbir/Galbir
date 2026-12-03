@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-18d10f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-18d10f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/67WaBCQI59Bl1XlIPKQ5ps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-18d10f-dark.svg"><img alt="music when i&#39;m high - stripped · Stevie Daniels" src="assets/track-0-18d10f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4ZrutH1rzpA4v3Bg9nma55"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-18d10f-dark.svg"><img alt="Thrusting (feat. Swae Lee &amp; Future) · Internet Money, Swae Lee, Future" src="assets/track-1-18d10f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4vb777iaycnlFxVkJMmtfd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-18d10f-dark.svg"><img alt="Peru · Fireboy DML, Ed Sheeran" src="assets/track-2-18d10f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6jIpfTmCaebJyQxfrZb749"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-18d10f-dark.svg"><img alt="The Best Part of Life · SAINt JHN" src="assets/track-3-18d10f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4ttUkTQOGQNMp7m0PgHdZR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-18d10f-dark.svg"><img alt="You Got Me · Dillistone, Moorland" src="assets/track-4-18d10f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/64c7VPaG2oVXyhfq57peBd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-18d10f-dark.svg"><img alt="Empty Room - Cabu Remix · Big Wild, Yuna, Cabu" src="assets/track-5-18d10f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7joS3BUd2pr7JsN4A3gjn1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-18d10f-dark.svg"><img alt="rodman · mike." src="assets/track-6-18d10f-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0ab5a3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7EndbU8k1aS9WBsWk3iom1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0ab5a3-dark.svg"><img alt="Poseidon · gavn!" src="assets/track-0-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/10KQrsptNFQ0rwr7rHYjeu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0ab5a3-dark.svg"><img alt="GFY · Dennis Lloyd" src="assets/track-1-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3ISiZ0GzocM9ssIwqRn1AW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0ab5a3-dark.svg"><img alt="All of Me (feat. Logic, ROZES) · Big Gigantic, Logic, ROZES" src="assets/track-2-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4vjflp3ZHBCnIetwDAt44Q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0ab5a3-dark.svg"><img alt="I Heard You Got Too Litt Last Night · SAINt JHN" src="assets/track-3-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/57uNXnf4ciHYP4HktbIbzC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0ab5a3-dark.svg"><img alt="The Business · Tiësto" src="assets/track-4-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3w1WjD2zJqjBjDz5fwqQPJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0ab5a3-dark.svg"><img alt="Tyler Herro · Jack Harlow" src="assets/track-5-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6eCEfEhJfYnqbmXTlFuvIU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0ab5a3-dark.svg"><img alt="Talking · Elderbrook" src="assets/track-6-0ab5a3-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,077 commits</summary>
+<summary><b>2026</b> · 3,083 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 133 commits</summary>
+<summary>December 2026 · 139 commits</summary>
 <br>
 
 <picture>
