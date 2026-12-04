@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-fbd499-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-fbd499-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/74fmYjFwt9CqEFAh8ybeBD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-fbd499-dark.svg"><img alt="Rumble · Skrillex, Fred again.., Flowdan" src="assets/track-0-fbd499-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3HvnYVNNNJ1YC4zRNi1Aox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-fbd499-dark.svg"><img alt="Tough - Gravagerz Remix · Quavo, Lana Del Rey, Gravagerz" src="assets/track-1-fbd499-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4o7QPoipEGv0GEmdpV480r"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-fbd499-dark.svg"><img alt="We R Who We R · Gravagerz" src="assets/track-2-fbd499-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3pUz2qJe5nqZemi3hhIxMk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-fbd499-dark.svg"><img alt="Where You Are · John Summit, HAYLA" src="assets/track-3-fbd499-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4d2RVaW1zU6Fo70VNN9U4m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-fbd499-dark.svg"><img alt="Sex on Fire · Guala" src="assets/track-4-fbd499-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5CslQxsOd3xmnHSNURS11l"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-fbd499-dark.svg"><img alt="not my thing · ostaprod" src="assets/track-5-fbd499-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1Bd7JsVaa000lma8gslUwY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-fbd499-dark.svg"><img alt="Take My Mind · WizTheMc, bees &amp; honey" src="assets/track-6-fbd499-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-55db92-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-55db92-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2S9jqUEI9fiDNtSH707KR4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-55db92-dark.svg"><img alt="So Good · Nosi" src="assets/track-0-55db92-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1gihuPhrLraKYrJMAEONyc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-55db92-dark.svg"><img alt="Feel So Close - Radio Edit · Calvin Harris" src="assets/track-1-55db92-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7skteOnDbwZ3ZvjSe99xv2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-55db92-dark.svg"><img alt="i like the way you kiss me - southstar remix · Artemas, southstar" src="assets/track-2-55db92-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2wRKES8HKm4EutRHz7JD1x"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-55db92-dark.svg"><img alt="light years (feat. Inéz) · John Summit, Inéz" src="assets/track-3-55db92-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7fvuJP8GXsloNyoQ0iLUzv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-55db92-dark.svg"><img alt="Boston · Ian Asher, STELLA LEFTY" src="assets/track-4-55db92-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4IlqQhaxrGPxmg35YcXXuS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-55db92-dark.svg"><img alt="Dancin - Krono Remix · Aaron Smith, Luvli, Krono" src="assets/track-5-55db92-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2Tnt1ux4o63qXFR8G9kePT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-55db92-dark.svg"><img alt="Still Sleepless - Ekko &amp; Sidetrack Remix · D.O.D, Carla Monroe, Ekko &amp; Sidetrack" src="assets/track-6-55db92-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,104 commits</summary>
+<summary><b>2026</b> · 3,106 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 160 commits</summary>
+<summary>December 2026 · 162 commits</summary>
 <br>
 
 <picture>
