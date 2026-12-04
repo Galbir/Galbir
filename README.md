@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a62c03-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a62c03-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/63HwAAXuSV2tzIUPoHOwZa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a62c03-dark.svg"><img alt="Atmosphere · FISHER, Kita Alexander" src="assets/track-0-a62c03-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6oUgmZK0McW4706SLJlfDh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a62c03-dark.svg"><img alt="Better · nimino, Manta" src="assets/track-1-a62c03-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6oUgmZK0McW4706SLJlfDh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a62c03-dark.svg"><img alt="Better · nimino, Manta" src="assets/track-2-a62c03-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3pUz2qJe5nqZemi3hhIxMk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a62c03-dark.svg"><img alt="Where You Are · John Summit, HAYLA" src="assets/track-3-a62c03-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6Ilomcr9iLplsgAvZjHkJP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a62c03-dark.svg"><img alt="Location · Zerb, Ty Dolla $ign, Wiz Khalifa" src="assets/track-4-a62c03-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6VLEP2a1vS5k2IUugZrn0z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a62c03-dark.svg"><img alt="Make Me Feel · oskar med k" src="assets/track-5-a62c03-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6g9hRP5CJsbWGZCqZMvTsR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a62c03-dark.svg"><img alt="Colors - Ian Asher Remix · Halsey, Ian Asher" src="assets/track-6-a62c03-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c3bd21-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c3bd21-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3CPhCNH8rV1czzGSmXm9TH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c3bd21-dark.svg"><img alt="messy · Łaszewo" src="assets/track-0-c3bd21-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1ypwNj8eK2qAMDEs4EiIIX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c3bd21-dark.svg"><img alt="Miss You - Bonus Track · Oliver Tree, Robin Schulz" src="assets/track-1-c3bd21-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4A56h4B9xUuMMXoKuj18HT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c3bd21-dark.svg"><img alt="Edge of Desire · Jonas Blue, Malive" src="assets/track-2-c3bd21-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2T3hmxdfYj2alR0Iv2Tl0c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c3bd21-dark.svg"><img alt="Chihiro · Gravagerz" src="assets/track-3-c3bd21-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3AxAoddb3bAQOQShUP6S3G"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c3bd21-dark.svg"><img alt="Keep On Running · Nico Saint" src="assets/track-4-c3bd21-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1Eqdkt6DfGNWElHpeujHGJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c3bd21-dark.svg"><img alt="HIGHJACK (right back) · Alok, Łaszewo, A$AP Rocky" src="assets/track-5-c3bd21-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1NPfiTCBjiYUya7npwzbAY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c3bd21-dark.svg"><img alt="terms and conditions · BL3SS" src="assets/track-6-c3bd21-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,103 commits</summary>
+<summary><b>2026</b> · 3,104 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 159 commits</summary>
+<summary>December 2026 · 160 commits</summary>
 <br>
 
 <picture>
