@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-55db92-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-55db92-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2S9jqUEI9fiDNtSH707KR4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-55db92-dark.svg"><img alt="So Good · Nosi" src="assets/track-0-55db92-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1gihuPhrLraKYrJMAEONyc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-55db92-dark.svg"><img alt="Feel So Close - Radio Edit · Calvin Harris" src="assets/track-1-55db92-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7skteOnDbwZ3ZvjSe99xv2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-55db92-dark.svg"><img alt="i like the way you kiss me - southstar remix · Artemas, southstar" src="assets/track-2-55db92-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2wRKES8HKm4EutRHz7JD1x"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-55db92-dark.svg"><img alt="light years (feat. Inéz) · John Summit, Inéz" src="assets/track-3-55db92-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7fvuJP8GXsloNyoQ0iLUzv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-55db92-dark.svg"><img alt="Boston · Ian Asher, STELLA LEFTY" src="assets/track-4-55db92-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4IlqQhaxrGPxmg35YcXXuS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-55db92-dark.svg"><img alt="Dancin - Krono Remix · Aaron Smith, Luvli, Krono" src="assets/track-5-55db92-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2Tnt1ux4o63qXFR8G9kePT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-55db92-dark.svg"><img alt="Still Sleepless - Ekko &amp; Sidetrack Remix · D.O.D, Carla Monroe, Ekko &amp; Sidetrack" src="assets/track-6-55db92-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-43d4c8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-43d4c8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2JI4l38QEH9Qi7OtC21H3a"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-43d4c8-dark.svg"><img alt="Losing My Head - CamrinWatsin Remix · BL3SS, CamrinWatsin" src="assets/track-0-43d4c8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6f0SWrG8zPQVda02f9yaQO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-43d4c8-dark.svg"><img alt="Running Around - Niall T Remix · Ely Oaks, Niall T" src="assets/track-1-43d4c8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4Gqp0DHBr6S0Xs5yruqOWu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-43d4c8-dark.svg"><img alt="HOT N COLD · xxtristanxo" src="assets/track-2-43d4c8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5oWdQV5ydvmB4uwDgJrDov"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-43d4c8-dark.svg"><img alt="Side To Side · nate band" src="assets/track-3-43d4c8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/73rh3AJNXQl8iMWgWRrQTR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-43d4c8-dark.svg"><img alt="Lioness · Swedish House Mafia, Niki &amp; The Dove" src="assets/track-4-43d4c8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0FBdJP7yzvq88bG1keGgt4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-43d4c8-dark.svg"><img alt="High and I Like it · it&#39;s murph, Evalyn" src="assets/track-5-43d4c8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2S9jqUEI9fiDNtSH707KR4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-43d4c8-dark.svg"><img alt="So Good · Nosi" src="assets/track-6-43d4c8-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,106 commits</summary>
+<summary><b>2026</b> · 3,107 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 162 commits</summary>
+<summary>December 2026 · 163 commits</summary>
 <br>
 
 <picture>
