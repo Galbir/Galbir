@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-52a353-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-52a353-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6suRRwX61xSMfU7wJuCVdy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-52a353-dark.svg"><img alt="For Reasons Unknown · The Killers" src="assets/track-0-52a353-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6tsojOQ5wHaIjKqIryLZK6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-52a353-dark.svg"><img alt="All My Life · Foo Fighters" src="assets/track-1-52a353-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2LXW8cg6GaCRc1OdvZJ2hy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-52a353-dark.svg"><img alt="Pace Is The Trick · Interpol" src="assets/track-2-52a353-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3mGGrT3NVzpa2M9gnocR45"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-52a353-dark.svg"><img alt="Into The Fire · Thirteen Senses" src="assets/track-3-52a353-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/66uVqkmHAc0MBUzoPhIypN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-52a353-dark.svg"><img alt="Fall - Remixed by M83 VS Big Black Delta · Daft Punk, M83 VS Big Black Delta, M83, Big Black Delta" src="assets/track-4-52a353-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0c4IEciLCDdXEhhKxj4ThA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-52a353-dark.svg"><img alt="Madness · Muse" src="assets/track-5-52a353-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6y4ySPeb68KGoAi1dk130F"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-52a353-dark.svg"><img alt="Oblivius · The Strokes" src="assets/track-6-52a353-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0f06de-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0f06de-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7E4k65CjSEhmEUZ0y2E47A"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0f06de-dark.svg"><img alt="WHEN IT COMES TO YOU · Angrybaby" src="assets/track-0-0f06de-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0WRzfvdBYpSF16VZiy2LDU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0f06de-dark.svg"><img alt="Giorgio by Moroder · Daft Punk" src="assets/track-1-0f06de-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2W4R6zrp1lLWtMXCJLA98H"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0f06de-dark.svg"><img alt="To Lose My Life · White Lies" src="assets/track-2-0f06de-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5cbpoIu3YjoOwbBDGUEp3P"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0f06de-dark.svg"><img alt="Car Radio · Twenty One Pilots" src="assets/track-3-0f06de-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3Hx7RXqCS7Kzjy2ot2q1Gk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0f06de-dark.svg"><img alt="Fever · The Black Keys" src="assets/track-4-0f06de-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5iItYl3Q6wCnKVfpK1uNVf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0f06de-dark.svg"><img alt="The Suburbs · Arcade Fire" src="assets/track-5-0f06de-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1C2QJNTmsTxCDBuIgai8QV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0f06de-dark.svg"><img alt="Resistance · Muse" src="assets/track-6-0f06de-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,115 commits</summary>
+<summary><b>2026</b> · 3,116 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 171 commits</summary>
+<summary>December 2026 · 172 commits</summary>
 <br>
 
 <picture>
