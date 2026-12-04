@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-00b7f5-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-00b7f5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2wRUcz4VXKRhhfud8aNCMe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-00b7f5-dark.svg"><img alt="Lights · Interpol" src="assets/track-0-00b7f5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/76Je5Wklky23mVoxiRszcN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-00b7f5-dark.svg"><img alt="Walk · Foo Fighters" src="assets/track-1-00b7f5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7LNcmUBFabNuUX6HzPekry"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-00b7f5-dark.svg"><img alt="This Is Not The End · The Bravery" src="assets/track-2-00b7f5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7z2Xur2O6Dy9mh8oSauXa2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-00b7f5-dark.svg"><img alt="Harder, Better, Faster, Stronger - Alive Radio Edit 2007 · Daft Punk" src="assets/track-3-00b7f5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0MsrWnxQZxPAcov7c74sSo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-00b7f5-dark.svg"><img alt="Holiday / Boulevard of Broken Dreams · Green Day" src="assets/track-4-00b7f5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5GKVcvTgnFYtfh25qKQtRg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-00b7f5-dark.svg"><img alt="One Way Trigger · The Strokes" src="assets/track-5-00b7f5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0j3obufLXq5toSs592dX9U"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-00b7f5-dark.svg"><img alt="Bliss · Muse" src="assets/track-6-00b7f5-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a5054a-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a5054a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1sDWrGEH1ZSDujiwe05AO6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a5054a-dark.svg"><img alt="Hurricane 2.0 · Thirty Seconds To Mars, Kanye West" src="assets/track-0-a5054a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5gfmEhfgMIcV3He1wgDGJY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a5054a-dark.svg"><img alt="Side · Travis" src="assets/track-1-a5054a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7KsZHCfOitA5V9oQYVdltG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a5054a-dark.svg"><img alt="Everything Now · Arcade Fire" src="assets/track-2-a5054a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6Vkn98iI3sfATzdacZ307z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a5054a-dark.svg"><img alt="Song to Say Goodbye · Placebo" src="assets/track-3-a5054a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1A8SxnqRK3qabmuN2qxIpa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a5054a-dark.svg"><img alt="Spaceman · The Killers" src="assets/track-4-a5054a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5YXr4AGfUQpLSxtFSsKUh6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a5054a-dark.svg"><img alt="Map of the Problematique · Muse" src="assets/track-5-a5054a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2wRUcz4VXKRhhfud8aNCMe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a5054a-dark.svg"><img alt="Lights · Interpol" src="assets/track-6-a5054a-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,114 commits</summary>
+<summary><b>2026</b> · 3,115 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 170 commits</summary>
+<summary>December 2026 · 171 commits</summary>
 <br>
 
 <picture>
