@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-be257f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-be257f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7pmahAnqScI4MjbQiZZqei"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-be257f-dark.svg"><img alt="This Picture · Placebo" src="assets/track-0-be257f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1L2s8JRlBAJG3HQ9reqCt4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-be257f-dark.svg"><img alt="Everything Is Wrong · Interpol" src="assets/track-1-be257f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6nI1qWkwd3KF3q6RFbmL0B"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-be257f-dark.svg"><img alt="Sordid Affair · Röyksopp, Man Without Country" src="assets/track-2-be257f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5XpJOQgVEuM1FzgeGXzUvk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-be257f-dark.svg"><img alt="Butterflies &amp; Hurricanes · Muse" src="assets/track-3-be257f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3H3cOQ6LBLSvmcaV7QkZEu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-be257f-dark.svg"><img alt="Aerodynamic · Daft Punk" src="assets/track-4-be257f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3zwmW1gM4E8FlHXV5nE16u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-be257f-dark.svg"><img alt="Be Yourself · Audioslave" src="assets/track-5-be257f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/57Xjny5yNzAcsxnusKmAfA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-be257f-dark.svg"><img alt="Reptilia · The Strokes" src="assets/track-6-be257f-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-63cf7f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-63cf7f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5GKVcvTgnFYtfh25qKQtRg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-63cf7f-dark.svg"><img alt="One Way Trigger · The Strokes" src="assets/track-0-63cf7f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0j3obufLXq5toSs592dX9U"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-63cf7f-dark.svg"><img alt="Bliss · Muse" src="assets/track-1-63cf7f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7uMZy0bALAdneerERyr7Ks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-63cf7f-dark.svg"><img alt="Reflektor · Arcade Fire" src="assets/track-2-63cf7f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/15Trb1S2FDZSMLDzWfnlbg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-63cf7f-dark.svg"><img alt="Promises · The Cranberries" src="assets/track-3-63cf7f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1XsS266JiQtoqqLdlgD17V"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-63cf7f-dark.svg"><img alt="Miss Atomic Bomb · The Killers" src="assets/track-4-63cf7f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7pmahAnqScI4MjbQiZZqei"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-63cf7f-dark.svg"><img alt="This Picture · Placebo" src="assets/track-5-63cf7f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1L2s8JRlBAJG3HQ9reqCt4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-63cf7f-dark.svg"><img alt="Everything Is Wrong · Interpol" src="assets/track-6-63cf7f-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,110 commits</summary>
+<summary><b>2026</b> · 3,114 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 166 commits</summary>
+<summary>December 2026 · 170 commits</summary>
 <br>
 
 <picture>
