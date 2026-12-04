@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-8210e7-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-8210e7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2rkUhGw5iWbBY1PE5AnCl8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-8210e7-dark.svg"><img alt="Way Too Self Aware · Ian Asher" src="assets/track-0-8210e7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2o4jEBE8I1hk3BGkzcBGJP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-8210e7-dark.svg"><img alt="Say My Name - Extended Remix · Morgan Seatree, Florence + The Machine" src="assets/track-1-8210e7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0cw2yWwjKsfrXRV6d9veuc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-8210e7-dark.svg"><img alt="Real Love · Retrowaves" src="assets/track-2-8210e7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7aHchxAlDSkmmoa57CR3U5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-8210e7-dark.svg"><img alt="I GOT U · FUZION" src="assets/track-3-8210e7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1gJbFyxVnTF8RTGCLyQxCL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-8210e7-dark.svg"><img alt="Million Voices - Radio Edit · Otto Knows" src="assets/track-4-8210e7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5oWfXmdrVX0AMwEdJ8iSBf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-8210e7-dark.svg"><img alt="Who do u? · JACK MARLOW, Phantom Records" src="assets/track-5-8210e7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3zEtrCrypOOIWKEapaTpq5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-8210e7-dark.svg"><img alt="Think About Us · Sonny Fodera, D.O.D, Poppy Baskcomb" src="assets/track-6-8210e7-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-4097d9-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-4097d9-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/354Cv7huFJnlEdVAHvhH3Q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-4097d9-dark.svg"><img alt="Stars On The Roof (feat. MOMO) · Alcemist, MoMo" src="assets/track-0-4097d9-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5BTZSG989vO5PR8El2kMqW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-4097d9-dark.svg"><img alt="take it from the starz - Slowed &amp; reverb · Roman Nasenmensch, domi4wave" src="assets/track-1-4097d9-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5kJ4BWZ9Y1qFIwwTbMIxYX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-4097d9-dark.svg"><img alt="The Difference · Flume, Toro y Moi" src="assets/track-2-4097d9-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6R6hTWiAgxHrZ9NmO8bK5W"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-4097d9-dark.svg"><img alt="Free Bird · MOONLGHT" src="assets/track-3-4097d9-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7MiYLZvbCDXWyxSxBGXOlI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-4097d9-dark.svg"><img alt="Glow · nimino" src="assets/track-4-4097d9-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1xtDflWAisSMU7k6QHG71U"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-4097d9-dark.svg"><img alt="Rain · FISHER" src="assets/track-5-4097d9-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2rkUhGw5iWbBY1PE5AnCl8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-4097d9-dark.svg"><img alt="Way Too Self Aware · Ian Asher" src="assets/track-6-4097d9-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,102 commits</summary>
+<summary><b>2026</b> · 3,103 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 158 commits</summary>
+<summary>December 2026 · 159 commits</summary>
 <br>
 
 <picture>
