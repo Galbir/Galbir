@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0bb520-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0bb520-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/59NraMJsLaMCVtwXTSia8i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0bb520-dark.svg"><img alt="Prada · cassö, RAYE, D-Block Europe" src="assets/track-0-0bb520-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7oncLeIzUPgJf4a6jm1c3e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0bb520-dark.svg"><img alt="THIS FEELING · DJ Anemia, crier, sixnite" src="assets/track-1-0bb520-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6CGMZijOAZvTXG21T8t6R0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0bb520-dark.svg"><img alt="Innerbloom · RÜFÜS DU SOL" src="assets/track-2-0bb520-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2JI4l38QEH9Qi7OtC21H3a"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0bb520-dark.svg"><img alt="Losing My Head - CamrinWatsin Remix · BL3SS, CamrinWatsin" src="assets/track-3-0bb520-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6f0SWrG8zPQVda02f9yaQO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0bb520-dark.svg"><img alt="Running Around - Niall T Remix · Ely Oaks, Niall T" src="assets/track-4-0bb520-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4Gqp0DHBr6S0Xs5yruqOWu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0bb520-dark.svg"><img alt="HOT N COLD · xxtristanxo" src="assets/track-5-0bb520-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5oWdQV5ydvmB4uwDgJrDov"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0bb520-dark.svg"><img alt="Side To Side · nate band" src="assets/track-6-0bb520-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-fb2bc4-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-fb2bc4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7D1Dq1oEmlKNJltvzTL0wN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-fb2bc4-dark.svg"><img alt="Roadgame · Kavinsky" src="assets/track-0-fb2bc4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7falOwHJ9MjskdcNehIh79"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-fb2bc4-dark.svg"><img alt="Nothing In My Way · Keane" src="assets/track-1-fb2bc4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1fr92Vupmcs2vgLMFVQ7rd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-fb2bc4-dark.svg"><img alt="In the Shadows · The Rasmus" src="assets/track-2-fb2bc4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2qkmPUG7ARsRwhVICQVwQS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-fb2bc4-dark.svg"><img alt="Mercy · Muse" src="assets/track-3-fb2bc4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6r9tjMWLv8fNdZKKTnqCEr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-fb2bc4-dark.svg"><img alt="Follow Me · Muse" src="assets/track-4-fb2bc4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2FAZskT9yRjp2Oow9szJD8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-fb2bc4-dark.svg"><img alt="The Days - NOTION Remix · Chrystal, NOTION" src="assets/track-5-fb2bc4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0ImbQLAtjkPQmVxEsGNFDK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-fb2bc4-dark.svg"><img alt="369 · lsav" src="assets/track-6-fb2bc4-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,107 commits</summary>
+<summary><b>2026</b> · 3,110 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 163 commits</summary>
+<summary>December 2026 · 166 commits</summary>
 <br>
 
 <picture>
