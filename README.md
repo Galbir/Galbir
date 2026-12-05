@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-761b05-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-761b05-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3O40kUWNXfoIPMzU0eojn0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-761b05-dark.svg"><img alt="I Care · PALASTIC, Youkii" src="assets/track-0-761b05-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4SaF5wkTGNZq9y74oDMt5T"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-761b05-dark.svg"><img alt="Jealous Girl · overtones" src="assets/track-1-761b05-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/31wPuZZK6eH4h1kgfM8HSp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-761b05-dark.svg"><img alt="Drive All Night · Leo Stannard, Banyan" src="assets/track-2-761b05-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5H5wa2EQJyOkR0ghHZDcNI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-761b05-dark.svg"><img alt="Midnight Sun · Jan Blomqvist, Natascha Polké" src="assets/track-3-761b05-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7Dx32Vmx6GmOIDQ42vhbgq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-761b05-dark.svg"><img alt="LOST MYSELF · Palm" src="assets/track-4-761b05-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5Bvm3jjiMal1ME0flasrBV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-761b05-dark.svg"><img alt="Spellbound · oskar med k" src="assets/track-5-761b05-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2nVObDdEcHwMsWjq30YWbq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-761b05-dark.svg"><img alt="I need your kiss (sadagain version) · sadagain, iilliaa" src="assets/track-6-761b05-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-725855-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-725855-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1SDhiSzYZcx1ElXLuYtv28"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-725855-dark.svg"><img alt="Nobody Like You · Sistek" src="assets/track-0-725855-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0C6Sbwuo42ebcvGWeWCSEq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-725855-dark.svg"><img alt="Sweet Release · Nu Aspect" src="assets/track-1-725855-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0m8Omm0FXuRZElVulv44nr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-725855-dark.svg"><img alt="Burn Me Down · Matteo Cole" src="assets/track-2-725855-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2B4Z3Ynr4GsNE1S6EiMWZF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-725855-dark.svg"><img alt="Not The Same · Nitefreak, Imad, Clubhouse" src="assets/track-3-725855-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/053L7EmQMu2i4en1eMYN8X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-725855-dark.svg"><img alt="gonna have a good time · NOVEMBER KID" src="assets/track-4-725855-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1Ko0EfBeoXS20g6EGKtCzL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-725855-dark.svg"><img alt="Sun Is Dark · Jend, Paccu, Nosi" src="assets/track-5-725855-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6gOR8xTSQWEMfEJa7r52k7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-725855-dark.svg"><img alt="Tell Me · Tinlicker, Helsloot, Hero Baldwin" src="assets/track-6-725855-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,139 commits</summary>
+<summary><b>2026</b> · 3,140 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 195 commits</summary>
+<summary>December 2026 · 196 commits</summary>
 <br>
 
 <picture>
