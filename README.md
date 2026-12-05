@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-8438a8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-8438a8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3C2OYWQFRVEo4QoHZKTNBK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-8438a8-dark.svg"><img alt="You · BUNT., Oaks" src="assets/track-0-8438a8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0iO3MK16dW2cpeTJ1SNaua"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-8438a8-dark.svg"><img alt="Kickin&#39; You Out · Mohtiv" src="assets/track-1-8438a8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4mD6xnWbbhIjVZe4E7oDkk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-8438a8-dark.svg"><img alt="Inner Light · PALASTIC, Malou" src="assets/track-2-8438a8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6YAD96LzVMdGPIOdiIrdeJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-8438a8-dark.svg"><img alt="Only For A Moment · Rezident, Ekko" src="assets/track-3-8438a8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1UgdbBodMzelhIKzUI87sU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-8438a8-dark.svg"><img alt="Starz (DnB Remix) · Marz Fay, Gravagerz" src="assets/track-4-8438a8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4PIdTFeeNnJ87nKOf1djuG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-8438a8-dark.svg"><img alt="Want U · Hayley May" src="assets/track-5-8438a8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1SDhiSzYZcx1ElXLuYtv28"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-8438a8-dark.svg"><img alt="Nobody Like You · Sistek" src="assets/track-6-8438a8-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e9ffe4-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e9ffe4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2Ud0U3EGKc2phvO5XTwusv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e9ffe4-dark.svg"><img alt="All Good Things (Come To An End) · Ian Asher, Nelly Furtado" src="assets/track-0-e9ffe4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3p4nKrnEv1LprXB3SjoYtU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e9ffe4-dark.svg"><img alt="TRIPPIN · BUNT., Mapei" src="assets/track-1-e9ffe4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3C2OYWQFRVEo4QoHZKTNBK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e9ffe4-dark.svg"><img alt="You · BUNT., Oaks" src="assets/track-2-e9ffe4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3C2OYWQFRVEo4QoHZKTNBK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e9ffe4-dark.svg"><img alt="You · BUNT., Oaks" src="assets/track-3-e9ffe4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0iO3MK16dW2cpeTJ1SNaua"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e9ffe4-dark.svg"><img alt="Kickin&#39; You Out · Mohtiv" src="assets/track-4-e9ffe4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4mD6xnWbbhIjVZe4E7oDkk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e9ffe4-dark.svg"><img alt="Inner Light · PALASTIC, Malou" src="assets/track-5-e9ffe4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6YAD96LzVMdGPIOdiIrdeJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e9ffe4-dark.svg"><img alt="Only For A Moment · Rezident, Ekko" src="assets/track-6-e9ffe4-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,143 commits</summary>
+<summary><b>2026</b> · 3,145 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 199 commits</summary>
+<summary>December 2026 · 201 commits</summary>
 <br>
 
 <picture>
