@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-9b575c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-9b575c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0xm1wgBPTMGXLUZklPLnXH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-9b575c-dark.svg"><img alt="I Should Say It More · nimino, Manta" src="assets/track-0-9b575c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3nEHrvNNtgLv9rneTAYVr4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-9b575c-dark.svg"><img alt="Heaven Takes You Home (feat. Connie Constance) · Swedish House Mafia, Constance Power" src="assets/track-1-9b575c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3IrEUnKdWe4OVwROb1PcYJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-9b575c-dark.svg"><img alt="Lost My Mind (Wake Up) - Sped Up · BUNT., Elley Duhé" src="assets/track-2-9b575c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/233AL29SR6QWnD7hu7ylbf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-9b575c-dark.svg"><img alt="Innerbloom - Radio Edit · RÜFÜS DU SOL" src="assets/track-3-9b575c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2aahxM4jGWFWgMzmHpelAR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-9b575c-dark.svg"><img alt="Caught in a Dream · PALASTIC, LissA" src="assets/track-4-9b575c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5SnGzL6HUhPi68muTOttIf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-9b575c-dark.svg"><img alt="Lose U · Toby Romeo" src="assets/track-5-9b575c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/45Q6hkvGtzW0VUybDnQ4n8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-9b575c-dark.svg"><img alt="Beyond the Fire · Don Diablo" src="assets/track-6-9b575c-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6edf61-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6edf61-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4d6ygyMfUH4UFPJCQjVvIL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6edf61-dark.svg"><img alt="Deep Dive · Devault, Amanda Cy" src="assets/track-0-6edf61-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3GfBcRN3VaIa52Q6MsavH0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6edf61-dark.svg"><img alt="World Away · Gryffin, BUNT., Inéz" src="assets/track-1-6edf61-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0xm1wgBPTMGXLUZklPLnXH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6edf61-dark.svg"><img alt="I Should Say It More · nimino, Manta" src="assets/track-2-6edf61-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0xm1wgBPTMGXLUZklPLnXH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6edf61-dark.svg"><img alt="I Should Say It More · nimino, Manta" src="assets/track-3-6edf61-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3nEHrvNNtgLv9rneTAYVr4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6edf61-dark.svg"><img alt="Heaven Takes You Home (feat. Connie Constance) · Swedish House Mafia, Constance Power" src="assets/track-4-6edf61-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3IrEUnKdWe4OVwROb1PcYJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6edf61-dark.svg"><img alt="Lost My Mind (Wake Up) - Sped Up · BUNT., Elley Duhé" src="assets/track-5-6edf61-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/233AL29SR6QWnD7hu7ylbf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6edf61-dark.svg"><img alt="Innerbloom - Radio Edit · RÜFÜS DU SOL" src="assets/track-6-6edf61-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,152 commits</summary>
+<summary><b>2026</b> · 3,153 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 208 commits</summary>
+<summary>December 2026 · 209 commits</summary>
 <br>
 
 <picture>
