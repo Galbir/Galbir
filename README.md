@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-52409c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-52409c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3k5VWLIsJQFYrJvIrNLLvK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-52409c-dark.svg"><img alt="Stone Cold Eyes · it&#39;s murph, Emi Grace" src="assets/track-0-52409c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6O1Amd1GbUPMg2ugA4OIqh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-52409c-dark.svg"><img alt="Back To The Start · BUNT." src="assets/track-1-52409c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0ZMVSRo8B2YsSAPSaJKUHR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-52409c-dark.svg"><img alt="Heaven Takes You Home / Sweet Disposition - Live from Copenhagen · Swedish House Mafia, Constance Power" src="assets/track-2-52409c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7llZVQYBisJhCJsuqwBiqj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-52409c-dark.svg"><img alt="XOXO · Jambe" src="assets/track-3-52409c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1i2mlzAv7HAAMMSZyUJ2B2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-52409c-dark.svg"><img alt="collide · Łaszewo" src="assets/track-4-52409c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2nrJYak41L06ktuU9hTJ7J"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-52409c-dark.svg"><img alt="Pressure · RÜFÜS DU SOL" src="assets/track-5-52409c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6eR06YmHylV4pUDgx5lprq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-52409c-dark.svg"><img alt="Extreme · Distant Matter" src="assets/track-6-52409c-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3b11ad-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3b11ad-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2TqS20VNPIvHaZunaQPu0x"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3b11ad-dark.svg"><img alt="Like I Do · Distant Matter" src="assets/track-0-3b11ad-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/40DTJXQxwP1ZeeKFvZsbct"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3b11ad-dark.svg"><img alt="Black Friday - pretty like the sun (Extended Mix) · Lost Frequencies, Tom Odell" src="assets/track-1-3b11ad-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0hEGq8206xu2UZyezFq2PI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3b11ad-dark.svg"><img alt="Bonnie and Clyde · CH4YN" src="assets/track-2-3b11ad-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2M7S8QWAYNkYiA6lSl47YB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3b11ad-dark.svg"><img alt="SET ME FREE · Mattilo" src="assets/track-3-3b11ad-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7E4k65CjSEhmEUZ0y2E47A"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3b11ad-dark.svg"><img alt="WHEN IT COMES TO YOU · Angrybaby" src="assets/track-4-3b11ad-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3k5VWLIsJQFYrJvIrNLLvK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3b11ad-dark.svg"><img alt="Stone Cold Eyes · it&#39;s murph, Emi Grace" src="assets/track-5-3b11ad-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3k5VWLIsJQFYrJvIrNLLvK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3b11ad-dark.svg"><img alt="Stone Cold Eyes · it&#39;s murph, Emi Grace" src="assets/track-6-3b11ad-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,199 commits</summary>
+<summary><b>2026</b> · 3,201 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 255 commits</summary>
+<summary>December 2026 · 257 commits</summary>
 <br>
 
 <picture>
