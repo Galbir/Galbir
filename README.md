@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-bda74f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-bda74f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0kKk2akuL2DG4UYYnqcJjo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-bda74f-dark.svg"><img alt="Deep End · AREZRA" src="assets/track-0-bda74f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4BsN2VLlvd3BBJCt7gpwkc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-bda74f-dark.svg"><img alt="Iris in the Dark · Just A Gent, McCall" src="assets/track-1-bda74f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2GSGc1lf37UFXjCTGMHk6t"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-bda74f-dark.svg"><img alt="Feel It · HGZ" src="assets/track-2-bda74f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4ESPuOrSsRcBISzcMlzmY5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-bda74f-dark.svg"><img alt="Sad (feat. Afrojack) · Chico Rose, AFROJACK" src="assets/track-3-bda74f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3ednMd3Kh4XtMwuyzlsJT1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-bda74f-dark.svg"><img alt="Morning · Xad" src="assets/track-4-bda74f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1xqbdoQipgmgFnGpCAtfrz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-bda74f-dark.svg"><img alt="Alone Again (feat. PollyAnna) · Yves V, SESA, PollyAnna" src="assets/track-5-bda74f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4gJNQWDwtrjL0RuWeidraU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-bda74f-dark.svg"><img alt="Off The Deep End · Robby East" src="assets/track-6-bda74f-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-393402-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-393402-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4gdp8cuXyhkr0bgtL9kCkZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-393402-dark.svg"><img alt="Superman · VINAI, Paolo Pellegrino, Shibui" src="assets/track-0-393402-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2jHqz0XXugOGhpaRS4tT62"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-393402-dark.svg"><img alt="Desire (feat. She Keeps Bees) · Deepend, She Keeps Bees" src="assets/track-1-393402-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3iAjg1qlJ4QIlC1cDxzoD7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-393402-dark.svg"><img alt="Cry · OSVISS" src="assets/track-2-393402-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1R1JeXOpEA9EpKr76ucscT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-393402-dark.svg"><img alt="Santeria (feat. DIVMOND) · Cafe Disko, DIVMOND" src="assets/track-3-393402-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/44Qq2NjdXIHxuVRjiA7blC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-393402-dark.svg"><img alt="Come and Break · ZIZ" src="assets/track-4-393402-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4GK0EzAasrQcBFrynN0Tcu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-393402-dark.svg"><img alt="Pieces - LOVRA Remix · AVAION, LOVRA" src="assets/track-5-393402-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4IFVplvRLAn69HIkuIVe8G"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-393402-dark.svg"><img alt="Hello It&#39;s Me (Taj) [feat. SAVU] · BLR, POOK, SAVU" src="assets/track-6-393402-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,214 commits</summary>
+<summary><b>2026</b> · 3,215 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 270 commits</summary>
+<summary>December 2026 · 271 commits</summary>
 <br>
 
 <picture>
