@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ba6055-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ba6055-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0dfy8LYDzGRC2TMMde0vex"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ba6055-dark.svg"><img alt="Don&#39;t Hurt (feat. Brezy) · Mike Williams, Brezy" src="assets/track-0-ba6055-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5cskUNcCfitqnYY2rmUzmf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ba6055-dark.svg"><img alt="Wildfire - Festival Mix · BLR" src="assets/track-1-ba6055-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4m9myQ3JGGwACz77xFxNgJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ba6055-dark.svg"><img alt="Goodbye · AREZRA" src="assets/track-2-ba6055-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0byVwDJSO6TGp1hGYRQiFy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ba6055-dark.svg"><img alt="Paris Lights · Blue Neuville, Leavs" src="assets/track-3-ba6055-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0ou367q5bmco9pZNxq80iD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ba6055-dark.svg"><img alt="Day &#39;N&#39; Nite - Martin Jensen Edit · Stefy De Cicco, Ben Hamilton, Martin Jensen" src="assets/track-4-ba6055-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3bf4UV5w8QFjaADvEgxl3Y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ba6055-dark.svg"><img alt="Old Friend · Elderbrook" src="assets/track-5-ba6055-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6DXZrrAD3AXHvPi24pLKEp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ba6055-dark.svg"><img alt="No Way Out · DNMO, Noy Markel" src="assets/track-6-ba6055-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-bda74f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-bda74f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0kKk2akuL2DG4UYYnqcJjo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-bda74f-dark.svg"><img alt="Deep End · AREZRA" src="assets/track-0-bda74f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4BsN2VLlvd3BBJCt7gpwkc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-bda74f-dark.svg"><img alt="Iris in the Dark · Just A Gent, McCall" src="assets/track-1-bda74f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2GSGc1lf37UFXjCTGMHk6t"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-bda74f-dark.svg"><img alt="Feel It · HGZ" src="assets/track-2-bda74f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4ESPuOrSsRcBISzcMlzmY5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-bda74f-dark.svg"><img alt="Sad (feat. Afrojack) · Chico Rose, AFROJACK" src="assets/track-3-bda74f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3ednMd3Kh4XtMwuyzlsJT1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-bda74f-dark.svg"><img alt="Morning · Xad" src="assets/track-4-bda74f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1xqbdoQipgmgFnGpCAtfrz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-bda74f-dark.svg"><img alt="Alone Again (feat. PollyAnna) · Yves V, SESA, PollyAnna" src="assets/track-5-bda74f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4gJNQWDwtrjL0RuWeidraU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-bda74f-dark.svg"><img alt="Off The Deep End · Robby East" src="assets/track-6-bda74f-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,213 commits</summary>
+<summary><b>2026</b> · 3,214 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 269 commits</summary>
+<summary>December 2026 · 270 commits</summary>
 <br>
 
 <picture>
