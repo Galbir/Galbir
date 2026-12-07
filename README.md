@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c8f9d5-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c8f9d5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5bPS6jjW7EiuU5f1NE603y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c8f9d5-dark.svg"><img alt="L&#39;envol · Møme" src="assets/track-0-c8f9d5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6mhH5tIcYXSiTkAtsyNxHl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c8f9d5-dark.svg"><img alt="Heavenly High · Weltmusik, Freddie Dickson" src="assets/track-1-c8f9d5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/72qxEUi7QVUEjImCmOc3S5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c8f9d5-dark.svg"><img alt="Lumière Sauvage · SAFARI SURFERS" src="assets/track-2-c8f9d5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5EIW4sJoX49Oc5aDE6slus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c8f9d5-dark.svg"><img alt="Slopes · Polar Inc., Hannah Ray" src="assets/track-3-c8f9d5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/72lUxaRRDEmKungYLgLXOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c8f9d5-dark.svg"><img alt="THE MOON // 3:49AM · Mokado" src="assets/track-4-c8f9d5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4gay6ybnbQ6Dga4OJv36oL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c8f9d5-dark.svg"><img alt="Where The Sea Swings In Like An Iron Gate - Edit · Kidnap" src="assets/track-5-c8f9d5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4KkQCzSnHFcfpe8Wboj7lG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c8f9d5-dark.svg"><img alt="Forevermore · Ourson" src="assets/track-6-c8f9d5-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ca6dee-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5VA2c8Aar01z7Lxzkkis1f"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ca6dee-dark.svg"><img alt="Magical · ERIICE" src="assets/track-0-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/10UOI54T2mHd5i9Du9Yxw2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ca6dee-dark.svg"><img alt="Found You · Ourson" src="assets/track-1-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2FKFcEuDVL4UTnkCRmqmcm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ca6dee-dark.svg"><img alt="Juri · Parra for Cuva" src="assets/track-2-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4HNNkyJkpywka1pVKXfqhO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ca6dee-dark.svg"><img alt="Sirens Scene · Last Sun" src="assets/track-3-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1GwJKkSgXinLL8cFJl2U1q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ca6dee-dark.svg"><img alt="Some Good Here · Rinzen, Wennink" src="assets/track-4-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0PXHzDJxj9e84XxHOBZFfP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ca6dee-dark.svg"><img alt="Playa Ride · Parra for Cuva" src="assets/track-5-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3uGrhZEJ6Rc3c7aq0da6Y3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ca6dee-dark.svg"><img alt="Empty world · Bleu nuage" src="assets/track-6-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,210 commits</summary>
+<summary><b>2026</b> · 3,211 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 266 commits</summary>
+<summary>December 2026 · 267 commits</summary>
 <br>
 
 <picture>
