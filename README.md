@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ca6dee-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5VA2c8Aar01z7Lxzkkis1f"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ca6dee-dark.svg"><img alt="Magical · ERIICE" src="assets/track-0-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/10UOI54T2mHd5i9Du9Yxw2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ca6dee-dark.svg"><img alt="Found You · Ourson" src="assets/track-1-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2FKFcEuDVL4UTnkCRmqmcm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ca6dee-dark.svg"><img alt="Juri · Parra for Cuva" src="assets/track-2-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4HNNkyJkpywka1pVKXfqhO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ca6dee-dark.svg"><img alt="Sirens Scene · Last Sun" src="assets/track-3-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1GwJKkSgXinLL8cFJl2U1q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ca6dee-dark.svg"><img alt="Some Good Here · Rinzen, Wennink" src="assets/track-4-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0PXHzDJxj9e84XxHOBZFfP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ca6dee-dark.svg"><img alt="Playa Ride · Parra for Cuva" src="assets/track-5-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3uGrhZEJ6Rc3c7aq0da6Y3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ca6dee-dark.svg"><img alt="Empty world · Bleu nuage" src="assets/track-6-ca6dee-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-38e51e-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-38e51e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7GRkYO4aU3Dqx1mvIUt9kW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-38e51e-dark.svg"><img alt="Let Go Of Your Pain · Trilucid" src="assets/track-0-38e51e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6gVyR8DjaSZ9fQ91981631"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-38e51e-dark.svg"><img alt="Take the Risk · ODNP" src="assets/track-1-38e51e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/74zddYeCEHW8ORcr4t1O8K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-38e51e-dark.svg"><img alt="Place de l&#39;étoile · Triomphe" src="assets/track-2-38e51e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2bqWo67hUC1mXH3HycjtOj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-38e51e-dark.svg"><img alt="Staring at the Sun · Elderbrook, Rules" src="assets/track-3-38e51e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/52TcdpPgDycQOkBqGnrX6X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-38e51e-dark.svg"><img alt="Moment · Udipta" src="assets/track-4-38e51e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5NQMv0smXYCkzRAY1IbzIN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-38e51e-dark.svg"><img alt="The Sun · Nohr" src="assets/track-5-38e51e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3j953XKbVdcHUhwPeUVXmT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-38e51e-dark.svg"><img alt="Iceberg · Anderholm" src="assets/track-6-38e51e-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,211 commits</summary>
+<summary><b>2026</b> · 3,212 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 267 commits</summary>
+<summary>December 2026 · 268 commits</summary>
 <br>
 
 <picture>
