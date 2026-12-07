@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-66e415-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-66e415-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/00KPugdklpcrFNnjWlXjj2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-66e415-dark.svg"><img alt="Euphoria · heylucas" src="assets/track-0-66e415-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5G6hjIhDxtw1pf7nTLUFXs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-66e415-dark.svg"><img alt="Innerbloom · Weir, Tanner Fruit, Cassie Wilson" src="assets/track-1-66e415-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2OM7V6HfazpW9AkVEF00GX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-66e415-dark.svg"><img alt="u love me too · giant cactus" src="assets/track-2-66e415-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4mNicCYus2zFdelOmKn2BV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-66e415-dark.svg"><img alt="Delirious · Anderholm, Alexandra Pride" src="assets/track-3-66e415-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2xiTtnbbgaEOfRYn32Kjwo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-66e415-dark.svg"><img alt="Sundown · H:dn" src="assets/track-4-66e415-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1wrR8jLtLyqnzhJQmpWOKu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-66e415-dark.svg"><img alt="Wish You Were Here · Ourson" src="assets/track-5-66e415-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3WdzsAb3OzEBrQArVgrmSA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-66e415-dark.svg"><img alt="The Loved Are Never Lost · Trilucid" src="assets/track-6-66e415-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-19fc93-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-19fc93-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6VFB47U3tyRDfU2FtZIF9w"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-19fc93-dark.svg"><img alt="Passenger · Pausé" src="assets/track-0-19fc93-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/46X9WB1b42Wbtzqaw1MRbi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-19fc93-dark.svg"><img alt="Soon You&#39;ll Be Gone - Vocal Mix · Tinlicker, Thomas Oliver" src="assets/track-1-19fc93-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2RZN63GgyVrQ92zu7Ct5Ki"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-19fc93-dark.svg"><img alt="The Quiet Strength of a Broken Dream · Ourson" src="assets/track-2-19fc93-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/13ig972QATBESPeXuhTsoz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-19fc93-dark.svg"><img alt="Out Of Touch - Tinlicker Remix · CUT_, Tinlicker" src="assets/track-3-19fc93-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2kmuueC57xmykm6SY11259"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-19fc93-dark.svg"><img alt="Closer · Last Sun" src="assets/track-4-19fc93-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4Wv7UgnJcQ1shXBW9TBuEs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-19fc93-dark.svg"><img alt="Stay High · Tom Kha" src="assets/track-5-19fc93-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5A63vcvr7DvpX94GPPn5MI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-19fc93-dark.svg"><img alt="About You · Nohr, AMRAC" src="assets/track-6-19fc93-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,208 commits</summary>
+<summary><b>2026</b> · 3,209 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 264 commits</summary>
+<summary>December 2026 · 265 commits</summary>
 <br>
 
 <picture>
