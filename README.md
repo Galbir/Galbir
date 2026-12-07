@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-393402-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-393402-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4gdp8cuXyhkr0bgtL9kCkZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-393402-dark.svg"><img alt="Superman · VINAI, Paolo Pellegrino, Shibui" src="assets/track-0-393402-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2jHqz0XXugOGhpaRS4tT62"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-393402-dark.svg"><img alt="Desire (feat. She Keeps Bees) · Deepend, She Keeps Bees" src="assets/track-1-393402-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3iAjg1qlJ4QIlC1cDxzoD7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-393402-dark.svg"><img alt="Cry · OSVISS" src="assets/track-2-393402-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1R1JeXOpEA9EpKr76ucscT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-393402-dark.svg"><img alt="Santeria (feat. DIVMOND) · Cafe Disko, DIVMOND" src="assets/track-3-393402-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/44Qq2NjdXIHxuVRjiA7blC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-393402-dark.svg"><img alt="Come and Break · ZIZ" src="assets/track-4-393402-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4GK0EzAasrQcBFrynN0Tcu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-393402-dark.svg"><img alt="Pieces - LOVRA Remix · AVAION, LOVRA" src="assets/track-5-393402-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4IFVplvRLAn69HIkuIVe8G"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-393402-dark.svg"><img alt="Hello It&#39;s Me (Taj) [feat. SAVU] · BLR, POOK, SAVU" src="assets/track-6-393402-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ac8c8f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ac8c8f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2t0u8VRQ4a55OOIi5TU0GD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ac8c8f-dark.svg"><img alt="Valleys · ZenAware" src="assets/track-0-ac8c8f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6nqTEnJRtnWRzg4wBzJez7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ac8c8f-dark.svg"><img alt="Find Me · Trinix Remix" src="assets/track-1-ac8c8f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2Q80HCE66eNiXMJWMkE4xw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ac8c8f-dark.svg"><img alt="Running Out of Love · Jubël" src="assets/track-2-ac8c8f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/79zshLLUoqncCBkd9YfVUE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ac8c8f-dark.svg"><img alt="Light · Jerome" src="assets/track-3-ac8c8f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4jYJyJFdibjwbKSeUyFKcZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ac8c8f-dark.svg"><img alt="Damn Good Life · Henri Purnell, Lars Beck, Stevyn, Jeoko" src="assets/track-4-ac8c8f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/51VL1dUoox5ocGg5ThJiZR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ac8c8f-dark.svg"><img alt="No Place · Biicla" src="assets/track-5-ac8c8f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3fGfSVWuM0nZtJrijEjbV9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ac8c8f-dark.svg"><img alt="There&#39;s No Me (Without You) (feat. Luther Jaymes) · 15grams, Luther Jaymes" src="assets/track-6-ac8c8f-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,215 commits</summary>
+<summary><b>2026</b> · 3,217 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 271 commits</summary>
+<summary>December 2026 · 273 commits</summary>
 <br>
 
 <picture>
