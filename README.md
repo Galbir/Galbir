@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a4cf69-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a4cf69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5oYm031dZRdM4SYiBdkoeX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a4cf69-dark.svg"><img alt="Forever · Last Sun" src="assets/track-0-a4cf69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4NJvhKZO5KNkfuB05HTWb0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a4cf69-dark.svg"><img alt="White Clouds · Adrien Kepler" src="assets/track-1-a4cf69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4NJvhKZO5KNkfuB05HTWb0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a4cf69-dark.svg"><img alt="White Clouds · Adrien Kepler" src="assets/track-2-a4cf69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4NJvhKZO5KNkfuB05HTWb0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a4cf69-dark.svg"><img alt="White Clouds · Adrien Kepler" src="assets/track-3-a4cf69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3zzaAAtkfGrGxrdZiatxcJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a4cf69-dark.svg"><img alt="Keep It Simple · Bleu Azur" src="assets/track-4-a4cf69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0mPLz6oWURHHidYmarQQhZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a4cf69-dark.svg"><img alt="Don&#39;t Be So Hard on Yourself · Ourson" src="assets/track-5-a4cf69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1lftkpNYXFdB5R04LfXsL3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a4cf69-dark.svg"><img alt="Walls · Monkey Safari" src="assets/track-6-a4cf69-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-67399c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-67399c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3D1gyyq9jqz3lYKrL7pxrS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-67399c-dark.svg"><img alt="Superlike · Crunkz" src="assets/track-0-67399c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4hbHCzJR32HSx0vgrIrkbR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-67399c-dark.svg"><img alt="Never Slow Down · Swanky Tunes" src="assets/track-1-67399c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1AfA0K7BLxceH7PjzcZdZc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-67399c-dark.svg"><img alt="Slow Burn · Moksi, Elayna Boynton" src="assets/track-2-67399c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5Vt2RvS1jDGbuMhQltnMQE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-67399c-dark.svg"><img alt="Oxygen · OSVISS" src="assets/track-3-67399c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6mkHrS6D5LUWkx9M6mKRqz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-67399c-dark.svg"><img alt="Quit · Mountain Bird" src="assets/track-4-67399c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1T4U8Q2DRfs6OUg8DEsRZf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-67399c-dark.svg"><img alt="Bad · Don Diablo, Zak Abel" src="assets/track-5-67399c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3bc4NEUWEk0aEZ7pKorINF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-67399c-dark.svg"><img alt="Fool · MOUNT, illian" src="assets/track-6-67399c-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,212 commits</summary>
+<summary><b>2026</b> · 3,213 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 268 commits</summary>
+<summary>December 2026 · 269 commits</summary>
 <br>
 
 <picture>
