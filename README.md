@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f9bb2e-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f9bb2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5KYkOTjScRqp0s65kMLDoN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f9bb2e-dark.svg"><img alt="Faded · Vincent Vega, TRØVES" src="assets/track-0-f9bb2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2PVJLpHeNU9cDreLWlXiyU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f9bb2e-dark.svg"><img alt="Please Talk to Me - Verbus Remix · Color The Night, Verbus" src="assets/track-1-f9bb2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4YXwvMkVmoNQR4UCn2VcEr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f9bb2e-dark.svg"><img alt="Virus · Eastblock Bitches, OBS" src="assets/track-2-f9bb2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3vrm4dNThrhQ0BArrLIUOV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f9bb2e-dark.svg"><img alt="Somebody&#39;s Watching Me · Chico Rose, 71 Digits" src="assets/track-3-f9bb2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3vmo19KqKjRzIQx5a3AfDU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f9bb2e-dark.svg"><img alt="Comfort Me (feat. MVRT) · BLR, MVRT" src="assets/track-4-f9bb2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0bMTKtealG3RZ6XVPnccPB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f9bb2e-dark.svg"><img alt="Rear View Mirror · WATEVA, Emily J" src="assets/track-5-f9bb2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/46lyJh9GYmWsHez3EsvmAx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f9bb2e-dark.svg"><img alt="Rise Up (feat. Vamero) · VINAI, VAMERO" src="assets/track-6-f9bb2e-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f5a70f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f5a70f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6QKpHmO41jkd9pTp0FfmHs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f5a70f-dark.svg"><img alt="UNETHICAL · Faouzia" src="assets/track-0-f5a70f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6QKpHmO41jkd9pTp0FfmHs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f5a70f-dark.svg"><img alt="UNETHICAL · Faouzia" src="assets/track-1-f5a70f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/60UOBX36zvPXAmNbccjhQS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f5a70f-dark.svg"><img alt="Habits (Stay High) (with Felix Samuel) · Jonasu, Felix Samuel" src="assets/track-2-f5a70f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/26TW9JZCPOwaMxUPasYLDa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f5a70f-dark.svg"><img alt="Sunflower (feat. PANE) · FILV, PANE" src="assets/track-3-f5a70f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7FqBvjxfFMdQKKKjYQMtj0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f5a70f-dark.svg"><img alt="Dearly Beloved · Rolipso" src="assets/track-4-f5a70f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0zKglYtDSBIeOP1RfCTAPv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f5a70f-dark.svg"><img alt="In Deep · Jyye" src="assets/track-5-f5a70f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6mj5yKntIEQwNOIFeT9Muw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f5a70f-dark.svg"><img alt="Death of Me (Davai Remix) · Brandon Jenner, Davai" src="assets/track-6-f5a70f-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,218 commits</summary>
+<summary><b>2026</b> · 3,219 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 274 commits</summary>
+<summary>December 2026 · 275 commits</summary>
 <br>
 
 <picture>
