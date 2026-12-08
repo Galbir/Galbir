@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-433221-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-433221-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2zWZLuKPDfn7vAjFjmv66y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-433221-dark.svg"><img alt="Walls Down · MEMBA, EVAN GIIA" src="assets/track-0-433221-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3lV6kAseAPZfjtqTykLqVS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-433221-dark.svg"><img alt="Your Soul · Hippie Sabotage" src="assets/track-1-433221-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4uF6SG8fPICVhgfKrYh0d0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-433221-dark.svg"><img alt="La La Land · Bryce Vine" src="assets/track-2-433221-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1QiRy0mG2vhJhnLuUAakMC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-433221-dark.svg"><img alt="Dennis Rodman · SAINt JHN" src="assets/track-3-433221-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/580VDxu67H9yZyBFyfpUrZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-433221-dark.svg"><img alt="Taking You Home · Tujamo, Kelvyn Colt" src="assets/track-4-433221-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6fVazKhR05IQGpyTDnyd3L"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-433221-dark.svg"><img alt="Eyes on You · Vwillz" src="assets/track-5-433221-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4yL9MMzw2ZMMakduhuqX3k"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-433221-dark.svg"><img alt="Phone Light Up · COTIS" src="assets/track-6-433221-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-4a4f4d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/40oAlYpWjFG0LdrhodVnRN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-4a4f4d-dark.svg"><img alt="Care At All · Bryce Vine" src="assets/track-0-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5DPASDOoVakOcD8EIhb46T"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-4a4f4d-dark.svg"><img alt="High Right Now (feat. Wiz Khalifa) - Remix · Tyla Yaweh, Wiz Khalifa" src="assets/track-1-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4wuCQX7JvAZLlrcmH4AeZF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-4a4f4d-dark.svg"><img alt="Cross Me (feat. Chance the Rapper &amp; PnB Rock) · Ed Sheeran, Chance the Rapper, PnB Rock" src="assets/track-2-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5AebNkVaY2zcdNFCqPBIV7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-4a4f4d-dark.svg"><img alt="OCD (with Dwn2earth) · Logic, Dwn2earth" src="assets/track-3-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/04QWC97Dvd9g0IEDoyUDBX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-4a4f4d-dark.svg"><img alt="Golden Child · Shaboozey" src="assets/track-4-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/46KjZQkVOB5rvzSCGKJrIO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-4a4f4d-dark.svg"><img alt="Trap [Feat. Lil Baby] · SAINt JHN, Lil Baby" src="assets/track-5-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3GGhyTPYDufku46UtvLTPi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-4a4f4d-dark.svg"><img alt="Slowly · ODIE" src="assets/track-6-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,242 commits</summary>
+<summary><b>2026</b> · 3,243 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 298 commits</summary>
+<summary>December 2026 · 299 commits</summary>
 <br>
 
 <picture>
