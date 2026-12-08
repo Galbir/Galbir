@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-70b2fa-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-70b2fa-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2aGc7dZv5UkO9bHy1XtiyK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-70b2fa-dark.svg"><img alt="Nowhere Man · Bryce Vine" src="assets/track-0-70b2fa-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3iGxtTIbGtUJVMbnHyaPMM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-70b2fa-dark.svg"><img alt="Trance Dance · ODIE" src="assets/track-1-70b2fa-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2LskIZrCeLxRvCiGP8gxlh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-70b2fa-dark.svg"><img alt="Arms Around You (feat. Maluma &amp; Swae Lee) · XXXTENTACION, Lil Pump, Swae Lee, Maluma" src="assets/track-2-70b2fa-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4ZrutH1rzpA4v3Bg9nma55"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-70b2fa-dark.svg"><img alt="Thrusting (feat. Swae Lee &amp; Future) · Internet Money, Swae Lee, Future" src="assets/track-3-70b2fa-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2NZ4qvYRUp8BXfWDodQ85r"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-70b2fa-dark.svg"><img alt="I Can Fvcking Tell · SAINt JHN" src="assets/track-4-70b2fa-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7JVhXHTnukhOeZqXMbjWm6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-70b2fa-dark.svg"><img alt="I&#39;m No Magician · Vincent, Love, Alexa" src="assets/track-5-70b2fa-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0z95CqBxQnSQhNnoWTZJKL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-70b2fa-dark.svg"><img alt="Slow Down Love (feat. Chelsea Cutler) · Louis The Child, Chelsea Cutler" src="assets/track-6-70b2fa-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a7e647-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a7e647-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0wHFktze2PHC5jDt3B17DC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a7e647-dark.svg"><img alt="First Class · Jack Harlow" src="assets/track-0-a7e647-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5FFVCYuBDztqDMWDrqAJAo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a7e647-dark.svg"><img alt="Ghost · Ryan Caraveo" src="assets/track-1-a7e647-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5QZKcQDp0tCcvMdyqEciBV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a7e647-dark.svg"><img alt="Tommy Lee (feat. Post Malone) · Tyla Yaweh, Post Malone" src="assets/track-2-a7e647-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/42BNZxj0ipldR9JnVX06g7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a7e647-dark.svg"><img alt="Sucks To Be You · SAINt JHN" src="assets/track-3-a7e647-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4YDMkAQvJFDNjtjAlCDgP1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a7e647-dark.svg"><img alt="Meet Freedom · MEMBA, Levus Alone" src="assets/track-4-a7e647-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/37dVuP5d1BtVDagETMqP3k"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a7e647-dark.svg"><img alt="IMPATIENT · SEBASTIAN PAUL" src="assets/track-5-a7e647-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1XFHbzTikXks9CsMq4v8Q3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a7e647-dark.svg"><img alt="Not So Bad (feat. Emie) · Yves V, Ilkay Sencan, Emie" src="assets/track-6-a7e647-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,241 commits</summary>
+<summary><b>2026</b> · 3,242 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 297 commits</summary>
+<summary>December 2026 · 298 commits</summary>
 <br>
 
 <picture>
