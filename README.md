@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-093724-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-093724-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/49IkGvXySNA06i62cIDNyB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-093724-dark.svg"><img alt="Recognize · Distant Matter" src="assets/track-0-093724-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/49IkGvXySNA06i62cIDNyB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-093724-dark.svg"><img alt="Recognize · Distant Matter" src="assets/track-1-093724-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4sDNyj450xyh8d0BodkMyH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-093724-dark.svg"><img alt="roundnround · Conrad., Perrin Xthona" src="assets/track-2-093724-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/40kozRGxfmRAofu3ueL0Kj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-093724-dark.svg"><img alt="THINK ABOUT US · Łaszewo" src="assets/track-3-093724-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2E7AvgTYsaavMkKeH9TH6d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-093724-dark.svg"><img alt="ALREADY OVER IT · bystander, emerge" src="assets/track-4-093724-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0w6h053ER8qaIsyJhEtdGu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-093724-dark.svg"><img alt="Eat Me Better · nimino" src="assets/track-5-093724-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1KAlQvQPoaGnxKzLRvXfoZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-093724-dark.svg"><img alt="DON&#39;T SAY SORRY · Łaszewo" src="assets/track-6-093724-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a882db-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a882db-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6q6GR1UxIkyaVJuUNYtEjw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a882db-dark.svg"><img alt="My Love - Rework · it&#39;s murph" src="assets/track-0-a882db-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4SnuG111QPmgwRmlwhJ4Mg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a882db-dark.svg"><img alt="Hold Me · Lavern" src="assets/track-1-a882db-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1BLmmt0E0WunAZIuhT7SSi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a882db-dark.svg"><img alt="weightless · Nosi" src="assets/track-2-a882db-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/75HBVc7kJLjC2LlPc4ScfH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a882db-dark.svg"><img alt="Sleepless · AVAION, PaulWetz, Nu Aspect, YUMA" src="assets/track-3-a882db-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3gCOHPzD8BICRM5xR1XBQS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a882db-dark.svg"><img alt="Lost My Mind (Wake Up) · BUNT., Elley Duhé" src="assets/track-4-a882db-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1halfbhGjFShZwxmnbWE8u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a882db-dark.svg"><img alt="Clara (the night is dark) · Fred again.., Clara Ward" src="assets/track-5-a882db-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7qAuCJDxFwt6Zp8WWVK15h"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a882db-dark.svg"><img alt="3am · Łaszewo" src="assets/track-6-a882db-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,223 commits</summary>
+<summary><b>2026</b> · 3,224 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 279 commits</summary>
+<summary>December 2026 · 280 commits</summary>
 <br>
 
 <picture>
