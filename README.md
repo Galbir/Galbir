@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a882db-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a882db-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6q6GR1UxIkyaVJuUNYtEjw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a882db-dark.svg"><img alt="My Love - Rework · it&#39;s murph" src="assets/track-0-a882db-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4SnuG111QPmgwRmlwhJ4Mg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a882db-dark.svg"><img alt="Hold Me · Lavern" src="assets/track-1-a882db-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1BLmmt0E0WunAZIuhT7SSi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a882db-dark.svg"><img alt="weightless · Nosi" src="assets/track-2-a882db-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/75HBVc7kJLjC2LlPc4ScfH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a882db-dark.svg"><img alt="Sleepless · AVAION, PaulWetz, Nu Aspect, YUMA" src="assets/track-3-a882db-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3gCOHPzD8BICRM5xR1XBQS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a882db-dark.svg"><img alt="Lost My Mind (Wake Up) · BUNT., Elley Duhé" src="assets/track-4-a882db-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1halfbhGjFShZwxmnbWE8u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a882db-dark.svg"><img alt="Clara (the night is dark) · Fred again.., Clara Ward" src="assets/track-5-a882db-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7qAuCJDxFwt6Zp8WWVK15h"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a882db-dark.svg"><img alt="3am · Łaszewo" src="assets/track-6-a882db-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-441bb8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-441bb8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6xGVCczlvoqMRPCSX9IDH5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-441bb8-dark.svg"><img alt="Falling Underwater · Maxomar" src="assets/track-0-441bb8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2S2L8RSwfiFBfmJ4dDr80D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-441bb8-dark.svg"><img alt="I Feel Gold · Łaszewo" src="assets/track-1-441bb8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5JcOTdzbbWqaUefVQt9hqi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-441bb8-dark.svg"><img alt="fool · BLISSFOOL, IMSO" src="assets/track-2-441bb8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5cG2xC4qPmUTerZdWupWNi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-441bb8-dark.svg"><img alt="Need It · Ship Wrek" src="assets/track-3-441bb8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4y5sV6XvDRviooN6Zuw7oD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-441bb8-dark.svg"><img alt="too close · Nosi, TROJANA" src="assets/track-4-441bb8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/05w04BiSjRO522rVscQ34c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-441bb8-dark.svg"><img alt="I don&#39;t know why - SOMMA Remix · AVAION, SOMMA" src="assets/track-5-441bb8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bsV0uvwhPVE40kHlkglpB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-441bb8-dark.svg"><img alt="we stayed up all night · Conrad." src="assets/track-6-441bb8-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,224 commits</summary>
+<summary><b>2026</b> · 3,225 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 280 commits</summary>
+<summary>December 2026 · 281 commits</summary>
 <br>
 
 <picture>
