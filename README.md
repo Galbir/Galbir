@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-048b14-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-048b14-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0eFqPUbuiobmOEiotEFxGy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-048b14-dark.svg"><img alt="R 2 ME · BL3SS, Tchami" src="assets/track-0-048b14-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7wFwf1j6nn7uneEF6oTAiR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-048b14-dark.svg"><img alt="Long Jacket · Chris Lake, Chris Lorenzo, Kenny Beats, CAKE" src="assets/track-1-048b14-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3AsOa3cNh8bqF4q1temSHE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-048b14-dark.svg"><img alt="Satisfy · Calvin Harris, Jazzy" src="assets/track-2-048b14-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0cZN3g7rtfNE6vsmX0k8OF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-048b14-dark.svg"><img alt="Positive · Jamback" src="assets/track-3-048b14-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3tvfmoyEtk3kuktDUssJam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-048b14-dark.svg"><img alt="For The Soul · Tini Gessler" src="assets/track-4-048b14-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7gnIOfQ05nYyHRFD7EqIbZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-048b14-dark.svg"><img alt="Woof (feat. Kah-Lo) · SOFI TUKKER, Kah-Lo" src="assets/track-5-048b14-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1lbNgoJ5iMrMluCyhI4OQP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-048b14-dark.svg"><img alt="Victory Lap · Fred again.., Skepta, PlaqueBoyMax" src="assets/track-6-048b14-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1b1cee-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2CPKo4glbtzTZHZ9kheUaa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1b1cee-dark.svg"><img alt="Talladega · Nic D" src="assets/track-0-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7IBSffWIu7P2MC7kMwy2FM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1b1cee-dark.svg"><img alt="Hopeless Romantic (feat. Swae Lee) · Wiz Khalifa, Swae Lee" src="assets/track-1-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0p9PFNegaYphvUuKbU9LQm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1b1cee-dark.svg"><img alt="Trap - Rompasso Remix · SAINt JHN, Rompasso" src="assets/track-2-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4qB9e24mvDa5rG93OnmiC8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1b1cee-dark.svg"><img alt="Praying To A God - LUKE Remix · Mr. Probz, LUKE" src="assets/track-3-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/63SevszngYpZOwf63o61K4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1b1cee-dark.svg"><img alt="Nevermind · Dennis Lloyd" src="assets/track-4-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6VBmpx11gA8W2ZYzfLsr50"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1b1cee-dark.svg"><img alt="Bubbles · Ryan Caraveo" src="assets/track-5-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5m4DjkPaGvrcHGT5h8oNCM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1b1cee-dark.svg"><img alt="Bella (feat. Emma Zander) · Bryce Vine, Emma Zander" src="assets/track-6-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,233 commits</summary>
+<summary><b>2026</b> · 3,237 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 289 commits</summary>
+<summary>December 2026 · 293 commits</summary>
 <br>
 
 <picture>
