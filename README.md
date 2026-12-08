@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1b1cee-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2CPKo4glbtzTZHZ9kheUaa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1b1cee-dark.svg"><img alt="Talladega · Nic D" src="assets/track-0-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7IBSffWIu7P2MC7kMwy2FM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1b1cee-dark.svg"><img alt="Hopeless Romantic (feat. Swae Lee) · Wiz Khalifa, Swae Lee" src="assets/track-1-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0p9PFNegaYphvUuKbU9LQm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1b1cee-dark.svg"><img alt="Trap - Rompasso Remix · SAINt JHN, Rompasso" src="assets/track-2-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4qB9e24mvDa5rG93OnmiC8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1b1cee-dark.svg"><img alt="Praying To A God - LUKE Remix · Mr. Probz, LUKE" src="assets/track-3-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/63SevszngYpZOwf63o61K4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1b1cee-dark.svg"><img alt="Nevermind · Dennis Lloyd" src="assets/track-4-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6VBmpx11gA8W2ZYzfLsr50"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1b1cee-dark.svg"><img alt="Bubbles · Ryan Caraveo" src="assets/track-5-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5m4DjkPaGvrcHGT5h8oNCM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1b1cee-dark.svg"><img alt="Bella (feat. Emma Zander) · Bryce Vine, Emma Zander" src="assets/track-6-1b1cee-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d33bc2-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d33bc2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7zb4aHvw8obcK9hm0FDjRK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d33bc2-dark.svg"><img alt="INDULGE · SEBASTIAN PAUL" src="assets/track-0-d33bc2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0GA850AWIBdMW3Cfd4ptds"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d33bc2-dark.svg"><img alt="Reflex · SAINt JHN" src="assets/track-1-d33bc2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4QPEwDdOMhY7rNS05mTyMR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d33bc2-dark.svg"><img alt="Own It (feat. Ed Sheeran &amp; Burna Boy) · Stormzy, Burna Boy, Ed Sheeran" src="assets/track-2-d33bc2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/05GvwwTLLID738BbKN1ze0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d33bc2-dark.svg"><img alt="Because You Move Me · Tinlicker, Helsloot" src="assets/track-3-d33bc2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4cEONREpY8NQJMuGQP95Kl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d33bc2-dark.svg"><img alt="La La Land (feat. YG) · Bryce Vine, YG" src="assets/track-4-d33bc2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/100eDEmpWV5YGVCqHI0leU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d33bc2-dark.svg"><img alt="Audio (feat. Sia, Diplo, and Labrinth) · Sia, Diplo, Labrinth, LSD" src="assets/track-5-d33bc2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0am7uLivhU1mwPNYpK30al"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d33bc2-dark.svg"><img alt="Monica Lewinsky [Feat. A Boogie Wit da Hoodie] · SAINt JHN, A Boogie Wit da Hoodie" src="assets/track-6-d33bc2-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,237 commits</summary>
+<summary><b>2026</b> · 3,238 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 293 commits</summary>
+<summary>December 2026 · 294 commits</summary>
 <br>
 
 <picture>
