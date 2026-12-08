@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-481174-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-481174-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/09CnYHiZ5jGT1wr1TXJ9Zt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-481174-dark.svg"><img alt="Thank You (Not So Bad) · Dimitri Vegas &amp; Like Mike, Tiësto, Dido, W&amp;W, Dimitri Vegas, Like Mike" src="assets/track-0-481174-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0zKsNJbYwvNTpePcwra0Qq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-481174-dark.svg"><img alt="PYHU (Put Your Hands Up) · HUGEL, Kurd Maverick" src="assets/track-1-481174-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0h3Xy4V4apMraB5NuM8U7Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-481174-dark.svg"><img alt="Stumblin&#39; In · CYRIL" src="assets/track-2-481174-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7qHSfKzilTsXJuuWcjX1vZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-481174-dark.svg"><img alt="Cash Out · SIDEPIECE, Bobby Shmurda" src="assets/track-3-481174-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6Ar3apWGoJLPZ3zy6Eb94F"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-481174-dark.svg"><img alt="Fancy $hit · CID, Taylr Renee" src="assets/track-4-481174-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5KWlttlxtvmcPigdrfpQnz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-481174-dark.svg"><img alt="REHAB · Blair Muir" src="assets/track-5-481174-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4TZaceVVtIEtHOx8w8KkJV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-481174-dark.svg"><img alt="BANG BANG · PAWSA, Malachiii" src="assets/track-6-481174-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-5be807-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-5be807-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2A1aS3mwuGuX2yk1bgxOvA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-5be807-dark.svg"><img alt="Kisses (feat. bbyclose) · BL3SS, CamrinWatsin, bbyclose" src="assets/track-0-5be807-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0umvGSFCXSyrHGcXKwsvCg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-5be807-dark.svg"><img alt="Addicted To Bass (Dom Dolla Relapse) · Dom Dolla, Puretone" src="assets/track-1-5be807-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7EFn41OWyp4bl9UxUaysdr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-5be807-dark.svg"><img alt="Zone (feat. Poppy Baskcomb) · MK, Poppy Baskcomb" src="assets/track-2-5be807-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6TWbY1dq8eYtFiMiGdBlOa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-5be807-dark.svg"><img alt="Free Your Mind · Prospa, Cloonee, Sybil" src="assets/track-3-5be807-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1Jv5SF45pxopNs7TXn8hAQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-5be807-dark.svg"><img alt="Free (Do What U Want) - LP Giobbi Club Edit · Pete Tong, Ultra Naté, LP Giobbi, Jules Buckley" src="assets/track-4-5be807-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1wVU8sMkX489OGwVRm2LIy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-5be807-dark.svg"><img alt="Ain&#39;t It Fun · Wuki" src="assets/track-5-5be807-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3wRO9Pt5iPbZTs8YT1x69Q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-5be807-dark.svg"><img alt="Just A Little Bit More · Mau P" src="assets/track-6-5be807-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,229 commits</summary>
+<summary><b>2026</b> · 3,233 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 285 commits</summary>
+<summary>December 2026 · 289 commits</summary>
 <br>
 
 <picture>
