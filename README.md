@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-4a4f4d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/40oAlYpWjFG0LdrhodVnRN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-4a4f4d-dark.svg"><img alt="Care At All · Bryce Vine" src="assets/track-0-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5DPASDOoVakOcD8EIhb46T"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-4a4f4d-dark.svg"><img alt="High Right Now (feat. Wiz Khalifa) - Remix · Tyla Yaweh, Wiz Khalifa" src="assets/track-1-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4wuCQX7JvAZLlrcmH4AeZF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-4a4f4d-dark.svg"><img alt="Cross Me (feat. Chance the Rapper &amp; PnB Rock) · Ed Sheeran, Chance the Rapper, PnB Rock" src="assets/track-2-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5AebNkVaY2zcdNFCqPBIV7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-4a4f4d-dark.svg"><img alt="OCD (with Dwn2earth) · Logic, Dwn2earth" src="assets/track-3-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/04QWC97Dvd9g0IEDoyUDBX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-4a4f4d-dark.svg"><img alt="Golden Child · Shaboozey" src="assets/track-4-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/46KjZQkVOB5rvzSCGKJrIO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-4a4f4d-dark.svg"><img alt="Trap [Feat. Lil Baby] · SAINt JHN, Lil Baby" src="assets/track-5-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3GGhyTPYDufku46UtvLTPi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-4a4f4d-dark.svg"><img alt="Slowly · ODIE" src="assets/track-6-4a4f4d-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1da856-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1da856-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0F2LbK73hVPgCg3sBgT5zQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1da856-dark.svg"><img alt="3 Below · SAINt JHN" src="assets/track-0-1da856-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3H7ihDc1dqLriiWXwsc2po"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1da856-dark.svg"><img alt="Breaking Me · Topic, A7S" src="assets/track-1-1da856-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/43ZbtRBWhJ5P4sftoSjDTV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1da856-dark.svg"><img alt="All Night · COTIS" src="assets/track-2-1da856-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7CAgak4ycIZvKqtLZjtIKW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1da856-dark.svg"><img alt="Palm Trees · ¿Téo?" src="assets/track-3-1da856-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Ph1Ptj4r31cQsUQ4oICNB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1da856-dark.svg"><img alt="Bliss City · ODIE" src="assets/track-4-1da856-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5faz5WYRJdRDiCa42DSgHR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1da856-dark.svg"><img alt="Route 66 (feat. EST Gee) · Jack Harlow, EST Gee" src="assets/track-5-1da856-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Eet41iyLiVDtBmLp447pA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1da856-dark.svg"><img alt="FREE · Amir Obe" src="assets/track-6-1da856-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,243 commits</summary>
+<summary><b>2026</b> · 3,245 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 299 commits</summary>
+<summary>December 2026 · 301 commits</summary>
 <br>
 
 <picture>
