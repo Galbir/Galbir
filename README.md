@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6d6069-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6d6069-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/24wH8Xr2YoYTt6NjOOzNrY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6d6069-dark.svg"><img alt="Afraid · 19Clouds" src="assets/track-0-6d6069-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6qKGw4mPngMJ43oING2nTV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6d6069-dark.svg"><img alt="drown · AVAION" src="assets/track-1-6d6069-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5Ef5Df4m9y7X4ixO4TgBWy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6d6069-dark.svg"><img alt="Push It · Disco Lines, Maesic, Mason, Princess Superstar" src="assets/track-2-6d6069-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1cySCPmQberVRpv8vEmjXX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6d6069-dark.svg"><img alt="Break The Silence (feat. CAROLINA) · Nosi, CAROLINA" src="assets/track-3-6d6069-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6X6nvlJUDk3vGVdMLE8Zo7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6d6069-dark.svg"><img alt="Lovin Alone · Aylone, Brendan Mags" src="assets/track-4-6d6069-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/76mV2P4QsEKzp2k9hGnAdz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6d6069-dark.svg"><img alt="I Will Find You · BUNT." src="assets/track-5-6d6069-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7uRMCCWFz9ytLAq2c0dQBz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6d6069-dark.svg"><img alt="Down Low · it&#39;s murph" src="assets/track-6-6d6069-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e06002-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e06002-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0fyJe6MpMX4DJVKzY2GfWW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e06002-dark.svg"><img alt="Paper Cuts · Łaszewo" src="assets/track-0-e06002-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0vxf8HSKtY4xsbIzYUv9Fa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e06002-dark.svg"><img alt="Supersonic · it&#39;s murph, Nonô, Jimmy James" src="assets/track-1-e06002-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/46xy2YAo3Q8N89p6Enu9NM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e06002-dark.svg"><img alt="Save My Love · Jend" src="assets/track-2-e06002-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2y1k0hI8lTDkQHZJDvMK5M"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e06002-dark.svg"><img alt="Nothing Lasts Forever · BUNT., RØAM" src="assets/track-3-e06002-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5sldxFuM496Xu7dt6r8Ckl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e06002-dark.svg"><img alt="Other Side · AVAION" src="assets/track-4-e06002-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1XAHKYnFF4fpvM8sWxSYZt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e06002-dark.svg"><img alt="2 Hearts · Disco Lines, GUDFELLA" src="assets/track-5-e06002-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2xwuF416Ql7MERGUpG7ClD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e06002-dark.svg"><img alt="Embrasse moi · VD, Bleue" src="assets/track-6-e06002-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,225 commits</summary>
+<summary><b>2026</b> · 3,226 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 281 commits</summary>
+<summary>December 2026 · 282 commits</summary>
 <br>
 
 <picture>
