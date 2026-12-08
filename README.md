@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a4b1f0-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a4b1f0-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2faM2ncdSodKoHsnvxbLqH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a4b1f0-dark.svg"><img alt="Need You · Maxomar, PHEA" src="assets/track-0-a4b1f0-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6zldvnVMC25b4uliSKO9Lz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a4b1f0-dark.svg"><img alt="Appetite · Chris Lorenzo" src="assets/track-1-a4b1f0-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0gzKHvrsY2spV5Vku17QJF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a4b1f0-dark.svg"><img alt="Wide Open · Disco Lines, No/Me" src="assets/track-2-a4b1f0-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4JzWZpuYvxpRUiLpnwL2dB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a4b1f0-dark.svg"><img alt="Want Me · Distant Matter, Emilia Ali" src="assets/track-3-a4b1f0-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6rcerIu8o23dsDCuAwRRYz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a4b1f0-dark.svg"><img alt="Turn off the Lights - Cages Remix · Chris Lake, Alexis Roberts, Cages" src="assets/track-4-a4b1f0-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3p4nKrnEv1LprXB3SjoYtU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a4b1f0-dark.svg"><img alt="TRIPPIN · BUNT., Mapei" src="assets/track-5-a4b1f0-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2g0wLlfKqPU1xuYgNWwqoi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a4b1f0-dark.svg"><img alt="i&#39;m feeling low again · Aylone" src="assets/track-6-a4b1f0-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-169040-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-169040-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7Cqell2sab2UxIEpR60X0b"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-169040-dark.svg"><img alt="PORCELAIN · Faouzia" src="assets/track-0-169040-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6QKpHmO41jkd9pTp0FfmHs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-169040-dark.svg"><img alt="UNETHICAL · Faouzia" src="assets/track-1-169040-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6GKyjW8BA1BUMX1BwUyabt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-169040-dark.svg"><img alt="Stimulate · Ship Wrek" src="assets/track-2-169040-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/43waB46j3xD67j7Tq23cPw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-169040-dark.svg"><img alt="Driving Fast · Swimming Paul, Beaux Neptune" src="assets/track-3-169040-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0uU5k5t4YZ1NTnwXCPhga2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-169040-dark.svg"><img alt="It&#39;s A Killa · FISHER, Shermanology" src="assets/track-4-169040-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3qHPMaazhsySnfGlWIB45Y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-169040-dark.svg"><img alt="In My Head · Lavern" src="assets/track-5-169040-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5JiJHGC6SyLGOSHnfDsMsn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-169040-dark.svg"><img alt="ABOUT YOU · AVAION" src="assets/track-6-169040-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,227 commits</summary>
+<summary><b>2026</b> · 3,228 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 283 commits</summary>
+<summary>December 2026 · 284 commits</summary>
 <br>
 
 <picture>
