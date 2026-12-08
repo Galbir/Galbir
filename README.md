@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-03712e-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-03712e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/39cmB3ZoTOLwOTq7tMNqKa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-03712e-dark.svg"><img alt="Hear Me Now · Alok, Zeeba, Bruno Martini" src="assets/track-0-03712e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/21IYMdzTrzSe191Cy5eMap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-03712e-dark.svg"><img alt="Sailor Song · Gigi Perez" src="assets/track-1-03712e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/63SevszngYpZOwf63o61K4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-03712e-dark.svg"><img alt="Nevermind · Dennis Lloyd" src="assets/track-2-03712e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-03712e-dark.svg"><img alt="Man I Need · Olivia Dean" src="assets/track-3-03712e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0DZDt2HICTOTPxBinL7wHf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-03712e-dark.svg"><img alt="The Days · Gavin Moss" src="assets/track-4-03712e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/19XpFsce28aByvCC4g89tJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-03712e-dark.svg"><img alt="Too Sweet · Hozier" src="assets/track-5-03712e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2vUasZHICY6NdyMWGBr6dX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-03712e-dark.svg"><img alt="Turn The Lights Off · Toby Rose, One Trick Pony" src="assets/track-6-03712e-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-dc0d83-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-dc0d83-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1XhItJSBxL5yKh0V0ymg6D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-dc0d83-dark.svg"><img alt="That&#39;s When You Know · Kygo, Carter Faith" src="assets/track-0-dc0d83-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/46N3FCKFABRjNoNBVq4osr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-dc0d83-dark.svg"><img alt="girl$ · Dom Dolla" src="assets/track-1-dc0d83-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3BKD1PwArikchz2Zrlp1qi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-dc0d83-dark.svg"><img alt="Baby Don&#39;t Hurt Me · David Guetta, Anne-Marie, Coi Leray" src="assets/track-2-dc0d83-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4jSrN7kXdQUmbVxJe5x6Xg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-dc0d83-dark.svg"><img alt="Makina Time · Dimitri Vegas &amp; Like Mike, Marlon Hoffstadt, Dj Konik, Dimitri Vegas, Like Mike" src="assets/track-3-dc0d83-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3XJQz97R6A7bXn8awvFknM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-dc0d83-dark.svg"><img alt="Together · David Guetta, Hypaton, Bonnie Tyler" src="assets/track-4-dc0d83-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2UdCQIDwFvGhslUYZH5tRR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-dc0d83-dark.svg"><img alt="Smack Yo&#39; · Beltran" src="assets/track-5-dc0d83-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1hl81ThWpsoVYylBPaWedn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-dc0d83-dark.svg"><img alt="The Way I Are - Max Dean Remix · Timbaland, Keri Hilson, D.O.E., Max Dean" src="assets/track-6-dc0d83-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,228 commits</summary>
+<summary><b>2026</b> · 3,229 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 284 commits</summary>
+<summary>December 2026 · 285 commits</summary>
 <br>
 
 <picture>
