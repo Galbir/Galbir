@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ccfc4a-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ccfc4a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/69w0TasAPsBzoLUyJGvPIz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ccfc4a-dark.svg"><img alt="Fallin&#39; · AVAION, Why So Sad" src="assets/track-0-ccfc4a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0ymhaRjiCwNQzeQEjewE7F"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ccfc4a-dark.svg"><img alt="Restless Bones · Disco Lines" src="assets/track-1-ccfc4a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5XLx1nuE1gtuMDJVAWzLVe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ccfc4a-dark.svg"><img alt="Where Will You Run · Koastle, BR*" src="assets/track-2-ccfc4a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/59kl6e4q6sCJlxCgLZdJGo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ccfc4a-dark.svg"><img alt="I Can&#39;t See · ROW, Samuel Miller" src="assets/track-3-ccfc4a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7u0fz3V6cYeYTX91DMmIvQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ccfc4a-dark.svg"><img alt="Food for the Soul · it&#39;s murph" src="assets/track-4-ccfc4a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7wNKtCzafd3om6QKiub1Js"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ccfc4a-dark.svg"><img alt="Moment · BUNT." src="assets/track-5-ccfc4a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7KUPK7cI9Fs5ySmvLjZDx7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ccfc4a-dark.svg"><img alt="Sober · VisionV, Courtney Storm" src="assets/track-6-ccfc4a-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1c8b38-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1c8b38-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4MSj19TwYBLgDFj3ddEeco"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1c8b38-dark.svg"><img alt="Black Friday - pretty like the sun · Lost Frequencies, Tom Odell" src="assets/track-0-1c8b38-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6QvldZZ10eYgKamaWfG52b"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1c8b38-dark.svg"><img alt="Fuck Your Sunshine (Adventure Club Remix) · Łaszewo, Adventure Club" src="assets/track-1-1c8b38-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6Qi0Wls2EaolwPMPMxfe5f"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1c8b38-dark.svg"><img alt="Sonnentanz - Sun Don&#39;t Shine · Klangkarussell, Will Heard" src="assets/track-2-1c8b38-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1fKnpml7V0VImOFQA7XXyj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1c8b38-dark.svg"><img alt="Funky Town · ACRAZE" src="assets/track-3-1c8b38-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/73N5jYEiyFF8YK1ilveFpu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1c8b38-dark.svg"><img alt="You again · AVAION" src="assets/track-4-1c8b38-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4aiIC5QqNtzPQcjzvB06sp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1c8b38-dark.svg"><img alt="Fade Together · it&#39;s murph" src="assets/track-5-1c8b38-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/66BDXKHZOvvz4CwZovEMwH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1c8b38-dark.svg"><img alt="Sunshine · Lavern" src="assets/track-6-1c8b38-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,226 commits</summary>
+<summary><b>2026</b> · 3,227 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 282 commits</summary>
+<summary>December 2026 · 283 commits</summary>
 <br>
 
 <picture>
