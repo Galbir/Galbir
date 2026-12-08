@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1da856-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1da856-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0F2LbK73hVPgCg3sBgT5zQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1da856-dark.svg"><img alt="3 Below · SAINt JHN" src="assets/track-0-1da856-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3H7ihDc1dqLriiWXwsc2po"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1da856-dark.svg"><img alt="Breaking Me · Topic, A7S" src="assets/track-1-1da856-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/43ZbtRBWhJ5P4sftoSjDTV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1da856-dark.svg"><img alt="All Night · COTIS" src="assets/track-2-1da856-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7CAgak4ycIZvKqtLZjtIKW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1da856-dark.svg"><img alt="Palm Trees · ¿Téo?" src="assets/track-3-1da856-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Ph1Ptj4r31cQsUQ4oICNB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1da856-dark.svg"><img alt="Bliss City · ODIE" src="assets/track-4-1da856-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5faz5WYRJdRDiCa42DSgHR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1da856-dark.svg"><img alt="Route 66 (feat. EST Gee) · Jack Harlow, EST Gee" src="assets/track-5-1da856-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Eet41iyLiVDtBmLp447pA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1da856-dark.svg"><img alt="FREE · Amir Obe" src="assets/track-6-1da856-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6edd03-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6edd03-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5Qq1Mr332yO6NGyuQBhmDC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6edd03-dark.svg"><img alt="Wedding Day · SAINt JHN" src="assets/track-0-6edd03-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3U3RVQfQJAv8SDqI6DNX9J"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6edd03-dark.svg"><img alt="Sorrows · BLESSED" src="assets/track-1-6edd03-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7xMfEa2LiJEecDg90ux5Se"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6edd03-dark.svg"><img alt="ENEMIES · Amir Obe" src="assets/track-2-6edd03-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6ptkTAxW5MA46vb92JfN1s"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6edd03-dark.svg"><img alt="The Way · Dennis Lloyd" src="assets/track-3-6edd03-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3TgAzXdV7CnW4u4FKxXAS1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6edd03-dark.svg"><img alt="Drifter · Hippie Sabotage" src="assets/track-4-6edd03-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2QsgPaELC6ReFiKqNii8E4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6edd03-dark.svg"><img alt="Glamorama · Bryce Vine" src="assets/track-5-6edd03-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5wWAwzGp2OaaoIkwcz6wZs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6edd03-dark.svg"><img alt="Life&#39;s A Mess (feat. Halsey) · Juice WRLD, Halsey" src="assets/track-6-6edd03-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,245 commits</summary>
+<summary><b>2026</b> · 3,246 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 301 commits</summary>
+<summary>December 2026 · 302 commits</summary>
 <br>
 
 <picture>
