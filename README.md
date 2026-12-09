@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-86e5a0-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-86e5a0-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2zWZLuKPDfn7vAjFjmv66y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-86e5a0-dark.svg"><img alt="Walls Down · MEMBA, EVAN GIIA" src="assets/track-0-86e5a0-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3lV6kAseAPZfjtqTykLqVS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-86e5a0-dark.svg"><img alt="Your Soul · Hippie Sabotage" src="assets/track-1-86e5a0-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4uF6SG8fPICVhgfKrYh0d0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-86e5a0-dark.svg"><img alt="La La Land · Bryce Vine" src="assets/track-2-86e5a0-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1QiRy0mG2vhJhnLuUAakMC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-86e5a0-dark.svg"><img alt="Dennis Rodman · SAINt JHN" src="assets/track-3-86e5a0-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0OXx2ITvZ1QdNE2uiV8bHP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-86e5a0-dark.svg"><img alt="Whose Ex Wife Is This · SAINt JHN" src="assets/track-4-86e5a0-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0OXx2ITvZ1QdNE2uiV8bHP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-86e5a0-dark.svg"><img alt="Whose Ex Wife Is This · SAINt JHN" src="assets/track-5-86e5a0-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0qtHeS6547rOZcoQ2Nk7mO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-86e5a0-dark.svg"><img alt="Options · Hippie Sabotage" src="assets/track-6-86e5a0-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-7c6ac3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-7c6ac3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2qpvBU33JLYVaE0tFAi9AO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-7c6ac3-dark.svg"><img alt="YELLOW LIGHTS · Amir Obe" src="assets/track-0-7c6ac3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2zWZLuKPDfn7vAjFjmv66y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-7c6ac3-dark.svg"><img alt="Walls Down · MEMBA, EVAN GIIA" src="assets/track-1-7c6ac3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2zWZLuKPDfn7vAjFjmv66y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-7c6ac3-dark.svg"><img alt="Walls Down · MEMBA, EVAN GIIA" src="assets/track-2-7c6ac3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3lV6kAseAPZfjtqTykLqVS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-7c6ac3-dark.svg"><img alt="Your Soul · Hippie Sabotage" src="assets/track-3-7c6ac3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4uF6SG8fPICVhgfKrYh0d0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-7c6ac3-dark.svg"><img alt="La La Land · Bryce Vine" src="assets/track-4-7c6ac3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1QiRy0mG2vhJhnLuUAakMC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-7c6ac3-dark.svg"><img alt="Dennis Rodman · SAINt JHN" src="assets/track-5-7c6ac3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0OXx2ITvZ1QdNE2uiV8bHP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-7c6ac3-dark.svg"><img alt="Whose Ex Wife Is This · SAINt JHN" src="assets/track-6-7c6ac3-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,251 commits</summary>
+<summary><b>2026</b> · 3,252 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 307 commits</summary>
+<summary>December 2026 · 308 commits</summary>
 <br>
 
 <picture>
