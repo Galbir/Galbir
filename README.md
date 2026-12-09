@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ac36d2-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ac36d2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/51ODNNDZm21HU7wI7cccRr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ac36d2-dark.svg"><img alt="Latch · Disclosure, Sam Smith" src="assets/track-0-ac36d2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5WoaF1B5XIEnWfmb5NZikf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ac36d2-dark.svg"><img alt="Sky Walker (feat. Travis Scott) · Miguel, Travis Scott" src="assets/track-1-ac36d2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/29ZZAShKhwRUuKULSNtxX6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ac36d2-dark.svg"><img alt="Switch · 6LACK" src="assets/track-2-ac36d2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5WoaF1B5XIEnWfmb5NZikf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ac36d2-dark.svg"><img alt="Sky Walker (feat. Travis Scott) · Miguel, Travis Scott" src="assets/track-3-ac36d2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6Hgh47WXVKtXN5zGOu0hjI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ac36d2-dark.svg"><img alt="OTW · Khalid, 6LACK, Ty Dolla $ign" src="assets/track-4-ac36d2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4at3d5QWnlibMVN75ECDrp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ac36d2-dark.svg"><img alt="Pretty Little Fears (feat. J. Cole) · 6LACK, J. Cole" src="assets/track-5-ac36d2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/29ZZAShKhwRUuKULSNtxX6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ac36d2-dark.svg"><img alt="Switch · 6LACK" src="assets/track-6-ac36d2-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-166a56-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-166a56-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5hJFhO9dvhJoDvUZZ9iWSw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-166a56-dark.svg"><img alt="Adorn · Miguel" src="assets/track-0-166a56-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6REbwUNlppTfcnV4d4ZoZi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-166a56-dark.svg"><img alt="Swimming Pools (Drank) · Kendrick Lamar" src="assets/track-1-166a56-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3GZD6HmiNUhxXYf8Gch723"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-166a56-dark.svg"><img alt="Lost · Frank Ocean" src="assets/track-2-166a56-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6jdOi5U5LBzQrc4c1VT983"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-166a56-dark.svg"><img alt="Hold On, We&#39;re Going Home · Drake, Majid Jordan" src="assets/track-3-166a56-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2uwnP6tZVVmTovzX5ELooy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-166a56-dark.svg"><img alt="Power Trip (feat. Miguel) · J. Cole, Miguel" src="assets/track-4-166a56-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5AGQSF0ytihJyt96K5vW9d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-166a56-dark.svg"><img alt="Heartbeat · Childish Gambino" src="assets/track-5-166a56-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3azJifCSqg9fRij2yKIbWz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-166a56-dark.svg"><img alt="The Color Violet · Tory Lanez" src="assets/track-6-166a56-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,253 commits</summary>
+<summary><b>2026</b> · 3,254 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 309 commits</summary>
+<summary>December 2026 · 310 commits</summary>
 <br>
 
 <picture>
