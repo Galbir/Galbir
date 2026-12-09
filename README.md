@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a385c3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a385c3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6RK3IsiUW6YaSMEodbO4tk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a385c3-dark.svg"><img alt="Solitude - Felsmann + Tiley Reinterpretation · M83, Felsmann + Tiley" src="assets/track-0-a385c3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2usrT8QIbIk9y0NEtQwS4j"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a385c3-dark.svg"><img alt="Intro · The xx" src="assets/track-1-a385c3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6KqM3xmPIDonsTjCSGrrr5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a385c3-dark.svg"><img alt="TOO COOL TO BE CARELESS · PAWSA" src="assets/track-2-a385c3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6qn9YLKt13AGvpq9jfO8py"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a385c3-dark.svg"><img alt="We Found Love · Rihanna, Calvin Harris" src="assets/track-3-a385c3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5TBsLU9TSxjDLzMpsEgJsv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a385c3-dark.svg"><img alt="Drinkee · SOFI TUKKER" src="assets/track-4-a385c3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2Xxn2XuLlI2T6HVfKot4Gr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a385c3-dark.svg"><img alt="Disparate Youth - Radio Edit · Santigold" src="assets/track-5-a385c3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2Y0iGXY6m6immVb2ktbseM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a385c3-dark.svg"><img alt="Little Dark Age · MGMT" src="assets/track-6-a385c3-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c44638-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c44638-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4o0LyB69tylqDG6eTGhmig"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c44638-dark.svg"><img alt="Fire for You · Cannons" src="assets/track-0-c44638-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1Ae8NtSGNRzt3KFh16Zqzn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c44638-dark.svg"><img alt="Memories (feat. Kid Cudi) · David Guetta, Kid Cudi" src="assets/track-1-c44638-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4eDYMhIin1pSLIG96f1aD0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c44638-dark.svg"><img alt="Addicted To You · Avicii" src="assets/track-2-c44638-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5PNvgiKSwMdjBsDsgFCFLX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c44638-dark.svg"><img alt="Slow Down (feat. Jorja Smith) - Vintage Culture &amp; Slow Motion Remix · Maverick Sabre, Jorja Smith, Vintage Culture, Slow Motion" src="assets/track-3-c44638-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6PUIzlqotEmPuBfjbwYWOB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c44638-dark.svg"><img alt="Summertime Sadness (Lana Del Rey Vs. Cedric Gervais) - Cedric Gervais Remix · Lana Del Rey, Cedric Gervais" src="assets/track-4-c44638-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6mTnH6xSYwKohtsO9RFzcc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c44638-dark.svg"><img alt="We Are Mirage · Eric Prydz, Empire Of The Sun" src="assets/track-5-c44638-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/46lFttIf5hnUZMGvjK0Wxo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c44638-dark.svg"><img alt="Runaway (U &amp; I) · Galantis" src="assets/track-6-c44638-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,255 commits</summary>
+<summary><b>2026</b> · 3,256 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 311 commits</summary>
+<summary>December 2026 · 312 commits</summary>
 <br>
 
 <picture>
