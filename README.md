@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-2d0542-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-2d0542-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2YEr07055St40kz0aUfm4f"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-2d0542-dark.svg"><img alt="Simple Things · Miguel" src="assets/track-0-2d0542-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6LxSe8YmdPxy095Ux6znaQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-2d0542-dark.svg"><img alt="Headlines · Drake" src="assets/track-1-2d0542-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2N3U8uTYhjX2KwGT0pf5x0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-2d0542-dark.svg"><img alt="Everyday (feat. Rod Stewart, Miguel &amp; Mark Ronson) · A$AP Rocky, Rod Stewart, Miguel, Mark Ronson" src="assets/track-2-2d0542-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3BUWNzPWz2mDbptZmGEXpB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-2d0542-dark.svg"><img alt="Let It All Work Out · Lil Wayne, Sampha" src="assets/track-3-2d0542-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3vQ4T78TTMOjQXGfXVKQJo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-2d0542-dark.svg"><img alt="Redbone · Childish Gambino" src="assets/track-4-2d0542-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4scpF6J5uMBvoh6sFB7EL1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-2d0542-dark.svg"><img alt="No Type · Rae Sremmurd" src="assets/track-5-2d0542-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4gh0ZnHzaTMT1sDga7Ek0N"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-2d0542-dark.svg"><img alt="sdp interlude · Travis Scott" src="assets/track-6-2d0542-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-5f58eb-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-5f58eb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1eUGmzzvahJjOSWgDHuRlv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-5f58eb-dark.svg"><img alt="Girl With The Tattoo Enter.lewd · Miguel" src="assets/track-0-5f58eb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1BuZAIO8WZpavWVbbq3Lci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-5f58eb-dark.svg"><img alt="Powerglide (feat. Juicy J) - From SR3MM · Rae Sremmurd, Swae Lee, Slim Jxmmi, Juicy J" src="assets/track-1-5f58eb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4osgfFTICMkcGbbigdsa53"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-5f58eb-dark.svg"><img alt="Novacane · Frank Ocean" src="assets/track-2-5f58eb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/68Dni7IE4VyPkTOH9mRWHr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-5f58eb-dark.svg"><img alt="No Role Modelz · J. Cole" src="assets/track-3-5f58eb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4AtZRwSR8BOTTQg5ihSggt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-5f58eb-dark.svg"><img alt="PRBLMS · 6LACK" src="assets/track-4-5f58eb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/152lZdxL1OR0ZMW6KquMif"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-5f58eb-dark.svg"><img alt="Location · Khalid" src="assets/track-5-5f58eb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6PGoSes0D9eUDeeAafB2As"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-5f58eb-dark.svg"><img alt="LOVE. FEAT. ZACARI. · Kendrick Lamar, Zacari" src="assets/track-6-5f58eb-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,254 commits</summary>
+<summary><b>2026</b> · 3,255 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 310 commits</summary>
+<summary>December 2026 · 311 commits</summary>
 <br>
 
 <picture>
