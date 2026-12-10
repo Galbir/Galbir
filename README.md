@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1a8fb6-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1a8fb6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2MdZ3S4bMOqBRPvY2hlGNZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1a8fb6-dark.svg"><img alt="Lucky Again · Lykke Li" src="assets/track-0-1a8fb6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2bJvI42r8EF3wxjOuDav4r"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1a8fb6-dark.svg"><img alt="Time of Our Lives · Pitbull, Ne-Yo" src="assets/track-1-1a8fb6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7e1h7rqNB0BBC2fUuWEEFe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1a8fb6-dark.svg"><img alt="Who&#39;s That Chick? (feat. Rihanna) · David Guetta, Rihanna" src="assets/track-2-1a8fb6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6TMzuNLw1ZPgBqPKmnnObm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1a8fb6-dark.svg"><img alt="Desire · Olly Alexander (Years &amp; Years), Tove Lo" src="assets/track-3-1a8fb6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5Sh9v7RwibuV34tdjscwx5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1a8fb6-dark.svg"><img alt="Right Here, Right Now · Fatboy Slim" src="assets/track-4-1a8fb6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6EXi6ZqTITKGtVBKqbphjL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1a8fb6-dark.svg"><img alt="Porcelain · Moby" src="assets/track-5-1a8fb6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4slBllHFZYlpg3IjeX5CBl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1a8fb6-dark.svg"><img alt="How Deep Is Your Love · Calvin Harris, Disciples" src="assets/track-6-1a8fb6-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e0a562-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e0a562-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6zAUCritANdhceCMLVB8xR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e0a562-dark.svg"><img alt="I&#39;m Not Alone - 2019 Edit · Calvin Harris" src="assets/track-0-e0a562-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/61dCUoMCg28qEBzrW6htYM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e0a562-dark.svg"><img alt="Rather Be (feat. Jess Glynne) · Clean Bandit, Jess Glynne" src="assets/track-1-e0a562-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5WQQIDU3HRaMyPkob8mpFb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e0a562-dark.svg"><img alt="Where Have You Been · Rihanna" src="assets/track-2-e0a562-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5ZduaRci3iNUiDfJbBfAaf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e0a562-dark.svg"><img alt="Give It To Me - Full Vocal Mix · Matt Sassari" src="assets/track-3-e0a562-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3HGwI9qwq5XqBDeZBV3zti"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e0a562-dark.svg"><img alt="World Hold On (Children of the Sky) - Radio Edit · Bob Sinclar, Steve Edwards" src="assets/track-4-e0a562-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3JA9Jsuxr4xgHXEawAdCp4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e0a562-dark.svg"><img alt="Just Can’t Get Enough · Black Eyed Peas" src="assets/track-5-e0a562-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6Xe9wT5xeZETPwtaP2ynUz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e0a562-dark.svg"><img alt="Levels - Original Version · Avicii" src="assets/track-6-e0a562-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,256 commits</summary>
+<summary><b>2026</b> · 3,257 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 312 commits</summary>
+<summary>December 2026 · 313 commits</summary>
 <br>
 
 <picture>
