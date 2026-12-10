@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e0a562-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e0a562-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6zAUCritANdhceCMLVB8xR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e0a562-dark.svg"><img alt="I&#39;m Not Alone - 2019 Edit · Calvin Harris" src="assets/track-0-e0a562-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/61dCUoMCg28qEBzrW6htYM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e0a562-dark.svg"><img alt="Rather Be (feat. Jess Glynne) · Clean Bandit, Jess Glynne" src="assets/track-1-e0a562-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5WQQIDU3HRaMyPkob8mpFb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e0a562-dark.svg"><img alt="Where Have You Been · Rihanna" src="assets/track-2-e0a562-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5ZduaRci3iNUiDfJbBfAaf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e0a562-dark.svg"><img alt="Give It To Me - Full Vocal Mix · Matt Sassari" src="assets/track-3-e0a562-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3HGwI9qwq5XqBDeZBV3zti"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e0a562-dark.svg"><img alt="World Hold On (Children of the Sky) - Radio Edit · Bob Sinclar, Steve Edwards" src="assets/track-4-e0a562-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3JA9Jsuxr4xgHXEawAdCp4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e0a562-dark.svg"><img alt="Just Can’t Get Enough · Black Eyed Peas" src="assets/track-5-e0a562-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6Xe9wT5xeZETPwtaP2ynUz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e0a562-dark.svg"><img alt="Levels - Original Version · Avicii" src="assets/track-6-e0a562-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-26011b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-26011b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4255amV4enzl28KAn16rUO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-26011b-dark.svg"><img alt="Are You With Me · Lost Frequencies" src="assets/track-0-26011b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4bZd0nRuX8HyjeXAUBczvm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-26011b-dark.svg"><img alt="I Cry · Flo Rida" src="assets/track-1-26011b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2WQ09wqQBIOor7Q0VpIDBK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-26011b-dark.svg"><img alt="Rock That Body · Black Eyed Peas" src="assets/track-2-26011b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6Bjtr3tPdto5nyuLYf61sN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-26011b-dark.svg"><img alt="Cold Water (feat. Justin Bieber &amp; MØ) · Major Lazer, Justin Bieber, MØ" src="assets/track-3-26011b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5XVjNRubJUW0iPhhSWpLCj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-26011b-dark.svg"><img alt="Better Off Alone · Alice Deejay" src="assets/track-4-26011b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2LEF1A8DOZ9wRYikWgVlZ8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-26011b-dark.svg"><img alt="Good Feeling · Flo Rida" src="assets/track-5-26011b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2LEF1A8DOZ9wRYikWgVlZ8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-26011b-dark.svg"><img alt="Good Feeling · Flo Rida" src="assets/track-6-26011b-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,257 commits</summary>
+<summary><b>2026</b> · 3,258 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 313 commits</summary>
+<summary>December 2026 · 314 commits</summary>
 <br>
 
 <picture>
