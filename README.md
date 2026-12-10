@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f25678-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f25678-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1M97AwHG9QJIyJpXcfB7fO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f25678-dark.svg"><img alt="Slow rise · Jennifer Loveless" src="assets/track-0-f25678-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0vS9fkI3eI1JYjR1JuffHE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f25678-dark.svg"><img alt="Sun Will Rise · Marten Lou, Sasson (FR)" src="assets/track-1-f25678-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1CfsBC96b0vxey9aVAkQlg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f25678-dark.svg"><img alt="When You&#39;re Gone · Jasper Tygner, kaeto" src="assets/track-2-f25678-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0cTvHN1nMaINu2cZFK87d8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f25678-dark.svg"><img alt="Never Change · Stevie Appleton" src="assets/track-3-f25678-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5eewTcv33R0w9DmyJU9R1W"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f25678-dark.svg"><img alt="Hope · Tonic Walter" src="assets/track-4-f25678-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3i9QKRl5Ql3pgUfNdYBVTc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f25678-dark.svg"><img alt="glow · Fred again.., Duskus, Four Tet, Joy Anonymous, Skrillex" src="assets/track-5-f25678-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5s7KszYX1mfvpKA7XCMvfw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f25678-dark.svg"><img alt="Not Giving You Up · Rules" src="assets/track-6-f25678-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-487f70-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-487f70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6g0L8OMeK0sa1IuY1De4oy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-487f70-dark.svg"><img alt="Una Mattina · Lynnic" src="assets/track-0-487f70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3SqFOlaoUGG8DQLQ0pPkEU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-487f70-dark.svg"><img alt="You &amp; I · Joris Voorn, Nathan Nicholson" src="assets/track-1-487f70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6OLWbvjMrcnjee9YyD6qnA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-487f70-dark.svg"><img alt="Falling Apart · Catching Flies" src="assets/track-2-487f70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5YQQ9zU5mxgQcKDC3YSHnd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-487f70-dark.svg"><img alt="All Night Long · Marsh" src="assets/track-3-487f70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3XDdAA0GE63UOkSd8zk0Ki"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-487f70-dark.svg"><img alt="Nightshades · Player Dave" src="assets/track-4-487f70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/27cgqh0VRhVeM61ugTnorD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-487f70-dark.svg"><img alt="These Things Will Come To Be · DJ Seinfeld" src="assets/track-5-487f70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7LMsAia3rSvaNrHjgfuJzB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-487f70-dark.svg"><img alt="Into The Night · Tonic Walter" src="assets/track-6-487f70-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,260 commits</summary>
+<summary><b>2026</b> · 3,261 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 316 commits</summary>
+<summary>December 2026 · 317 commits</summary>
 <br>
 
 <picture>
