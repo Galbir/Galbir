@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0efea5-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0efea5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0vbtURX4qv1l7besfwmnD8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0efea5-dark.svg"><img alt="I Took A Pill In Ibiza - Seeb Remix · Mike Posner, Seeb" src="assets/track-0-0efea5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1A8j067qyiNwQnZT0bzUpZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0efea5-dark.svg"><img alt="This Girl (Kungs Vs. Cookin&#39; On 3 Burners) · Kungs, Cookin&#39; On 3 Burners" src="assets/track-1-0efea5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4Jv7lweGIUOFQ7Oq2AtAh9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0efea5-dark.svg"><img alt="I Follow Rivers - The Magician Remix · Lykke Li, The Magician" src="assets/track-2-0efea5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4Jv7lweGIUOFQ7Oq2AtAh9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0efea5-dark.svg"><img alt="I Follow Rivers - The Magician Remix · Lykke Li, The Magician" src="assets/track-3-0efea5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0y60itmpH0aPKsFiGxmtnh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0efea5-dark.svg"><img alt="Wait a Minute! · WILLOW" src="assets/track-4-0efea5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/39cmB3ZoTOLwOTq7tMNqKa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0efea5-dark.svg"><img alt="Hear Me Now · Alok, Zeeba, Bruno Martini" src="assets/track-5-0efea5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0efea5-dark.svg"><img alt="Sweater Weather · The Neighbourhood" src="assets/track-6-0efea5-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-2d1f2b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-2d1f2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/67eYAnkdTu8BMcIx29z26L"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-2d1f2b-dark.svg"><img alt="Makeba - Ian Asher Remix · Jain, Ian Asher" src="assets/track-0-2d1f2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0xoYZ45fgTfyQYREZPN7Sa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-2d1f2b-dark.svg"><img alt="You &amp; Me - Rivo Remix · Disclosure, Rivo, Eliza Doolittle" src="assets/track-1-2d1f2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5OFVzqSeFxGpvDGyHvVeLj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-2d1f2b-dark.svg"><img alt="It&#39;s Not Right But It&#39;s Okay · Mr. Belt &amp; Wezol" src="assets/track-2-2d1f2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4bNqSJ92afDvDZiYgpckVf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-2d1f2b-dark.svg"><img alt="Don&#39;t Be so Shy - Filatov &amp; Karas Remix · Imany, Filatov &amp; Karas" src="assets/track-3-2d1f2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3Dzso9Q2WwupEclqgxBZht"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-2d1f2b-dark.svg"><img alt="Pumped Up Kicks · Madism, MKJ, Felix Samuel" src="assets/track-4-2d1f2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3bg2qahpZmsg5wV2EMPXIk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-2d1f2b-dark.svg"><img alt="Forever Young · David Guetta, Alphaville, Ava Max" src="assets/track-5-2d1f2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/331l3xABO0HMr1Kkyh2LZq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-2d1f2b-dark.svg"><img alt="I Don&#39;t Wanna Wait · David Guetta, OneRepublic" src="assets/track-6-2d1f2b-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,259 commits</summary>
+<summary><b>2026</b> · 3,260 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 315 commits</summary>
+<summary>December 2026 · 316 commits</summary>
 <br>
 
 <picture>
