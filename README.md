@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-099ba6-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-099ba6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5tf1VVWniHgryyumXyJM7w"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-099ba6-dark.svg"><img alt="Sugar (feat. Francesco Yates) · Robin Schulz, Francesco Yates" src="assets/track-0-099ba6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/26rdOwwjC2UnweK3xeS58u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-099ba6-dark.svg"><img alt="GDFR (feat. Sage the Gemini &amp; Lookas) · Flo Rida, Sage The Gemini, Lookas" src="assets/track-1-099ba6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3UN6cIn3VIyg0z1LCuFSum"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-099ba6-dark.svg"><img alt="Without You (feat. Usher) · David Guetta, USHER" src="assets/track-2-099ba6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4J7CKHCF3mdL4diUsmW8lq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-099ba6-dark.svg"><img alt="Under Control (feat. Hurts) · Calvin Harris, Alesso, Hurts" src="assets/track-3-099ba6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0ZzxMTVrZ68e5d0Rmybfod"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-099ba6-dark.svg"><img alt="Love Generation · Bob Sinclar, Gary Pine" src="assets/track-4-099ba6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6jg5SRvdGxvJ0DzNV0UqEK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-099ba6-dark.svg"><img alt="Please Don&#39;t Go · Mike Posner" src="assets/track-5-099ba6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2q4rjDy9WhaN3o9MvDbO21"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-099ba6-dark.svg"><img alt="Kiss Me Thru The Phone · Soulja Boy, Sammie" src="assets/track-6-099ba6-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-fd03ac-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-fd03ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/05GvwwTLLID738BbKN1ze0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-fd03ac-dark.svg"><img alt="Because You Move Me · Tinlicker, Helsloot" src="assets/track-0-fd03ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3ScJy88F8KqGDfWu8XJhHx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-fd03ac-dark.svg"><img alt="If I Lose Myself - Alesso vs OneRepublic · OneRepublic, Alesso" src="assets/track-1-fd03ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1ULtmkZQia2op5KeeNHCCs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-fd03ac-dark.svg"><img alt="One (Your Name) (feat. Pharrell Williams) - Radio Edit · Swedish House Mafia, Pharrell Williams" src="assets/track-2-fd03ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0KM2y796j63t5RHhvRUxld"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-fd03ac-dark.svg"><img alt="Relax, Take It Easy · MIKA" src="assets/track-3-fd03ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4MSj19TwYBLgDFj3ddEeco"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-fd03ac-dark.svg"><img alt="Black Friday - pretty like the sun · Lost Frequencies, Tom Odell" src="assets/track-4-fd03ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0DiWol3AO6WpXZgp0goxAV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-fd03ac-dark.svg"><img alt="One More Time · Daft Punk" src="assets/track-5-fd03ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4zLBcDtvYNVtF9fnG6lme3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-fd03ac-dark.svg"><img alt="Sun Goes Down (feat. Jasmine Thompson) - Radio Mix · Robin Schulz, Jasmine Thompson" src="assets/track-6-fd03ac-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,258 commits</summary>
+<summary><b>2026</b> · 3,259 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 314 commits</summary>
+<summary>December 2026 · 315 commits</summary>
 <br>
 
 <picture>
