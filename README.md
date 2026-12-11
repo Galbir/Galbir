@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-561304-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-561304-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/68GADd4qLCU16tgCn2W0F5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-561304-dark.svg"><img alt="Fast Emotion · Zara Larsson" src="assets/track-0-561304-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1i1OuCNhNf7JwrlWlFZFu1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-561304-dark.svg"><img alt="That&#39;s Not My Name · The Ting Tings" src="assets/track-1-561304-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5XWwqKNVlQO07sdngDh8iL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-561304-dark.svg"><img alt="Girls · TSHA, Rose Gray" src="assets/track-2-561304-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3U5JVgI2x4rDyHGObzJfNf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-561304-dark.svg"><img alt="Unwritten · Natasha Bedingfield" src="assets/track-3-561304-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6gBjUipB0ZxHd1BvwdJTDQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-561304-dark.svg"><img alt="People Watching · Sam Fender" src="assets/track-4-561304-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/05CjWFAcAlY6O9po6Qwakk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-561304-dark.svg"><img alt="Be Her · Ella Langley" src="assets/track-5-561304-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3GZD6HmiNUhxXYf8Gch723"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-561304-dark.svg"><img alt="Lost · Frank Ocean" src="assets/track-6-561304-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6d589d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6d589d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/68hYdj3GepWm2R202KhJT7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6d589d-dark.svg"><img alt="1901 · Phoenix" src="assets/track-0-6d589d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2Fn0xjZZa6ma1WgwyHM69k"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6d589d-dark.svg"><img alt="Blow My Mind - CA7RIEL &amp; Paco Amoroso Version · Robyn, CA7RIEL &amp; Paco Amoroso" src="assets/track-1-6d589d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6TSM5vkz0WzyZsNAKKYDcw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6d589d-dark.svg"><img alt="Someday · Mariah Carey" src="assets/track-2-6d589d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4h3tY2zV4easaHEAbHVmgj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6d589d-dark.svg"><img alt="Blood In Your Eyes (from GTAVI: The Album) · Tove Lo, Grand Theft Auto VI" src="assets/track-3-6d589d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6YYd5MLpu45J0uLrMdivF7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6d589d-dark.svg"><img alt="Got Your Money (feat. Kelis) · Ol&#39; Dirty Bastard, Kelis" src="assets/track-4-6d589d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7d23MhPFE9eB3U8DPRirnL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6d589d-dark.svg"><img alt="Disparate Youth · Santigold" src="assets/track-5-6d589d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4ZtFanR9U6ndgddUvNcjcG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6d589d-dark.svg"><img alt="good 4 u · Olivia Rodrigo" src="assets/track-6-6d589d-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,274 commits</summary>
+<summary><b>2026</b> · 3,275 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 330 commits</summary>
+<summary>December 2026 · 331 commits</summary>
 <br>
 
 <picture>
