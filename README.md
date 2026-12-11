@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f32105-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f32105-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5mHdCZtVyb4DcJw8799hZp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f32105-dark.svg"><img alt="Escapism. · RAYE, 070 Shake" src="assets/track-0-f32105-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6ic8OlLUNEATToEFU3xmaH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f32105-dark.svg"><img alt="Gimme More · Britney Spears" src="assets/track-1-f32105-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f32105-dark.svg"><img alt="Unforgettable · French Montana, Swae Lee" src="assets/track-2-f32105-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1u5WAP1xPjbQu78BcoXfVx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f32105-dark.svg"><img alt="Be the One · Dua Lipa" src="assets/track-3-f32105-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7bxaFZ1O3cHkgLKMsdC3xR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f32105-dark.svg"><img alt="Loser · Tame Impala" src="assets/track-4-f32105-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6jdOi5U5LBzQrc4c1VT983"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f32105-dark.svg"><img alt="Hold On, We&#39;re Going Home · Drake, Majid Jordan" src="assets/track-5-f32105-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0BBOLOV5JntPL3341swIre"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f32105-dark.svg"><img alt="Turn Me On · Kevin Lyttle" src="assets/track-6-f32105-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-07850c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-07850c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-07850c-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-0-07850c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-07850c-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-1-07850c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/05od2qm2MTSKCHxy1GBp5W"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-07850c-dark.svg"><img alt="12 to 12 · sombr" src="assets/track-2-07850c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-07850c-dark.svg"><img alt="One Dance · Drake, Wizkid, Kyla" src="assets/track-3-07850c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2rTXmLEdBLiHll8nIhQ65K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-07850c-dark.svg"><img alt="I’m your girl right? · Tove Lo" src="assets/track-4-07850c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1rIKgCH4H52lrvDcz50hS8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-07850c-dark.svg"><img alt="Lush Life · Zara Larsson" src="assets/track-5-07850c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2yWlGEgEfPot0lv3OAjuG3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-07850c-dark.svg"><img alt="Just Keep Watching (From F1® The Movie) · Tate McRae, F1 The Album" src="assets/track-6-07850c-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,282 commits</summary>
+<summary><b>2026</b> · 3,283 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 338 commits</summary>
+<summary>December 2026 · 339 commits</summary>
 <br>
 
 <picture>
