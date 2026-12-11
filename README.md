@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d740fc-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d740fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1oK8MgS9QKWFLC8VpZ15UB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d740fc-dark.svg"><img alt="oyster · chloe moriondo" src="assets/track-0-d740fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1BIENruTnjKdB7HD2YIlRr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d740fc-dark.svg"><img alt="Love Sex Magic (feat. Justin Timberlake) · Ciara, Justin Timberlake" src="assets/track-1-d740fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/69uxyAqqPIsUyTO8txoP2M"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d740fc-dark.svg"><img alt="Adventure of a Lifetime · Coldplay" src="assets/track-2-d740fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6c4T1Dz9hwK5xat7eh3g8o"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d740fc-dark.svg"><img alt="Jaded · Disclosure" src="assets/track-3-d740fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/67v2UHujFruxWrDmjPYxD6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d740fc-dark.svg"><img alt="Persuasive (with SZA) · Doechii, SZA" src="assets/track-4-d740fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6D8y7Bck8h11byRY88Pt2z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d740fc-dark.svg"><img alt="Houdini · Dua Lipa" src="assets/track-5-d740fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/13P5rwmk2EsoFRIz9UCeh9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d740fc-dark.svg"><img alt="Cool Kids · Echosmith" src="assets/track-6-d740fc-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-05e20d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-05e20d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3GtaFJ4Zx7TEBU8yUXtdOx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-05e20d-dark.svg"><img alt="Lemon · U2" src="assets/track-0-05e20d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6YvgMrEw35ew8JHAEZP8lR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-05e20d-dark.svg"><img alt="Forever More - Single Edit · Moloko" src="assets/track-1-05e20d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6SaeXxdt0Id6ZzmX0ZGTQK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-05e20d-dark.svg"><img alt="Fastlove, Pt. 1 · George Michael" src="assets/track-2-05e20d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7B3BwNecBhKvNwSMOOl7Gk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-05e20d-dark.svg"><img alt="Fame is a Gun · Addison Rae" src="assets/track-3-05e20d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4Z7kVvEhQ3jqhskvmcrgfW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-05e20d-dark.svg"><img alt="Prove It To You · Brittany Howard" src="assets/track-4-05e20d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0aL5jEWqfIwNDB3tdzyzH4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-05e20d-dark.svg"><img alt="Cola · CAMELPHAT, Elderbrook" src="assets/track-5-05e20d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bZsx7Zif6FIhrcZrh0LVm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-05e20d-dark.svg"><img alt="What You Waiting For? · Gwen Stefani" src="assets/track-6-05e20d-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,275 commits</summary>
+<summary><b>2026</b> · 3,282 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 331 commits</summary>
+<summary>December 2026 · 338 commits</summary>
 <br>
 
 <picture>
