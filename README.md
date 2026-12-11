@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-178891-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-178891-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1VKTdQTrcP0cMdySaCEj7F"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-178891-dark.svg"><img alt="Run Away With Me · Carly Rae Jepsen" src="assets/track-0-178891-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7Lqb5crtS7JaNynQ0mszWh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-178891-dark.svg"><img alt="U&amp;ME · Dezko, CERES" src="assets/track-1-178891-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/45Q6hkvGtzW0VUybDnQ4n8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-178891-dark.svg"><img alt="Beyond the Fire · Don Diablo" src="assets/track-2-178891-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2cdCC1aCXbvz9tXFOR6CxR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-178891-dark.svg"><img alt="Numb · Elderbrook" src="assets/track-3-178891-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1MhGk2ehBguX5ZehrA1xN3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-178891-dark.svg"><img alt="SOLOS · DISHYPE, Laura Stangl" src="assets/track-4-178891-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5MKANTNybiKpBINi93lfj7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-178891-dark.svg"><img alt="Loop · Lynnic, ItsArius, Dinia" src="assets/track-5-178891-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/233AL29SR6QWnD7hu7ylbf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-178891-dark.svg"><img alt="Innerbloom - Radio Edit · RÜFÜS DU SOL" src="assets/track-6-178891-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-04e9c0-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-04e9c0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1xOqGUkyxGQRdCvGpvWKmL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-04e9c0-dark.svg"><img alt="Gabriela · KATSEYE" src="assets/track-0-04e9c0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7atOpwxr1aIeRlyGEPNn0C"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-04e9c0-dark.svg"><img alt="Crazy For You · Lana Del Rey" src="assets/track-1-04e9c0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6V9TlCdwLeQes4FX5zxz3f"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-04e9c0-dark.svg"><img alt="Wanderlust · The Weeknd" src="assets/track-2-04e9c0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0TxMRiAvI1s0L821BJJWzx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-04e9c0-dark.svg"><img alt="Around the World - Radio Edit · Daft Punk" src="assets/track-3-04e9c0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4Hff1IjRbLGeLgFgxvHflk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-04e9c0-dark.svg"><img alt="DARE (feat. Shaun Ryder &amp; Roses Gabor) · Gorillaz, Shaun Ryder, Roses Gabor" src="assets/track-4-04e9c0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3FtYbEfBqAlGO46NUDQSAt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-04e9c0-dark.svg"><img alt="Electric Feel · MGMT" src="assets/track-5-04e9c0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2FHGYrQEmuWGX24QoQtQ13"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-04e9c0-dark.svg"><img alt="Midnight Sun - Girls Trip · Zara Larsson, PinkPantheress" src="assets/track-6-04e9c0-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,270 commits</summary>
+<summary><b>2026</b> · 3,273 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 326 commits</summary>
+<summary>December 2026 · 329 commits</summary>
 <br>
 
 <picture>
