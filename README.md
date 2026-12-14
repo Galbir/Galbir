@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3a7f93-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3a7f93-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4EchqUKQ3qAQuRNKmeIpnf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3a7f93-dark.svg"><img alt="The Kids Aren&#39;t Alright · The Offspring" src="assets/track-0-3a7f93-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/64BbK9SFKH2jk86U3dGj2P"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3a7f93-dark.svg"><img alt="Otherside · Red Hot Chili Peppers" src="assets/track-1-3a7f93-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0U87auHx1iZTEFcq9KVdmO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3a7f93-dark.svg"><img alt="Boulevard of Broken Dreams · Green Day" src="assets/track-2-3a7f93-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5vfjUAhefN7IjHbTvVCT4Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3a7f93-dark.svg"><img alt="Holiday · Green Day" src="assets/track-3-3a7f93-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2xsRIYRAC0mXttKR4sZscl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3a7f93-dark.svg"><img alt="Some Kind Of Kiss · Sound Of Legend" src="assets/track-4-3a7f93-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/51Of5p3lKZeOg6itfs4og4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3a7f93-dark.svg"><img alt="Lovefool · twocolors" src="assets/track-5-3a7f93-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2XJSKm7Ie15xQnoP1bY0Fp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3a7f93-dark.svg"><img alt="Fireflies · LUM!X, Jordan Rys" src="assets/track-6-3a7f93-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1c4bba-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1c4bba-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0gmbgwZ8iqyMPmXefof8Yf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1c4bba-dark.svg"><img alt="How You Remind Me · Nickelback" src="assets/track-0-1c4bba-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/20I8RduZC2PWMWTDCZuuAN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1c4bba-dark.svg"><img alt="Take Me Out · Franz Ferdinand" src="assets/track-1-1c4bba-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0MsrWnxQZxPAcov7c74sSo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1c4bba-dark.svg"><img alt="Holiday / Boulevard of Broken Dreams · Green Day" src="assets/track-2-1c4bba-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6PwjJ58I4t7Mae9xfZ9l9v"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1c4bba-dark.svg"><img alt="Somebody Told Me · The Killers" src="assets/track-3-1c4bba-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6ZOBP3NvffbU4SZcrnt1k6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1c4bba-dark.svg"><img alt="Kryptonite · 3 Doors Down" src="assets/track-4-1c4bba-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0d28khcov6AiegSCpG5TuT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1c4bba-dark.svg"><img alt="Feel Good Inc. · Gorillaz, De La Soul" src="assets/track-5-1c4bba-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0UFDKFqW2oGspYeYqo9wjA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1c4bba-dark.svg"><img alt="Bleed It Out · Linkin Park" src="assets/track-6-1c4bba-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,334 commits</summary>
+<summary><b>2026</b> · 3,335 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 390 commits</summary>
+<summary>December 2026 · 391 commits</summary>
 <br>
 
 <picture>
