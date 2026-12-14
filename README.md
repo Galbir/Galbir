@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-21343c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-21343c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3EJpdBgJr8iRch5wNq46Cy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-21343c-dark.svg"><img alt="4am · Crunkz" src="assets/track-0-21343c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6vasga4tz2Fa4fZIGSgGvh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-21343c-dark.svg"><img alt="Heartbeat · nate band, Inéz" src="assets/track-1-21343c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0VFmkwR6SCmT7TIJThlCn9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-21343c-dark.svg"><img alt="Orla · nimino" src="assets/track-2-21343c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5VGel8rVmBQrr7mSAtpW2u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-21343c-dark.svg"><img alt="Dancin (feat. Luvli) - southstar Remix · Aaron Smith, Luvli, southstar" src="assets/track-3-21343c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2g0wLlfKqPU1xuYgNWwqoi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-21343c-dark.svg"><img alt="i&#39;m feeling low again · Aylone" src="assets/track-4-21343c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5yBASTAFuW1Qtpd3ZKCjPp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-21343c-dark.svg"><img alt="Loop · Jerri" src="assets/track-5-21343c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-21343c-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-6-21343c-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-797fa4-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-797fa4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4JzWZpuYvxpRUiLpnwL2dB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-797fa4-dark.svg"><img alt="Want Me · Distant Matter, Emilia Ali" src="assets/track-0-797fa4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5C4bDQGmhulLRDMpP4R6Go"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-797fa4-dark.svg"><img alt="GUERILLAZ · H.LLS, Lucy Park" src="assets/track-1-797fa4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3EJpdBgJr8iRch5wNq46Cy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-797fa4-dark.svg"><img alt="4am · Crunkz" src="assets/track-2-797fa4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6vasga4tz2Fa4fZIGSgGvh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-797fa4-dark.svg"><img alt="Heartbeat · nate band, Inéz" src="assets/track-3-797fa4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0VFmkwR6SCmT7TIJThlCn9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-797fa4-dark.svg"><img alt="Orla · nimino" src="assets/track-4-797fa4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5VGel8rVmBQrr7mSAtpW2u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-797fa4-dark.svg"><img alt="Dancin (feat. Luvli) - southstar Remix · Aaron Smith, Luvli, southstar" src="assets/track-5-797fa4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2g0wLlfKqPU1xuYgNWwqoi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-797fa4-dark.svg"><img alt="i&#39;m feeling low again · Aylone" src="assets/track-6-797fa4-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,293 commits</summary>
+<summary><b>2026</b> · 3,294 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 349 commits</summary>
+<summary>December 2026 · 350 commits</summary>
 <br>
 
 <picture>
