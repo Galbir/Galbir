@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e3166e-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e3166e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2HJBsWX5LQK8Y95JzPJ4zp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e3166e-dark.svg"><img alt="Tattoo - Topic Remix · Loreen, Topic" src="assets/track-0-e3166e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1KixkQVDUHggZMU9dUobgm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e3166e-dark.svg"><img alt="My Head &amp; My Heart · Ava Max" src="assets/track-1-e3166e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3j11iDncb7ZeDMw7lFucqM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e3166e-dark.svg"><img alt="The Motto · Tiësto, Ava Max" src="assets/track-2-e3166e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1bgKMxPQU7JIZEhNsM1vFs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e3166e-dark.svg"><img alt="Words (feat. Zara Larsson) · Alesso, Zara Larsson" src="assets/track-3-e3166e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0GT2hQQ6mdHeW0AZDl5NlJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e3166e-dark.svg"><img alt="Gatluak - Bakermat Remix · Kronan, Nyaruach, Bakermat" src="assets/track-4-e3166e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0h3Xy4V4apMraB5NuM8U7Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e3166e-dark.svg"><img alt="Stumblin&#39; In · CYRIL" src="assets/track-5-e3166e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4paPZYcTcMQmY6hX9JFfiC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e3166e-dark.svg"><img alt="Miles Away · Ofenbach" src="assets/track-6-e3166e-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1a04fc-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1a04fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0rbKrUWDIgUCzC3Pyn68Ph"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1a04fc-dark.svg"><img alt="All Around The World (La La La) · R3HAB, A Touch Of Class" src="assets/track-0-1a04fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5TV7JnCTbwPD6yIVVFJrLb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1a04fc-dark.svg"><img alt="Turn The Lights Off · Justė, Jaxstyle, Jon" src="assets/track-1-1a04fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/31nfdEooLEq7dn3UMcIeB5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1a04fc-dark.svg"><img alt="Vois sur ton chemin - Techno Mix · BENNETT" src="assets/track-2-1a04fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1q3GQX1a1VUd7qBtrNsctg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1a04fc-dark.svg"><img alt="Around The Fire · Ofenbach" src="assets/track-3-1a04fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6bKOQSAL8FMeu8qEdlBZNx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1a04fc-dark.svg"><img alt="Hurts · EBEN" src="assets/track-4-1a04fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3vrm4dNThrhQ0BArrLIUOV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1a04fc-dark.svg"><img alt="Somebody&#39;s Watching Me · Chico Rose, 71 Digits" src="assets/track-5-1a04fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1UlkpIKiVchDMB03AN6LmT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1a04fc-dark.svg"><img alt="Wait So Long (Why Do I Have To) · Swedish House Mafia" src="assets/track-6-1a04fc-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,333 commits</summary>
+<summary><b>2026</b> · 3,334 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 389 commits</summary>
+<summary>December 2026 · 390 commits</summary>
 <br>
 
 <picture>
