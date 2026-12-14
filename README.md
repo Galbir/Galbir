@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-54727d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-54727d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/10zywlg5b0gQOC3q1A7ADx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-54727d-dark.svg"><img alt="earthquake · JISOO" src="assets/track-0-54727d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/66owIEhGwAjAi2yPmwa2dU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-54727d-dark.svg"><img alt="Power Trip · JENNIE" src="assets/track-1-54727d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1E5pjSddd0bZaJhTn1ypIc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-54727d-dark.svg"><img alt="Mine O&#39; Mine · Aluna, Jayda G" src="assets/track-2-54727d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/629DixmZGHc7ILtEntuiWE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-54727d-dark.svg"><img alt="LUNCH · Billie Eilish" src="assets/track-3-54727d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-54727d-dark.svg"><img alt="Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score] · Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard &amp; The Lizard Wizard" src="assets/track-4-54727d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3OamQk7ujdrVlMzmx06Kyi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-54727d-dark.svg"><img alt="Give Me All Your Luvin&#39; (feat. Nicki Minaj &amp; M.I.A.) · Madonna, M.I.A., Nicki Minaj" src="assets/track-5-54727d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/12KUFSHFgT0XCoiSlvdQi4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-54727d-dark.svg"><img alt="Break Free · Ariana Grande, Zedd" src="assets/track-6-54727d-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-b82fbb-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/05CjWFAcAlY6O9po6Qwakk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-b82fbb-dark.svg"><img alt="Be Her · Ella Langley" src="assets/track-0-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3GZD6HmiNUhxXYf8Gch723"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-b82fbb-dark.svg"><img alt="Lost · Frank Ocean" src="assets/track-1-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5bcTCxgc7xVfSaMV3RuVke"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-b82fbb-dark.svg"><img alt="Feels (feat. Pharrell Williams, Katy Perry &amp; Big Sean) · Calvin Harris, Pharrell Williams, Katy Perry, Big Sean, Funk Wav" src="assets/track-2-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1VLEbclmTbYS9Rdp1b90Yf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-b82fbb-dark.svg"><img alt="Move Your Body · Xpansions" src="assets/track-3-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4356Typ82hUiFAynbLYbPn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-b82fbb-dark.svg"><img alt="DJ Got Us Fallin&#39; In Love (feat. Pitbull) · USHER, Pitbull" src="assets/track-4-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1QusS0DZ2KK8ukxsAoFZPK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-b82fbb-dark.svg"><img alt="Sweet Like Candy · Camila Cabello" src="assets/track-5-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3j6CeoBBlm40Msn1JE1SPD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-b82fbb-dark.svg"><img alt="HOT TO GO! · Chappell Roan" src="assets/track-6-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,295 commits</summary>
+<summary><b>2026</b> · 3,297 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 351 commits</summary>
+<summary>December 2026 · 353 commits</summary>
 <br>
 
 <picture>
