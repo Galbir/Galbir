@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-8892e5-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-8892e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6oBEmZu29JqnBDOWZOmm6O"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-8892e5-dark.svg"><img alt="Young Turks · Rod Stewart" src="assets/track-0-8892e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2DWWm77BOzTJtQjuuSegdy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-8892e5-dark.svg"><img alt="Young Turks · Rod Stewart" src="assets/track-1-8892e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/68GADd4qLCU16tgCn2W0F5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-8892e5-dark.svg"><img alt="Fast Emotion · Zara Larsson" src="assets/track-2-8892e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5XWwqKNVlQO07sdngDh8iL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-8892e5-dark.svg"><img alt="Girls · TSHA, Rose Gray" src="assets/track-3-8892e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3U5JVgI2x4rDyHGObzJfNf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-8892e5-dark.svg"><img alt="Unwritten · Natasha Bedingfield" src="assets/track-4-8892e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6gBjUipB0ZxHd1BvwdJTDQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-8892e5-dark.svg"><img alt="People Watching · Sam Fender" src="assets/track-5-8892e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/05CjWFAcAlY6O9po6Qwakk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-8892e5-dark.svg"><img alt="Be Her · Ella Langley" src="assets/track-6-8892e5-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-4f6545-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-4f6545-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1wrT33b6HuKlpk9ziscEUY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-4f6545-dark.svg"><img alt="Baby Jane - 2008 Remaster · Rod Stewart" src="assets/track-0-4f6545-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/18AXbzPzBS8Y3AkgSxzJPb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-4f6545-dark.svg"><img alt="In the Air Tonight - 2015 Remaster · Phil Collins" src="assets/track-1-4f6545-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4JEylZNW8SbO4zUyfVrpb7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-4f6545-dark.svg"><img alt="Caribbean Queen (No More Love On the Run) · Billy Ocean" src="assets/track-2-4f6545-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2YiCMmONQcoMPX2bV1LxE0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-4f6545-dark.svg"><img alt="Everybody Wants To Rule The World · Tears For Fears" src="assets/track-3-4f6545-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5Y8Rj0s6wuM5DlQdllYiWl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-4f6545-dark.svg"><img alt="Don&#39;t You (Forget About Me) · Simple Minds" src="assets/track-4-4f6545-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4aVuWgvD0X63hcOCnZtNFA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-4f6545-dark.svg"><img alt="Hold the Line · TOTO" src="assets/track-5-4f6545-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0WoFs3EdGOx58yX5BtXvOa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-4f6545-dark.svg"><img alt="Your Love · The Outfield" src="assets/track-6-4f6545-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,308 commits</summary>
+<summary><b>2026</b> · 3,309 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 364 commits</summary>
+<summary>December 2026 · 365 commits</summary>
 <br>
 
 <picture>
