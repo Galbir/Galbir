@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ae2e39-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2KklXplRtxMsBYo474Es0w"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ae2e39-dark.svg"><img alt="Be Mine · Ofenbach" src="assets/track-0-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2A1aS3mwuGuX2yk1bgxOvA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ae2e39-dark.svg"><img alt="Kisses (feat. bbyclose) · BL3SS, CamrinWatsin, bbyclose" src="assets/track-1-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0SyxZC4wlqAwf20cHE6Xon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ae2e39-dark.svg"><img alt="Bulletproof · La Roux, GAMPER &amp; DADONI" src="assets/track-2-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4ASnE9xqVVg4O1KFEDYY0r"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ae2e39-dark.svg"><img alt="Feel It Still - Ofenbach Remix · Portugal. The Man, Ofenbach, César Laurent de Rumel, Dorian Lauduique" src="assets/track-3-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6xupcsJHo3wW2tSVKwu4mf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ae2e39-dark.svg"><img alt="Self Aware · LUM!X" src="assets/track-4-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1CcLA0eaauck34YEIrvAAq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ae2e39-dark.svg"><img alt="When We Were Young (The Logical Song) · David Guetta, Kim Petras" src="assets/track-5-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4AWwa8me7EnMp6xCXnRTWo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ae2e39-dark.svg"><img alt="Rock My Body (with INNA &amp; Sash!) · R3HAB, INNA, Sash!" src="assets/track-6-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-8e5671-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-8e5671-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/59NraMJsLaMCVtwXTSia8i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-8e5671-dark.svg"><img alt="Prada · cassö, RAYE, D-Block Europe" src="assets/track-0-8e5671-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6Gm4p3O6RqNXmIq3u4uyLD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-8e5671-dark.svg"><img alt="When Love Takes Over · NO EMOTION" src="assets/track-1-8e5671-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1BJJbSX6muJVF2AK7uH1x4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-8e5671-dark.svg"><img alt="Move · Adam Port, Stryv, Keinemusik, Orso, Malachiii" src="assets/track-2-8e5671-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3mfER4ORePHvN35cbZ3dkV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-8e5671-dark.svg"><img alt="Where Are You Now · Lost Frequencies, Calum Scott" src="assets/track-3-8e5671-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4zN21mbAuaD0WqtmaTZZeP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-8e5671-dark.svg"><img alt="Ferrari · James Hype, Miggy Dela Rosa" src="assets/track-4-8e5671-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2RRpaU7jFVcwo23pthdnBv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-8e5671-dark.svg"><img alt="Head Shoulders Knees &amp; Toes (feat. Norma Jean Martine) · Ofenbach, Quarterhead, Norma Jean Martine" src="assets/track-5-8e5671-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3IhM5Mber8KA0NaRNpK2px"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-8e5671-dark.svg"><img alt="Lay Low · Tiësto" src="assets/track-6-8e5671-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,312 commits</summary>
+<summary><b>2026</b> · 3,324 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 368 commits</summary>
+<summary>December 2026 · 380 commits</summary>
 <br>
 
 <picture>
