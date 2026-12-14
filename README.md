@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-480de3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-480de3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5Y2n6pW4Vqr4Mzkd9V4Uk8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-480de3-dark.svg"><img alt="Ray Of Solar · Swedish House Mafia" src="assets/track-0-480de3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2NF8A7C6tICScdRaZ0BrEe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-480de3-dark.svg"><img alt="Katchi - Ofenbach vs. Nick Waterhouse · Ofenbach, Nick Waterhouse" src="assets/track-1-480de3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/340q4NqFiCm3KhLD77snSB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-480de3-dark.svg"><img alt="Somebody To Love - LIZOT Remix · Basstrologe, LIZOT" src="assets/track-2-480de3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6C09ToLEI6k4HOaXBRW49m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-480de3-dark.svg"><img alt="More Than You Know · Axwell /\ Ingrosso, Axwell, Sebastian Ingrosso" src="assets/track-3-480de3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6soHYClrZSuQGPv0PCtDpw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-480de3-dark.svg"><img alt="Rock n Roll · Leony, G-Eazy" src="assets/track-4-480de3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0GYx8Q9iS05CRe9kyzwAIL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-480de3-dark.svg"><img alt="Still Into You · CYRIL" src="assets/track-5-480de3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5FU62tgBkmpEB0JXpGLEwH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-480de3-dark.svg"><img alt="Roses x Children · TommyMuzzic" src="assets/track-6-480de3-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e3166e-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e3166e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2HJBsWX5LQK8Y95JzPJ4zp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e3166e-dark.svg"><img alt="Tattoo - Topic Remix · Loreen, Topic" src="assets/track-0-e3166e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1KixkQVDUHggZMU9dUobgm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e3166e-dark.svg"><img alt="My Head &amp; My Heart · Ava Max" src="assets/track-1-e3166e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3j11iDncb7ZeDMw7lFucqM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e3166e-dark.svg"><img alt="The Motto · Tiësto, Ava Max" src="assets/track-2-e3166e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1bgKMxPQU7JIZEhNsM1vFs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e3166e-dark.svg"><img alt="Words (feat. Zara Larsson) · Alesso, Zara Larsson" src="assets/track-3-e3166e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0GT2hQQ6mdHeW0AZDl5NlJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e3166e-dark.svg"><img alt="Gatluak - Bakermat Remix · Kronan, Nyaruach, Bakermat" src="assets/track-4-e3166e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0h3Xy4V4apMraB5NuM8U7Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e3166e-dark.svg"><img alt="Stumblin&#39; In · CYRIL" src="assets/track-5-e3166e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4paPZYcTcMQmY6hX9JFfiC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e3166e-dark.svg"><img alt="Miles Away · Ofenbach" src="assets/track-6-e3166e-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,332 commits</summary>
+<summary><b>2026</b> · 3,333 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 388 commits</summary>
+<summary>December 2026 · 389 commits</summary>
 <br>
 
 <picture>
