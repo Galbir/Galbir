@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-8e5671-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-8e5671-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/59NraMJsLaMCVtwXTSia8i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-8e5671-dark.svg"><img alt="Prada · cassö, RAYE, D-Block Europe" src="assets/track-0-8e5671-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6Gm4p3O6RqNXmIq3u4uyLD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-8e5671-dark.svg"><img alt="When Love Takes Over · NO EMOTION" src="assets/track-1-8e5671-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1BJJbSX6muJVF2AK7uH1x4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-8e5671-dark.svg"><img alt="Move · Adam Port, Stryv, Keinemusik, Orso, Malachiii" src="assets/track-2-8e5671-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3mfER4ORePHvN35cbZ3dkV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-8e5671-dark.svg"><img alt="Where Are You Now · Lost Frequencies, Calum Scott" src="assets/track-3-8e5671-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4zN21mbAuaD0WqtmaTZZeP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-8e5671-dark.svg"><img alt="Ferrari · James Hype, Miggy Dela Rosa" src="assets/track-4-8e5671-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2RRpaU7jFVcwo23pthdnBv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-8e5671-dark.svg"><img alt="Head Shoulders Knees &amp; Toes (feat. Norma Jean Martine) · Ofenbach, Quarterhead, Norma Jean Martine" src="assets/track-5-8e5671-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3IhM5Mber8KA0NaRNpK2px"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-8e5671-dark.svg"><img alt="Lay Low · Tiësto" src="assets/track-6-8e5671-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-480de3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-480de3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5Y2n6pW4Vqr4Mzkd9V4Uk8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-480de3-dark.svg"><img alt="Ray Of Solar · Swedish House Mafia" src="assets/track-0-480de3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2NF8A7C6tICScdRaZ0BrEe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-480de3-dark.svg"><img alt="Katchi - Ofenbach vs. Nick Waterhouse · Ofenbach, Nick Waterhouse" src="assets/track-1-480de3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/340q4NqFiCm3KhLD77snSB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-480de3-dark.svg"><img alt="Somebody To Love - LIZOT Remix · Basstrologe, LIZOT" src="assets/track-2-480de3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6C09ToLEI6k4HOaXBRW49m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-480de3-dark.svg"><img alt="More Than You Know · Axwell /\ Ingrosso, Axwell, Sebastian Ingrosso" src="assets/track-3-480de3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6soHYClrZSuQGPv0PCtDpw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-480de3-dark.svg"><img alt="Rock n Roll · Leony, G-Eazy" src="assets/track-4-480de3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0GYx8Q9iS05CRe9kyzwAIL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-480de3-dark.svg"><img alt="Still Into You · CYRIL" src="assets/track-5-480de3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5FU62tgBkmpEB0JXpGLEwH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-480de3-dark.svg"><img alt="Roses x Children · TommyMuzzic" src="assets/track-6-480de3-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,324 commits</summary>
+<summary><b>2026</b> · 3,332 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 380 commits</summary>
+<summary>December 2026 · 388 commits</summary>
 <br>
 
 <picture>
