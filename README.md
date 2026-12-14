@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-b82fbb-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/05CjWFAcAlY6O9po6Qwakk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-b82fbb-dark.svg"><img alt="Be Her · Ella Langley" src="assets/track-0-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3GZD6HmiNUhxXYf8Gch723"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-b82fbb-dark.svg"><img alt="Lost · Frank Ocean" src="assets/track-1-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5bcTCxgc7xVfSaMV3RuVke"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-b82fbb-dark.svg"><img alt="Feels (feat. Pharrell Williams, Katy Perry &amp; Big Sean) · Calvin Harris, Pharrell Williams, Katy Perry, Big Sean, Funk Wav" src="assets/track-2-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1VLEbclmTbYS9Rdp1b90Yf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-b82fbb-dark.svg"><img alt="Move Your Body · Xpansions" src="assets/track-3-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4356Typ82hUiFAynbLYbPn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-b82fbb-dark.svg"><img alt="DJ Got Us Fallin&#39; In Love (feat. Pitbull) · USHER, Pitbull" src="assets/track-4-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1QusS0DZ2KK8ukxsAoFZPK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-b82fbb-dark.svg"><img alt="Sweet Like Candy · Camila Cabello" src="assets/track-5-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3j6CeoBBlm40Msn1JE1SPD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-b82fbb-dark.svg"><img alt="HOT TO GO! · Chappell Roan" src="assets/track-6-b82fbb-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-8892e5-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-8892e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6oBEmZu29JqnBDOWZOmm6O"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-8892e5-dark.svg"><img alt="Young Turks · Rod Stewart" src="assets/track-0-8892e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2DWWm77BOzTJtQjuuSegdy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-8892e5-dark.svg"><img alt="Young Turks · Rod Stewart" src="assets/track-1-8892e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/68GADd4qLCU16tgCn2W0F5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-8892e5-dark.svg"><img alt="Fast Emotion · Zara Larsson" src="assets/track-2-8892e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5XWwqKNVlQO07sdngDh8iL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-8892e5-dark.svg"><img alt="Girls · TSHA, Rose Gray" src="assets/track-3-8892e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3U5JVgI2x4rDyHGObzJfNf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-8892e5-dark.svg"><img alt="Unwritten · Natasha Bedingfield" src="assets/track-4-8892e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6gBjUipB0ZxHd1BvwdJTDQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-8892e5-dark.svg"><img alt="People Watching · Sam Fender" src="assets/track-5-8892e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/05CjWFAcAlY6O9po6Qwakk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-8892e5-dark.svg"><img alt="Be Her · Ella Langley" src="assets/track-6-8892e5-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,297 commits</summary>
+<summary><b>2026</b> · 3,308 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 353 commits</summary>
+<summary>December 2026 · 364 commits</summary>
 <br>
 
 <picture>
