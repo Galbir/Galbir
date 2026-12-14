@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0ff5a9-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0ff5a9-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3cZajhyr8LmtPfHZ9296tj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0ff5a9-dark.svg"><img alt="No Broke Boys · Disco Lines, Tinashe" src="assets/track-0-0ff5a9-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5ZduaRci3iNUiDfJbBfAaf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0ff5a9-dark.svg"><img alt="Give It To Me - Full Vocal Mix · Matt Sassari" src="assets/track-1-0ff5a9-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3bK1zVFBKIzYjmptmI4NsJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0ff5a9-dark.svg"><img alt="Overdrive (feat. Norma Jean Martine) · Ofenbach, Norma Jean Martine" src="assets/track-2-0ff5a9-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4uUG5RXrOk84mYEfFvj3cK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0ff5a9-dark.svg"><img alt="I&#39;m Good (Blue) · David Guetta, Bebe Rexha" src="assets/track-3-0ff5a9-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7oFSKhgxWic1lRc2DCQjAN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0ff5a9-dark.svg"><img alt="Love Tonight - David Guetta Remix Edit · Shouse, David Guetta" src="assets/track-4-0ff5a9-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6kk07URPWTiRzULynSOVrs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0ff5a9-dark.svg"><img alt="Maniac - From &quot;Flashdance&quot; · Michael Sembello" src="assets/track-5-0ff5a9-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2WfaOiMkCvy7F5fcp2zZ8L"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0ff5a9-dark.svg"><img alt="Take on Me · a-ha" src="assets/track-6-0ff5a9-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ae2e39-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2KklXplRtxMsBYo474Es0w"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ae2e39-dark.svg"><img alt="Be Mine · Ofenbach" src="assets/track-0-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2A1aS3mwuGuX2yk1bgxOvA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ae2e39-dark.svg"><img alt="Kisses (feat. bbyclose) · BL3SS, CamrinWatsin, bbyclose" src="assets/track-1-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0SyxZC4wlqAwf20cHE6Xon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ae2e39-dark.svg"><img alt="Bulletproof · La Roux, GAMPER &amp; DADONI" src="assets/track-2-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4ASnE9xqVVg4O1KFEDYY0r"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ae2e39-dark.svg"><img alt="Feel It Still - Ofenbach Remix · Portugal. The Man, Ofenbach, César Laurent de Rumel, Dorian Lauduique" src="assets/track-3-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6xupcsJHo3wW2tSVKwu4mf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ae2e39-dark.svg"><img alt="Self Aware · LUM!X" src="assets/track-4-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1CcLA0eaauck34YEIrvAAq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ae2e39-dark.svg"><img alt="When We Were Young (The Logical Song) · David Guetta, Kim Petras" src="assets/track-5-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4AWwa8me7EnMp6xCXnRTWo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ae2e39-dark.svg"><img alt="Rock My Body (with INNA &amp; Sash!) · R3HAB, INNA, Sash!" src="assets/track-6-ae2e39-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,309 commits</summary>
+<summary><b>2026</b> · 3,312 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 365 commits</summary>
+<summary>December 2026 · 368 commits</summary>
 <br>
 
 <picture>
