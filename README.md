@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a51c2e-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6phrB4MUGsGALwBfOOj8O7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a51c2e-dark.svg"><img alt="Finally (with Alicia Keys) - Morgan Seatree Remix · Swedish House Mafia, Alicia Keys, Morgan Seatree" src="assets/track-0-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0vhxITfBNsA3nBPbu7lRhP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a51c2e-dark.svg"><img alt="Seek Love (On The Beach) · Alok, Tazi, Samuele Sartini, Amanda Wilson, YORK" src="assets/track-1-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5lcW8RJu6wXwGImnScNMej"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a51c2e-dark.svg"><img alt="Feel The Beat · KAAZE" src="assets/track-2-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1xAMTwEG6OCawBiYzX3Kum"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a51c2e-dark.svg"><img alt="Do You Want It Right Now · Quintino, Breathe Carolina, GIACOBBI" src="assets/track-3-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4ABq8s2EfMZuqfKsh2XLls"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a51c2e-dark.svg"><img alt="Blessings - Max Styler Remix · Calvin Harris, Clementine Douglas, Max Styler" src="assets/track-4-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3XO43dyBY9DWKIAeFEidRC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a51c2e-dark.svg"><img alt="Get Up And Dance · Cloonee" src="assets/track-5-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2OP7UAuQF1OJbjeYXa5fhm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a51c2e-dark.svg"><img alt="Silence - John Summit Remix · Delerium, Sarah McLachlan, John Summit" src="assets/track-6-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-2741e8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-2741e8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6GOOcBV0wLoHrH5D9AWA32"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-2741e8-dark.svg"><img alt="Say My Name - Remix · Morgan Seatree, Florence + The Machine" src="assets/track-0-2741e8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3vVapQ0417yRGO66kWT2V3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-2741e8-dark.svg"><img alt="Comes and Goes - Dom Dolla Remix · KETTAMA, Dom Dolla" src="assets/track-1-2741e8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/30pPf3bjXSL07zF613iHLF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-2741e8-dark.svg"><img alt="Best Be Believing · AlunaGeorge, Riordan, Aluna, Danny P, Caleb Laurenson" src="assets/track-2-2741e8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2sjMt2x6mv1cCEQ7UMQlrz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-2741e8-dark.svg"><img alt="I Said Stop · Alex O&#39;Clock" src="assets/track-3-2741e8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5fX4eZ34E6Fg2iz917mQ81"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-2741e8-dark.svg"><img alt="Nobody Likes The Records That You Play · Cloonee, Tocadisco" src="assets/track-4-2741e8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2clOzZs9AxJLCByqsbMShK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-2741e8-dark.svg"><img alt="Riddem · VIBR, Gerben Brouwer" src="assets/track-5-2741e8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/263Ecah3YA4hVZHxR2Ex9p"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-2741e8-dark.svg"><img alt="Good Girl · Cloonee, Prospa, Tristan Henry" src="assets/track-6-2741e8-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,347 commits</summary>
+<summary><b>2026</b> · 3,351 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 403 commits</summary>
+<summary>December 2026 · 407 commits</summary>
 <br>
 
 <picture>
