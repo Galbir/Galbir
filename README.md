@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-69bb07-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-69bb07-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6mxF8svmf9jRaD97Ni2EgD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-69bb07-dark.svg"><img alt="Royalty - Slowed + Reverb · Egzod, Maestro Chives, Neoni" src="assets/track-0-69bb07-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/35dt2bP4CcBzepyufQbvYZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-69bb07-dark.svg"><img alt="Fire Fire · Shimza, AR/CO, Kasango" src="assets/track-1-69bb07-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3qhlB30KknSejmIvZZLjOD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-69bb07-dark.svg"><img alt="End of Beginning · Djo" src="assets/track-2-69bb07-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/05od2qm2MTSKCHxy1GBp5W"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-69bb07-dark.svg"><img alt="12 to 12 · sombr" src="assets/track-3-69bb07-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7MmG8p0F9N3C4AXdK6o6Eb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-69bb07-dark.svg"><img alt="Outside (feat. Ellie Goulding) · Calvin Harris, Ellie Goulding" src="assets/track-4-69bb07-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5lkns7grxl5HmRuq8KPw50"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-69bb07-dark.svg"><img alt="So Alive · May Zoean" src="assets/track-5-69bb07-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2pwED7E7gGr3UR7T3s3LSM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-69bb07-dark.svg"><img alt="Papaoutai - Afro Soul · mikeeysmind, Chill77, Unjaps" src="assets/track-6-69bb07-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-62e7b3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-62e7b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6ux2llhjAuhSLggEaBoaLY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-62e7b3-dark.svg"><img alt="i think i&#39;m addicted · oskar med k, Haley Joelle" src="assets/track-0-62e7b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5BQcJs11p9NKNmhZ7wthBG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-62e7b3-dark.svg"><img alt="Everything is romantic (Reimagined) · Ozz Gold" src="assets/track-1-62e7b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0boS4e6uXwp3zAvz1mLxZS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-62e7b3-dark.svg"><img alt="Run Boy Run · Woodkid" src="assets/track-2-62e7b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7BhmwvCdQZNwuQXSHw5TzP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-62e7b3-dark.svg"><img alt="Headlights (feat. KIDDO) · Alok, Alan Walker, KIDDO" src="assets/track-3-62e7b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3JvKfv6T31zO0ini8iNItO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-62e7b3-dark.svg"><img alt="Another Love · Tom Odell" src="assets/track-4-62e7b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0x6ASiskdcxvrwGMFd9ykb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-62e7b3-dark.svg"><img alt="Everything Is Romantic · Orchestra Club" src="assets/track-5-62e7b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bxaFZ1O3cHkgLKMsdC3xR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-62e7b3-dark.svg"><img alt="Loser · Tame Impala" src="assets/track-6-62e7b3-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,353 commits</summary>
+<summary><b>2026</b> · 3,356 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 409 commits</summary>
+<summary>December 2026 · 412 commits</summary>
 <br>
 
 <picture>
