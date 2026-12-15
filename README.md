@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a99772-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a99772-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1hl81ThWpsoVYylBPaWedn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a99772-dark.svg"><img alt="The Way I Are - Max Dean Remix · Timbaland, Keri Hilson, D.O.E., Max Dean" src="assets/track-0-a99772-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1V8eQfZ1zpcdA9ctIb6fY7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a99772-dark.svg"><img alt="ALL THE TIME · John Summit, The Chainsmokers, Ilsey" src="assets/track-1-a99772-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6kTwzV93qpcovlRPmBOXmn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a99772-dark.svg"><img alt="World Hold On (Children Of The Sky) - FISHER Rework · Bob Sinclar, FISHER, Steve Edwards" src="assets/track-2-a99772-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0rln7cFteLIh27eT02rr6q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a99772-dark.svg"><img alt="Let&#39;s Begin · Devault" src="assets/track-3-a99772-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3egJ5GVGVpLITsy8zzO1F8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a99772-dark.svg"><img alt="FUNK · Cloudrider, VIBR" src="assets/track-4-a99772-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/75XY3Emv2ZHGgJQ7Z0ad4O"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a99772-dark.svg"><img alt="Destino · TWOLATE (ITA)" src="assets/track-5-a99772-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0kcM5HzMLTc3K15an6nZcJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a99772-dark.svg"><img alt="Midnight Trip · TOYZZ" src="assets/track-6-a99772-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f3d1a6-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f3d1a6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1NXbNEAcPvY5G1xvfN57aA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f3d1a6-dark.svg"><img alt="Dracula · Tame Impala" src="assets/track-0-f3d1a6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/57DSdDI5AWXufUbFyRUHbI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f3d1a6-dark.svg"><img alt="Cool For The Summer · Enmity, LXMINAL" src="assets/track-1-f3d1a6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6IpaXX1SopHo5CoLk8xdgB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f3d1a6-dark.svg"><img alt="L&#39;Estate delle Disco · Matteo Monico" src="assets/track-2-f3d1a6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4ipD5CMmWkehabGlAGTOBB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f3d1a6-dark.svg"><img alt="STORM II · GENER8ION, Yung Lean" src="assets/track-3-f3d1a6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/556klEQ7iNzYYdfvofYA3s"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f3d1a6-dark.svg"><img alt="Everything Is Romantic x Where Have You Been - Orchestra - Slowed · Orchestral" src="assets/track-4-f3d1a6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f3d1a6-dark.svg"><img alt="Self Aware · Temper City" src="assets/track-5-f3d1a6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5UDv726vPnY2diGOkY1DkS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f3d1a6-dark.svg"><img alt="Where Have You Been (Orchestra) · Lune, mikeeysmind, Unjaps" src="assets/track-6-f3d1a6-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,352 commits</summary>
+<summary><b>2026</b> · 3,353 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 408 commits</summary>
+<summary>December 2026 · 409 commits</summary>
 <br>
 
 <picture>
