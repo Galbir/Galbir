@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-2e7d17-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-2e7d17-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5MxV3ngklsCd8Mveeq1Vpm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-2e7d17-dark.svg"><img alt="The Bridge · Ranger Trucco, Kyle Walker, Nate Katz" src="assets/track-0-2e7d17-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6AJAzlq5ujQWCzzwpeGEZA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-2e7d17-dark.svg"><img alt="Wicked Game · KREAM" src="assets/track-1-2e7d17-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5q6QXK4K3DvIlwGEtElny3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-2e7d17-dark.svg"><img alt="Baby · Prospa, Murda Beatz" src="assets/track-2-2e7d17-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6CVAJVqbSryuQRwFY7kXGX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-2e7d17-dark.svg"><img alt="Dance W Me · Andrew Streams" src="assets/track-3-2e7d17-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4R3BIyY00WxYVZOmgrFp1Y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-2e7d17-dark.svg"><img alt="Your Love - Diplo Remix · The Outfield, Diplo" src="assets/track-4-2e7d17-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6vbQFxIETahvyrcI6N00Cc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-2e7d17-dark.svg"><img alt="Voicemail (Tiësto Remix) · KUKO, Tiësto" src="assets/track-5-2e7d17-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6YOLrEbP0BNne9sjNRfSR9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-2e7d17-dark.svg"><img alt="Pump Yeah! · Crouchy" src="assets/track-6-2e7d17-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-202bdd-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-202bdd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2HddjdBF8NcXFCfWmfvWZo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-202bdd-dark.svg"><img alt="Satisfy - James Poole Remix · Calvin Harris, Jazzy, James Poole" src="assets/track-0-202bdd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2xVDlAuxS6rhEMXOlX9h07"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-202bdd-dark.svg"><img alt="Cry For You (2025) · SIDEPIECE" src="assets/track-1-202bdd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/54vF34GSMXYZfjPXMsHYWf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-202bdd-dark.svg"><img alt="I Never Knew · Adam Ten" src="assets/track-2-202bdd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2ONRkpOJ6X91GMXMthtT0M"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-202bdd-dark.svg"><img alt="Ride It - Jonas Blue Remix · Regard, Jonas Blue" src="assets/track-3-202bdd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1PNaFj8n0qWDGb1VyIVC6D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-202bdd-dark.svg"><img alt="Bad Habit - Clüb De Combat Remix · ATFC, Lisa Millett, Clüb De Combat" src="assets/track-4-202bdd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5GHVp2CCufZ8MJzYE82W7R"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-202bdd-dark.svg"><img alt="Waiting for Tonight - Radio Edit · Jennifer Lopez, FISHER" src="assets/track-5-202bdd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1VUfCKSSmYC9mB7Npq6M7V"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-202bdd-dark.svg"><img alt="Eyes On Me · HEADER" src="assets/track-6-202bdd-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,351 commits</summary>
+<summary><b>2026</b> · 3,352 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 407 commits</summary>
+<summary>December 2026 · 408 commits</summary>
 <br>
 
 <picture>
