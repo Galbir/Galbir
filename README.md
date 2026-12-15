@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ce5af1-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ce5af1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/023H4I7HJnxRqsc9cqeFKV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ce5af1-dark.svg"><img alt="I Got U · Duke Dumont, Jax Jones" src="assets/track-0-ce5af1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6kTwzV93qpcovlRPmBOXmn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ce5af1-dark.svg"><img alt="World Hold On (Children Of The Sky) - FISHER Rework · Bob Sinclar, FISHER, Steve Edwards" src="assets/track-1-ce5af1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1zsFr9rPcsMwRtqjDJJpnC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ce5af1-dark.svg"><img alt="Hypnotized · Purple Disco Machine, Sophie and the Giants" src="assets/track-2-ce5af1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1A8j067qyiNwQnZT0bzUpZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ce5af1-dark.svg"><img alt="This Girl (Kungs Vs. Cookin&#39; On 3 Burners) · Kungs, Cookin&#39; On 3 Burners" src="assets/track-3-ce5af1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6PUIzlqotEmPuBfjbwYWOB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ce5af1-dark.svg"><img alt="Summertime Sadness (Lana Del Rey Vs. Cedric Gervais) - Cedric Gervais Remix · Lana Del Rey, Cedric Gervais" src="assets/track-4-ce5af1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3zU9rdflI65tK4dkkNSp77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ce5af1-dark.svg"><img alt="Heroes (we could be) · Alesso, Tove Lo" src="assets/track-5-ce5af1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/51ODNNDZm21HU7wI7cccRr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ce5af1-dark.svg"><img alt="Latch · Disclosure, Sam Smith" src="assets/track-6-ce5af1-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-50c249-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-50c249-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4NRRsvAdZ1kr3wIXZUq1jZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-50c249-dark.svg"><img alt="WATER. - Quarterhead Remix · Snakehips, Bryce Vine, Quarterhead" src="assets/track-0-50c249-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1UPHCP5YeVfele4DMbdGyi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-50c249-dark.svg"><img alt="REACT · Switch Disco, Ella Henderson, Robert Miles" src="assets/track-1-50c249-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0cgwBauQ20B1nVedvGxUQs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-50c249-dark.svg"><img alt="All Good Things (Come To An End) - Nelly Furtado x Quarterhead · Nelly Furtado, Quarterhead" src="assets/track-2-50c249-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4zLBcDtvYNVtF9fnG6lme3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-50c249-dark.svg"><img alt="Sun Goes Down (feat. Jasmine Thompson) - Radio Mix · Robin Schulz, Jasmine Thompson" src="assets/track-3-50c249-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4zLBcDtvYNVtF9fnG6lme3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-50c249-dark.svg"><img alt="Sun Goes Down (feat. Jasmine Thompson) - Radio Mix · Robin Schulz, Jasmine Thompson" src="assets/track-4-50c249-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/023H4I7HJnxRqsc9cqeFKV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-50c249-dark.svg"><img alt="I Got U · Duke Dumont, Jax Jones" src="assets/track-5-50c249-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6kTwzV93qpcovlRPmBOXmn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-50c249-dark.svg"><img alt="World Hold On (Children Of The Sky) - FISHER Rework · Bob Sinclar, FISHER, Steve Edwards" src="assets/track-6-50c249-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,339 commits</summary>
+<summary><b>2026</b> · 3,340 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 395 commits</summary>
+<summary>December 2026 · 396 commits</summary>
 <br>
 
 <picture>
