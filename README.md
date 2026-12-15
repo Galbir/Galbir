@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c97196-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c97196-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6VObnIkLVruX4UVyxWhlqm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c97196-dark.svg"><img alt="Skyfall · Adele" src="assets/track-0-c97196-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7G8EmDx7L5zRHb6rBJDqEG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c97196-dark.svg"><img alt="UNETHICAL · Faouzia" src="assets/track-1-c97196-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/79BY6QNQu7FeL6DnaKu5wT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c97196-dark.svg"><img alt="Take Me (To The Moon) · Ian Asher, D A N N Y" src="assets/track-2-c97196-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1VSRfRr9ZLbVqgankVYuGo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c97196-dark.svg"><img alt="Show Me Love · WizTheMc, bees &amp; honey" src="assets/track-3-c97196-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5fMJXloMi8KOM7LLLPmTKy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c97196-dark.svg"><img alt="CHIHIRO x SOLAS x CORNFIELD CHASE · MEGAN, Jim Aves" src="assets/track-4-c97196-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1oHxizC4r710Y1vvCgaynr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c97196-dark.svg"><img alt="Where Have You Been · Nokaru" src="assets/track-5-c97196-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3BJe4B8zGnqEdQPMvfVjuS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c97196-dark.svg"><img alt="Summertime Sadness · Lana Del Rey" src="assets/track-6-c97196-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-097036-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-097036-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7czFYbkjbMdgbUXbkt7jUU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-097036-dark.svg"><img alt="I Run · HAVEN., Kaitlin Aragon" src="assets/track-0-097036-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/17Pg7WwDCaK5FlFshdcKD7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-097036-dark.svg"><img alt="Wait For You · WizTheMc" src="assets/track-1-097036-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/52IZK2QdSxUf7O5gdwhail"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-097036-dark.svg"><img alt="The Line - from the series Arcane League of Legends · Arcane, Twenty One Pilots" src="assets/track-2-097036-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/21IYMdzTrzSe191Cy5eMap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-097036-dark.svg"><img alt="Sailor Song · Gigi Perez" src="assets/track-3-097036-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3M4cb8mIutFNKsxwuZYCON"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-097036-dark.svg"><img alt="Where Have You Been - Orchestra Remix · ROPZ, Unjaps, mikeeysmind" src="assets/track-4-097036-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3zEN0ii6s4DHHBpnTp3RP7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-097036-dark.svg"><img alt="We Are The People · Empire Of The Sun" src="assets/track-5-097036-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6w8fV2McqIsq0sCCniJuxX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-097036-dark.svg"><img alt="Where Have You Been - Orchestra Version · rudo made it, COSKO" src="assets/track-6-097036-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,356 commits</summary>
+<summary><b>2026</b> · 3,357 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 412 commits</summary>
+<summary>December 2026 · 413 commits</summary>
 <br>
 
 <picture>
