@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-8edefc-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-8edefc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5vfjUAhefN7IjHbTvVCT4Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-8edefc-dark.svg"><img alt="Holiday · Green Day" src="assets/track-0-8edefc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/48hpa7gpxC0Jo4IkFHxDPU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-8edefc-dark.svg"><img alt="Because You Move Me - Mixed · Tinlicker, Helsloot" src="assets/track-1-8edefc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3WkDoMgqtbQ34vToj64QcT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-8edefc-dark.svg"><img alt="Feels Like Summer · Sander van Doorn" src="assets/track-2-8edefc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3scOuQ4mUADCoPv6q5JZP3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-8edefc-dark.svg"><img alt="Unbreakable (with Sam Gray) · TELYKAST, Sam Gray" src="assets/track-3-8edefc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6eEP5USzacQ8FvXVpQVis7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-8edefc-dark.svg"><img alt="Love Tonight - Edit · Shouse" src="assets/track-4-8edefc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4NRRsvAdZ1kr3wIXZUq1jZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-8edefc-dark.svg"><img alt="WATER. - Quarterhead Remix · Snakehips, Bryce Vine, Quarterhead" src="assets/track-5-8edefc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1UPHCP5YeVfele4DMbdGyi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-8edefc-dark.svg"><img alt="REACT · Switch Disco, Ella Henderson, Robert Miles" src="assets/track-6-8edefc-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e8ee31-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5vfjUAhefN7IjHbTvVCT4Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e8ee31-dark.svg"><img alt="Holiday · Green Day" src="assets/track-0-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5iuRB0UlDd4mlQNKDWdkQZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e8ee31-dark.svg"><img alt="When I Come Around · Green Day" src="assets/track-1-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5iuRB0UlDd4mlQNKDWdkQZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e8ee31-dark.svg"><img alt="When I Come Around · Green Day" src="assets/track-2-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5vfjUAhefN7IjHbTvVCT4Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e8ee31-dark.svg"><img alt="Holiday · Green Day" src="assets/track-3-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/48hpa7gpxC0Jo4IkFHxDPU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e8ee31-dark.svg"><img alt="Because You Move Me - Mixed · Tinlicker, Helsloot" src="assets/track-4-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3WkDoMgqtbQ34vToj64QcT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e8ee31-dark.svg"><img alt="Feels Like Summer · Sander van Doorn" src="assets/track-5-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3scOuQ4mUADCoPv6q5JZP3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e8ee31-dark.svg"><img alt="Unbreakable (with Sam Gray) · TELYKAST, Sam Gray" src="assets/track-6-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,340 commits</summary>
+<summary><b>2026</b> · 3,342 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 396 commits</summary>
+<summary>December 2026 · 398 commits</summary>
 <br>
 
 <picture>
