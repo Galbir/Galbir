@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e8ee31-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5vfjUAhefN7IjHbTvVCT4Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e8ee31-dark.svg"><img alt="Holiday · Green Day" src="assets/track-0-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5iuRB0UlDd4mlQNKDWdkQZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e8ee31-dark.svg"><img alt="When I Come Around · Green Day" src="assets/track-1-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5iuRB0UlDd4mlQNKDWdkQZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e8ee31-dark.svg"><img alt="When I Come Around · Green Day" src="assets/track-2-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5vfjUAhefN7IjHbTvVCT4Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e8ee31-dark.svg"><img alt="Holiday · Green Day" src="assets/track-3-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/48hpa7gpxC0Jo4IkFHxDPU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e8ee31-dark.svg"><img alt="Because You Move Me - Mixed · Tinlicker, Helsloot" src="assets/track-4-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3WkDoMgqtbQ34vToj64QcT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e8ee31-dark.svg"><img alt="Feels Like Summer · Sander van Doorn" src="assets/track-5-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3scOuQ4mUADCoPv6q5JZP3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e8ee31-dark.svg"><img alt="Unbreakable (with Sam Gray) · TELYKAST, Sam Gray" src="assets/track-6-e8ee31-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a51c2e-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6phrB4MUGsGALwBfOOj8O7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a51c2e-dark.svg"><img alt="Finally (with Alicia Keys) - Morgan Seatree Remix · Swedish House Mafia, Alicia Keys, Morgan Seatree" src="assets/track-0-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0vhxITfBNsA3nBPbu7lRhP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a51c2e-dark.svg"><img alt="Seek Love (On The Beach) · Alok, Tazi, Samuele Sartini, Amanda Wilson, YORK" src="assets/track-1-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5lcW8RJu6wXwGImnScNMej"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a51c2e-dark.svg"><img alt="Feel The Beat · KAAZE" src="assets/track-2-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1xAMTwEG6OCawBiYzX3Kum"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a51c2e-dark.svg"><img alt="Do You Want It Right Now · Quintino, Breathe Carolina, GIACOBBI" src="assets/track-3-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4ABq8s2EfMZuqfKsh2XLls"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a51c2e-dark.svg"><img alt="Blessings - Max Styler Remix · Calvin Harris, Clementine Douglas, Max Styler" src="assets/track-4-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3XO43dyBY9DWKIAeFEidRC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a51c2e-dark.svg"><img alt="Get Up And Dance · Cloonee" src="assets/track-5-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2OP7UAuQF1OJbjeYXa5fhm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a51c2e-dark.svg"><img alt="Silence - John Summit Remix · Delerium, Sarah McLachlan, John Summit" src="assets/track-6-a51c2e-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,342 commits</summary>
+<summary><b>2026</b> · 3,347 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 398 commits</summary>
+<summary>December 2026 · 403 commits</summary>
 <br>
 
 <picture>
