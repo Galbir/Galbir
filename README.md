@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-097036-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-097036-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7czFYbkjbMdgbUXbkt7jUU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-097036-dark.svg"><img alt="I Run · HAVEN., Kaitlin Aragon" src="assets/track-0-097036-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/17Pg7WwDCaK5FlFshdcKD7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-097036-dark.svg"><img alt="Wait For You · WizTheMc" src="assets/track-1-097036-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/52IZK2QdSxUf7O5gdwhail"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-097036-dark.svg"><img alt="The Line - from the series Arcane League of Legends · Arcane, Twenty One Pilots" src="assets/track-2-097036-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/21IYMdzTrzSe191Cy5eMap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-097036-dark.svg"><img alt="Sailor Song · Gigi Perez" src="assets/track-3-097036-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3M4cb8mIutFNKsxwuZYCON"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-097036-dark.svg"><img alt="Where Have You Been - Orchestra Remix · ROPZ, Unjaps, mikeeysmind" src="assets/track-4-097036-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3zEN0ii6s4DHHBpnTp3RP7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-097036-dark.svg"><img alt="We Are The People · Empire Of The Sun" src="assets/track-5-097036-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6w8fV2McqIsq0sCCniJuxX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-097036-dark.svg"><img alt="Where Have You Been - Orchestra Version · rudo made it, COSKO" src="assets/track-6-097036-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-13ae36-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-13ae36-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5r3tf09E7FdK46dB8ES6JA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-13ae36-dark.svg"><img alt="You and Me · heylucas" src="assets/track-0-13ae36-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3EthY53s7VOoanEIyQVelI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-13ae36-dark.svg"><img alt="Help Me Lose My Mind · Gravagerz" src="assets/track-1-13ae36-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2L5FCkyzwgpPMsgoTuB7qr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-13ae36-dark.svg"><img alt="Confused 133 · Ninezz" src="assets/track-2-13ae36-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6RLBwMcxEX9QS2XYO7Xc52"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-13ae36-dark.svg"><img alt="Heartbeat · MIND" src="assets/track-3-13ae36-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/47JnKvBQFj4kFNs3sancVJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-13ae36-dark.svg"><img alt="Alone · Tobiahs" src="assets/track-4-13ae36-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/618b4IeoPFq5kTP1QMwUDS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-13ae36-dark.svg"><img alt="Don&#39;t Fret! · Tobiahs" src="assets/track-5-13ae36-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-13ae36-dark.svg"><img alt="Self Aware · Temper City" src="assets/track-6-13ae36-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,357 commits</summary>
+<summary><b>2026</b> · 3,358 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 413 commits</summary>
+<summary>December 2026 · 414 commits</summary>
 <br>
 
 <picture>
