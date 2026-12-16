@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-826cb7-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-826cb7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3iEUDvanZwQhLCIqUmCR7N"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-826cb7-dark.svg"><img alt="The Spins · Mac Miller, Empire Of The Sun" src="assets/track-0-826cb7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2cNjgoSh1TBHFQIhfzRJUE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-826cb7-dark.svg"><img alt="Go · The Chemical Brothers, Q-Tip" src="assets/track-1-826cb7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/52VaYLDBhX5vNd8taZxA1R"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-826cb7-dark.svg"><img alt="Fancy Footwork · Chromeo" src="assets/track-2-826cb7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4dVejqq0Jn4pSyD7WcQ0nw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-826cb7-dark.svg"><img alt="Little Bit (feat. Autoerotique) - Remix · Lykke Li, Autoerotique" src="assets/track-3-826cb7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7EVk9tRb6beJLTHrg6AkY9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-826cb7-dark.svg"><img alt="Tuesday · Burak Yeter, Danelle Sandoval" src="assets/track-4-826cb7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4A56h4B9xUuMMXoKuj18HT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-826cb7-dark.svg"><img alt="Edge of Desire · Jonas Blue, Malive" src="assets/track-5-826cb7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5vmRQ3zELMLUQPo2FLQ76x"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-826cb7-dark.svg"><img alt="Smalltown Boy · Bronski Beat" src="assets/track-6-826cb7-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3d9acd-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3d9acd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1aRDog8y6oOcmZmhOJd3PO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3d9acd-dark.svg"><img alt="Relax, Take It Easy · MIKA" src="assets/track-0-3d9acd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1pjvlYOMIg1NhGQbM6iwrY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3d9acd-dark.svg"><img alt="Light It Up · Major Lazer, Nyla, Fuse ODG" src="assets/track-1-3d9acd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3W2ZcrRsInZbjWylOi6KhZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3d9acd-dark.svg"><img alt="You &amp; Me - Flume Remix · Disclosure, Eliza Doolittle, Flume" src="assets/track-2-3d9acd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2jsmSLoX8y0h6k4YzDCFH1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3d9acd-dark.svg"><img alt="Nobody To Love - Radio Edit · Sigma" src="assets/track-3-3d9acd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0D57lQnn110jGaup4NguSI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3d9acd-dark.svg"><img alt="Sweet Disposition (a moment, a love) · Lost Frequencies, The Temper Trap" src="assets/track-4-3d9acd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4hFDFmMnSYZ32ssqNUOCjt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3d9acd-dark.svg"><img alt="Magnetic · The Bausa" src="assets/track-5-3d9acd-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5ObMLQkrprMky3fuOCnFmW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3d9acd-dark.svg"><img alt="Who Loves The Sun feat. Jo.Ke - Edit · Nu, Jo.Ke" src="assets/track-6-3d9acd-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,377 commits</summary>
+<summary><b>2026</b> · 3,378 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 433 commits</summary>
+<summary>December 2026 · 434 commits</summary>
 <br>
 
 <picture>
