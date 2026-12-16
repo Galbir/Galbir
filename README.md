@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-2b56e2-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-2b56e2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/20HCH8XT2EK1QYe1loAJ8E"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-2b56e2-dark.svg"><img alt="Moon (And It Went Like) · Kid Francescoli, Julia Minkin" src="assets/track-0-2b56e2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5JVbvCHX10U2pLa5DEqGav"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-2b56e2-dark.svg"><img alt="Safe and Sound · Capital Cities" src="assets/track-1-2b56e2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1jJci4qxiYcOHhQR247rEU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-2b56e2-dark.svg"><img alt="Kids · MGMT" src="assets/track-2-2b56e2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6GyFP1nfCDB8lbD2bG0Hq9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-2b56e2-dark.svg"><img alt="Midnight City · M83" src="assets/track-3-2b56e2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7eqIZPAPLQhkjSVTzBT7UR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-2b56e2-dark.svg"><img alt="Cherry Blossom · Empire Of The Sun" src="assets/track-4-2b56e2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/40tPP3K10yMZxwnT65REKj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-2b56e2-dark.svg"><img alt="Inner Light · Elderbrook, Bob Moses" src="assets/track-5-2b56e2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1CSAUEapYQQOD50ardFG0K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-2b56e2-dark.svg"><img alt="Glide · NEIKED, Portugal. The Man" src="assets/track-6-2b56e2-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-be47fc-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-be47fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4N1MFKjziFHH4IS3RYYUrU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-be47fc-dark.svg"><img alt="My Love · Route 94, Jess Glynne" src="assets/track-0-be47fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/39hHUnYBmyMwprzRaPODCX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-be47fc-dark.svg"><img alt="Free Your Mind · Prospa, Cloonee, Sybil" src="assets/track-1-be47fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2u2aognU8U2C3bPJO5pVmz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-be47fc-dark.svg"><img alt="Who Loves The Sun · Jo.Ke, Nu" src="assets/track-2-be47fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/20HCH8XT2EK1QYe1loAJ8E"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-be47fc-dark.svg"><img alt="Moon (And It Went Like) · Kid Francescoli, Julia Minkin" src="assets/track-3-be47fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5JVbvCHX10U2pLa5DEqGav"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-be47fc-dark.svg"><img alt="Safe and Sound · Capital Cities" src="assets/track-4-be47fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1jJci4qxiYcOHhQR247rEU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-be47fc-dark.svg"><img alt="Kids · MGMT" src="assets/track-5-be47fc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6GyFP1nfCDB8lbD2bG0Hq9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-be47fc-dark.svg"><img alt="Midnight City · M83" src="assets/track-6-be47fc-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,368 commits</summary>
+<summary><b>2026</b> · 3,373 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 424 commits</summary>
+<summary>December 2026 · 429 commits</summary>
 <br>
 
 <picture>
