@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c426b2-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c426b2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7mdDd1a4TtNGqDW1lXc14o"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c426b2-dark.svg"><img alt="Danza Kuduro - Tiësto Remix · Don Omar, Lucenzo, Tiësto" src="assets/track-0-c426b2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6comzd5fdHKU71YusaZ43D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c426b2-dark.svg"><img alt="Babydoll · Bodybangers, Chris van Dutch, Patrick Metzker, Austin Christopher" src="assets/track-1-c426b2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0944Q7bqfTRDPZkq7IM4gX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c426b2-dark.svg"><img alt="Levels x Slide - Medley Version · smashup" src="assets/track-2-c426b2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/618b4IeoPFq5kTP1QMwUDS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c426b2-dark.svg"><img alt="Don&#39;t Fret! · Tobiahs" src="assets/track-3-c426b2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4cEwZe5CTeONJ8cBseGm4E"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c426b2-dark.svg"><img alt="Are You Real? · MIND" src="assets/track-4-c426b2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1O7iikBvD7K0jRXKlQskCx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c426b2-dark.svg"><img alt="Where U Going · Neon Tide" src="assets/track-5-c426b2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5lebcpNhPX5sAPUjKyyYgY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c426b2-dark.svg"><img alt="All I Want Is You · Lavern, NEIMY" src="assets/track-6-c426b2-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-20079d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-20079d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1CSAUEapYQQOD50ardFG0K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-20079d-dark.svg"><img alt="Glide · NEIKED, Portugal. The Man" src="assets/track-0-20079d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1bE98D49uKNetOyLiaB8tG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-20079d-dark.svg"><img alt="Never Walk Alone · BLOND:ISH, Stevie Appleton" src="assets/track-1-20079d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5UqCQaDshqbIk3pkhy4Pjg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-20079d-dark.svg"><img alt="Levels - Radio Edit · Avicii" src="assets/track-2-20079d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1TtteYFQeZfSU8AmfIAOvu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-20079d-dark.svg"><img alt="Sun Is Up · INNA" src="assets/track-3-20079d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3HGwI9qwq5XqBDeZBV3zti"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-20079d-dark.svg"><img alt="World Hold On (Children of the Sky) - Radio Edit · Bob Sinclar, Steve Edwards" src="assets/track-4-20079d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5Z8Dj3LtbyCMiwE86rhg2f"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-20079d-dark.svg"><img alt="Marea (we’ve lost dancing) · Fred again.., The Blessed Madonna" src="assets/track-5-20079d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/78nx0HDJIFD5xDq2L5420Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-20079d-dark.svg"><img alt="Blessings · Calvin Harris, Clementine Douglas" src="assets/track-6-20079d-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,367 commits</summary>
+<summary><b>2026</b> · 3,368 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 423 commits</summary>
+<summary>December 2026 · 424 commits</summary>
 <br>
 
 <picture>
