@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-10c07b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-10c07b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1O7iikBvD7K0jRXKlQskCx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-10c07b-dark.svg"><img alt="Where U Going · Neon Tide" src="assets/track-0-10c07b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5lebcpNhPX5sAPUjKyyYgY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-10c07b-dark.svg"><img alt="All I Want Is You · Lavern, NEIMY" src="assets/track-1-10c07b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1oH6oeK8iKeRL9VTQY5w2r"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-10c07b-dark.svg"><img alt="Lifetime · Tobiahs" src="assets/track-2-10c07b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1vQTyLGbpA2zXejuDC9b9t"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-10c07b-dark.svg"><img alt="life gets hard - Edit · iilliaa, Jem Cooke" src="assets/track-3-10c07b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5w9upngVRHNjdZcRC7Xxr2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-10c07b-dark.svg"><img alt="Delilah (pull me out of this) · Fred again.., Delilah Montagu" src="assets/track-4-10c07b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4G0cM5vW6osbKteFqcgexA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-10c07b-dark.svg"><img alt="Manzanita · Surf Mesa" src="assets/track-5-10c07b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1EsZpe7WpvsZ1GxkMDt6I3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-10c07b-dark.svg"><img alt="JUMP · me n ü" src="assets/track-6-10c07b-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c426b2-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c426b2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7mdDd1a4TtNGqDW1lXc14o"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c426b2-dark.svg"><img alt="Danza Kuduro - Tiësto Remix · Don Omar, Lucenzo, Tiësto" src="assets/track-0-c426b2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6comzd5fdHKU71YusaZ43D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c426b2-dark.svg"><img alt="Babydoll · Bodybangers, Chris van Dutch, Patrick Metzker, Austin Christopher" src="assets/track-1-c426b2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0944Q7bqfTRDPZkq7IM4gX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c426b2-dark.svg"><img alt="Levels x Slide - Medley Version · smashup" src="assets/track-2-c426b2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/618b4IeoPFq5kTP1QMwUDS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c426b2-dark.svg"><img alt="Don&#39;t Fret! · Tobiahs" src="assets/track-3-c426b2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4cEwZe5CTeONJ8cBseGm4E"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c426b2-dark.svg"><img alt="Are You Real? · MIND" src="assets/track-4-c426b2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1O7iikBvD7K0jRXKlQskCx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c426b2-dark.svg"><img alt="Where U Going · Neon Tide" src="assets/track-5-c426b2-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5lebcpNhPX5sAPUjKyyYgY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c426b2-dark.svg"><img alt="All I Want Is You · Lavern, NEIMY" src="assets/track-6-c426b2-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,366 commits</summary>
+<summary><b>2026</b> · 3,367 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 422 commits</summary>
+<summary>December 2026 · 423 commits</summary>
 <br>
 
 <picture>
