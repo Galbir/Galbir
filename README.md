@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-b9dc35-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-b9dc35-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4PJUZM7qFGUJ2K5WkfVOio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-b9dc35-dark.svg"><img alt="Trying To See U · heylucas" src="assets/track-0-b9dc35-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4PJUZM7qFGUJ2K5WkfVOio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-b9dc35-dark.svg"><img alt="Trying To See U · heylucas" src="assets/track-1-b9dc35-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Y1PDTr7O6gYosfVS4BlnL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-b9dc35-dark.svg"><img alt="Getting Closer · Ninezz" src="assets/track-2-b9dc35-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4yLLisoMs9LKTWIcAsUn96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-b9dc35-dark.svg"><img alt="Hurt This Bad · Tobiahs" src="assets/track-3-b9dc35-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4wySt0Tw3gCiybsPeXScGA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-b9dc35-dark.svg"><img alt="No Sympathy · nimino" src="assets/track-4-b9dc35-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/77Uqjkp7lj5G6YTx4cDLP5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-b9dc35-dark.svg"><img alt="YOUR EYES · me n ü" src="assets/track-5-b9dc35-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3C2OYWQFRVEo4QoHZKTNBK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-b9dc35-dark.svg"><img alt="You · BUNT., Oaks" src="assets/track-6-b9dc35-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0e3b34-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0e3b34-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/66EtAQ9uBQwoOBn4QSqm5R"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0e3b34-dark.svg"><img alt="Vertigo - ODNP Remix · Lyrah, ODNP" src="assets/track-0-0e3b34-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/45c9wiUAAYRgbAnBcfPEsk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0e3b34-dark.svg"><img alt="In My Mind · Lavern" src="assets/track-1-0e3b34-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4YjgTdOr5lolFtNfpOMURu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0e3b34-dark.svg"><img alt="We Collide · ODNP" src="assets/track-2-0e3b34-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5CaUUACiQFEf4zR5WoeIrp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0e3b34-dark.svg"><img alt="If U Need It · Sammy Virji" src="assets/track-3-0e3b34-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3VgFcNDykoAl6Nr6ZxGfX8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0e3b34-dark.svg"><img alt="Divine · Blair Muir" src="assets/track-4-0e3b34-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0kXf8RDfsgH0Ad5aqTnJg2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0e3b34-dark.svg"><img alt="Baby Come Over · Tobiahs, Yaw Dadzie" src="assets/track-5-0e3b34-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/40T6JiPlSWFwzvl80Jai5i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0e3b34-dark.svg"><img alt="see u · jigitz" src="assets/track-6-0e3b34-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,383 commits</summary>
+<summary><b>2026</b> · 3,384 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 439 commits</summary>
+<summary>December 2026 · 440 commits</summary>
 <br>
 
 <picture>
