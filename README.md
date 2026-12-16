@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-b401ac-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-b401ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2aJDlirz6v2a4HREki98cP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-b401ac-dark.svg"><img alt="Glue · BICEP" src="assets/track-0-b401ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0xoYZ45fgTfyQYREZPN7Sa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-b401ac-dark.svg"><img alt="You &amp; Me - Rivo Remix · Disclosure, Rivo, Eliza Doolittle" src="assets/track-1-b401ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4o0LyB69tylqDG6eTGhmig"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-b401ac-dark.svg"><img alt="Fire for You · Cannons" src="assets/track-2-b401ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0k73nWaD6RPx2sHFEkGPcn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-b401ac-dark.svg"><img alt="Feel the Love (feat. John Newman) · Rudimental, John Newman" src="assets/track-3-b401ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2e7s0oEzUoJtDSPtYJuVvD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-b401ac-dark.svg"><img alt="Lean On (feat. MØ &amp; DJ Snake) · Major Lazer, MØ, DJ Snake" src="assets/track-4-b401ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/40SBS57su9xLiE1WqkXOVr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-b401ac-dark.svg"><img alt="Afraid To Feel · LF SYSTEM" src="assets/track-5-b401ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/49Hkgl03InFFqBklOQxunt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-b401ac-dark.svg"><img alt="Half Mast · Empire Of The Sun" src="assets/track-6-b401ac-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-80d409-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-80d409-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5A5bLKdL5I3k3FTEQlAUw7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-80d409-dark.svg"><img alt="Following the Sun · SUPER-Hi, NEEKA" src="assets/track-0-80d409-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7F1lHcpnTycnimQrCxDFI5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-80d409-dark.svg"><img alt="Hot · INNA" src="assets/track-1-80d409-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2dGxjfhFXDIUX9h5ImyKkE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-80d409-dark.svg"><img alt="Sexy Bitch (feat. Akon) · David Guetta, Akon" src="assets/track-2-80d409-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4255amV4enzl28KAn16rUO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-80d409-dark.svg"><img alt="Are You With Me · Lost Frequencies" src="assets/track-3-80d409-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5r5cp9IpziiIsR6b93vcnQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-80d409-dark.svg"><img alt="Walking On A Dream · Empire Of The Sun" src="assets/track-4-80d409-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3eOeuofLjOgjOCs7eWuvZ0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-80d409-dark.svg"><img alt="Cool Kids · Echosmith" src="assets/track-5-80d409-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0vbtURX4qv1l7besfwmnD8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-80d409-dark.svg"><img alt="I Took A Pill In Ibiza - Seeb Remix · Mike Posner, Seeb" src="assets/track-6-80d409-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,373 commits</summary>
+<summary><b>2026</b> · 3,377 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 429 commits</summary>
+<summary>December 2026 · 433 commits</summary>
 <br>
 
 <picture>
