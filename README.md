@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-9bd409-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-9bd409-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2B79elgywm5nubnBtUdstS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-9bd409-dark.svg"><img alt="There for You (Go in Life) · Ninezz" src="assets/track-0-9bd409-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1rb65ahUV0k2QYq4x3Fi9y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-9bd409-dark.svg"><img alt="Bloom · Astrality, FLORES" src="assets/track-1-9bd409-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5J5mQKqZVxMDKZ3xPKgABa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-9bd409-dark.svg"><img alt="Rest Easy · nimino" src="assets/track-2-9bd409-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4rOd4AJNRBdmkix1nEHaEi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-9bd409-dark.svg"><img alt="TEARDROPS · Mild Minds" src="assets/track-3-9bd409-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5rEdvcGN1LKDAufgdw2K6s"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-9bd409-dark.svg"><img alt="WONDER · me n ü" src="assets/track-4-9bd409-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/37qIRuKZvSQTYqMAJoXFmm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-9bd409-dark.svg"><img alt="Would U Let Me · Oliver Cricket" src="assets/track-5-9bd409-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7Hrg1G9in7UffzUvzHGddS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-9bd409-dark.svg"><img alt="Be There 4 U · Ordley" src="assets/track-6-9bd409-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e221f8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e221f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3Jth8JLyhb4iVhMUbQ1sxX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e221f8-dark.svg"><img alt="Take Our Time · Loverground" src="assets/track-0-e221f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6LPooJUhejqFutgXU1DY0q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e221f8-dark.svg"><img alt="So Low · 49th &amp; Main" src="assets/track-1-e221f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5yLTM5IymPejtwczLa42QM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e221f8-dark.svg"><img alt="Spaces · heylucas, Nina Carr" src="assets/track-2-e221f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/053L7EmQMu2i4en1eMYN8X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e221f8-dark.svg"><img alt="gonna have a good time · NOVEMBER KID" src="assets/track-3-e221f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5t3HqfdKcA7igOrOx0JKJX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e221f8-dark.svg"><img alt="Before You Broke My Heart · Tobiahs" src="assets/track-4-e221f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5fnvpK40D0OXfdjSXglyjJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e221f8-dark.svg"><img alt="Flowers · Misha Biork, projektbau" src="assets/track-5-e221f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/525myRAC0LRWA5nSs9dzQq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e221f8-dark.svg"><img alt="this time i don&#39;t think i can · Midnight Dance Party" src="assets/track-6-e221f8-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,384 commits</summary>
+<summary><b>2026</b> · 3,385 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 440 commits</summary>
+<summary>December 2026 · 441 commits</summary>
 <br>
 
 <picture>
