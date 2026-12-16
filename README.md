@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-63c88c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-63c88c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4K2d0N0nL1HI4y2fz7qdIS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-63c88c-dark.svg"><img alt="Yet · Babsy." src="assets/track-0-63c88c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2WjseX1XiKrseJFYIP6uIh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-63c88c-dark.svg"><img alt="I Wanna (Fall In Love) · ROMANTIK." src="assets/track-1-63c88c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1RH27BDL8qhZu9N37rK4ir"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-63c88c-dark.svg"><img alt="STOP (what if you fly?) · Bassi Fox" src="assets/track-2-63c88c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/20EDDfvPlUety8YJgVROMo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-63c88c-dark.svg"><img alt="Raindrops · LMA" src="assets/track-3-63c88c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/65FtIT9LaWdq7tU7vALHux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-63c88c-dark.svg"><img alt="we&#39;re the last to leave · Ordley" src="assets/track-4-63c88c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/65FtIT9LaWdq7tU7vALHux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-63c88c-dark.svg"><img alt="we&#39;re the last to leave · Ordley" src="assets/track-5-63c88c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/24Gzednu7PlkAPIzquB4Sq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-63c88c-dark.svg"><img alt="Never Gonna Stop · 49th &amp; Main" src="assets/track-6-63c88c-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-316b1a-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-316b1a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5RvZ6VwgeJv5bCJAHq0pIG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-316b1a-dark.svg"><img alt="LIVE 4 THE WEEKEND · 49th &amp; Main" src="assets/track-0-316b1a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/66P0qP5U9ymSHio61L0Buy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-316b1a-dark.svg"><img alt="Nothing Feels The Same · Love,Shaun" src="assets/track-1-316b1a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/63wWZB4sntmH4QrauByzMj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-316b1a-dark.svg"><img alt="Better · LeDorean" src="assets/track-2-316b1a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6hU9i9sAy9MLYmkpnTqrhi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-316b1a-dark.svg"><img alt="ur love · Ordley" src="assets/track-3-316b1a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0ZAH2VBLQdKNHrTgQywLEw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-316b1a-dark.svg"><img alt="Without U (jigitz Remix) · Shallou, jigitz" src="assets/track-4-316b1a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4K2d0N0nL1HI4y2fz7qdIS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-316b1a-dark.svg"><img alt="Yet · Babsy." src="assets/track-5-316b1a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2WjseX1XiKrseJFYIP6uIh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-316b1a-dark.svg"><img alt="I Wanna (Fall In Love) · ROMANTIK." src="assets/track-6-316b1a-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,390 commits</summary>
+<summary><b>2026</b> · 3,394 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 446 commits</summary>
+<summary>December 2026 · 450 commits</summary>
 <br>
 
 <picture>
