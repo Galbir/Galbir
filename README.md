@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-cd44db-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-cd44db-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7E4k65CjSEhmEUZ0y2E47A"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-cd44db-dark.svg"><img alt="WHEN IT COMES TO YOU · Angrybaby" src="assets/track-0-cd44db-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/45Q6hkvGtzW0VUybDnQ4n8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-cd44db-dark.svg"><img alt="Beyond the Fire · Don Diablo" src="assets/track-1-cd44db-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3F9ByoUqu31xU0I3G5xfVg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-cd44db-dark.svg"><img alt="Meet Me Halfway · Black Eyed Peas" src="assets/track-2-cd44db-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1aRDog8y6oOcmZmhOJd3PO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-cd44db-dark.svg"><img alt="Relax, Take It Easy · MIKA" src="assets/track-3-cd44db-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1pjvlYOMIg1NhGQbM6iwrY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-cd44db-dark.svg"><img alt="Light It Up · Major Lazer, Nyla, Fuse ODG" src="assets/track-4-cd44db-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3W2ZcrRsInZbjWylOi6KhZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-cd44db-dark.svg"><img alt="You &amp; Me - Flume Remix · Disclosure, Eliza Doolittle, Flume" src="assets/track-5-cd44db-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2jsmSLoX8y0h6k4YzDCFH1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-cd44db-dark.svg"><img alt="Nobody To Love - Radio Edit · Sigma" src="assets/track-6-cd44db-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-995c56-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-995c56-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3W9o0t1nPBoIzMnJXFYYFm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-995c56-dark.svg"><img alt="When You Coming Back Around? · Bassi Fox" src="assets/track-0-995c56-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2lFg6N5CQ1lh3kJUHmtEf4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-995c56-dark.svg"><img alt="Angel of Mine · Tobiahs" src="assets/track-1-995c56-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Ot3POlahMEVLwzWKAFk1j"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-995c56-dark.svg"><img alt="Let Me Know · Nohr" src="assets/track-2-995c56-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4w8FUuJSmiXVwSzK8xnJ4Q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-995c56-dark.svg"><img alt="life is beautiful · heylucas" src="assets/track-3-995c56-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7Dx32Vmx6GmOIDQ42vhbgq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-995c56-dark.svg"><img alt="LOST MYSELF · Palm" src="assets/track-4-995c56-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2p3SjPcPdxZ9rYYzS6l6F0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-995c56-dark.svg"><img alt="is this real love · Ninezz" src="assets/track-5-995c56-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6lspamynBrtJaTt1D7jMJT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-995c56-dark.svg"><img alt="maybe · Ordley" src="assets/track-6-995c56-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,378 commits</summary>
+<summary><b>2026</b> · 3,382 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 434 commits</summary>
+<summary>December 2026 · 438 commits</summary>
 <br>
 
 <picture>
