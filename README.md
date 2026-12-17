@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-784558-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-784558-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2oBje7u1mBFIxurtNHBbjF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-784558-dark.svg"><img alt="Regret · Astrality, Arinn, B-Goss" src="assets/track-0-784558-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6C0Q3uMhZCF3AsMqCQnIOM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-784558-dark.svg"><img alt="Feeling · SOULO" src="assets/track-1-784558-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0zCIiBHKWGJejY3ji35IVr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-784558-dark.svg"><img alt="So Much In Love - Sped Up · D.O.D, xxtristanxo" src="assets/track-2-784558-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6FZHtWdNSgPhbdKUOpxLAP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-784558-dark.svg"><img alt="sicklysweet · Lønely" src="assets/track-3-784558-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4t2FflbnB32eoBNUdj6a0Q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-784558-dark.svg"><img alt="Can&#39;t Get Over · AURIq, R eyes" src="assets/track-4-784558-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4zAhG4ecNkhzPbn6qDrY3p"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-784558-dark.svg"><img alt="strangers tekkno · BananaCar" src="assets/track-5-784558-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Gbpzzf8oLuFNSLYAvov3I"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-784558-dark.svg"><img alt="Heartbreak · James Carter, Lavern, SHELLS" src="assets/track-6-784558-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c2788e-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c2788e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7LUfUsIr9ocnn5dbl5kF3L"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c2788e-dark.svg"><img alt="Coastline · Deeperlove, Da Hool, Robster" src="assets/track-0-c2788e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6uhB0cuM92oSetkMGvRiyr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c2788e-dark.svg"><img alt="Life Lesson · Belters Only, Sonny Fodera, Jazzy" src="assets/track-1-c2788e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3rOhmTBrw4cRBgP04T9Dgr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c2788e-dark.svg"><img alt="Worth It · Lodola" src="assets/track-2-c2788e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0MyfdGptOUnUnGzJmiyCOG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c2788e-dark.svg"><img alt="VIRUS - Odd Mob Remix · GEN.KLOUD, Odd Mob" src="assets/track-3-c2788e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0yJHpYZ4uHFBiaKdJ6Vh9w"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c2788e-dark.svg"><img alt="The Rush · Love,Shaun" src="assets/track-4-c2788e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4Ukzy4l4mqn7AidALsnt9i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c2788e-dark.svg"><img alt="Just Friends · Haasy, Maggi" src="assets/track-5-c2788e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6sEyn1o2BvBXFgk7yOdo7p"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c2788e-dark.svg"><img alt="Mtsvane · fedor pate" src="assets/track-6-c2788e-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,451 commits</summary>
+<summary><b>2026</b> · 3,453 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 507 commits</summary>
+<summary>December 2026 · 509 commits</summary>
 <br>
 
 <picture>
