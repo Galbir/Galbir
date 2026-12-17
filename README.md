@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e6aee3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e6aee3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/034loPMhDruRIVviCdoe08"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e6aee3-dark.svg"><img alt="relax my eyes x children - nightcore · neko" src="assets/track-0-e6aee3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0KdgkImLHstT78XKNpz1T3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e6aee3-dark.svg"><img alt="Lost · Swimming Paul" src="assets/track-1-e6aee3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0kqykDxfqfsJRUKsSz3VEC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e6aee3-dark.svg"><img alt="In The Sky · Jacob Vallen" src="assets/track-2-e6aee3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/63oLL7nhjCx3hqNQWfwYVM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e6aee3-dark.svg"><img alt="Never Enough · Tonic Walter" src="assets/track-3-e6aee3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0jUKv9zqYGZ0SIZQeCYaF7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e6aee3-dark.svg"><img alt="In The Dark · Jend" src="assets/track-4-e6aee3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7jNnW7e1prkMtR7EKsTElp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e6aee3-dark.svg"><img alt="Price · PALASTIC" src="assets/track-5-e6aee3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0nYRjrllQ5fiPUlss7DCbk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e6aee3-dark.svg"><img alt="Feels Amazing · PHANTOMA" src="assets/track-6-e6aee3-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-524e9c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-524e9c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1CO9n0ANnv4qiOyXHxJvRf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-524e9c-dark.svg"><img alt="Into The Night - Vocal Edit · Tonic Walter, Malou" src="assets/track-0-524e9c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1CO9n0ANnv4qiOyXHxJvRf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-524e9c-dark.svg"><img alt="Into The Night - Vocal Edit · Tonic Walter, Malou" src="assets/track-1-524e9c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0lPIzdTQ6sWYJqHxAxhL1y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-524e9c-dark.svg"><img alt="TreatYouRight · hap" src="assets/track-2-524e9c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7lwSuL83uQTjIx53Ch9Tpw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-524e9c-dark.svg"><img alt="Hate That I Like You · PALASTIC, Folly Rae" src="assets/track-3-524e9c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/11KXhIzhMQvUZBqiwkEShR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-524e9c-dark.svg"><img alt="Sleep Walking · Franklin" src="assets/track-4-524e9c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0sEkSDwCxjik95zgWLuzd5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-524e9c-dark.svg"><img alt="Don&#39;t You Cry · Sunday Scaries, Discrete" src="assets/track-5-524e9c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4LOZluaGCD0yueMvqDfZn8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-524e9c-dark.svg"><img alt="Something Real · Nu Aspect" src="assets/track-6-524e9c-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,455 commits</summary>
+<summary><b>2026</b> · 3,459 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 511 commits</summary>
+<summary>December 2026 · 515 commits</summary>
 <br>
 
 <picture>
