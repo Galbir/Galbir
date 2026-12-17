@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-97f550-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-97f550-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0M03INFQvWRo7FURSh9h2m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-97f550-dark.svg"><img alt="Back To Life · HERITAGE X" src="assets/track-0-97f550-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/637MJxpWj1l2sxbYHX04dz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-97f550-dark.svg"><img alt="ART DECO - TEKKNO SLOWED + REVERB · Clarke 99" src="assets/track-1-97f550-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1OfJNJaOodCV7KKbskyfik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-97f550-dark.svg"><img alt="Fever · Sonnee" src="assets/track-2-97f550-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5wprb1HhEty85ASiHm1ydK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-97f550-dark.svg"><img alt="Broken Love · Ali Bakgor" src="assets/track-3-97f550-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1qhdqpo6lgejiIOoaACXNG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-97f550-dark.svg"><img alt="Let Go · Lavern" src="assets/track-4-97f550-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/71IjhbDK0oLN0coG0NIJtO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-97f550-dark.svg"><img alt="Only If · Night Tales" src="assets/track-5-97f550-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/24oxm9zL3c78hH9EuJyJh9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-97f550-dark.svg"><img alt="Don&#39;t Wanna Know · Falden" src="assets/track-6-97f550-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-5cb972-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-5cb972-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/43FNnp0KnanReB8KCTl97p"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-5cb972-dark.svg"><img alt="Hold on Me · Why U So, SHELLS" src="assets/track-0-5cb972-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4ZYL4h2sQEWVBXoSuLcMEA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-5cb972-dark.svg"><img alt="Cherish · Badflite" src="assets/track-1-5cb972-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6H11By2kRQ3czkMX13ecUD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-5cb972-dark.svg"><img alt="ID (If there&#39;s one thing) · Lumine" src="assets/track-2-5cb972-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2bpHc7nCduKQWJVNqJ4mDj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-5cb972-dark.svg"><img alt="Allein Allein · INNERVERSE, Helsloot, Malou" src="assets/track-3-5cb972-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5PWUBCQxyefIgfiBLkfOs9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-5cb972-dark.svg"><img alt="Like U · Bachi" src="assets/track-4-5cb972-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7iggDPXLzfM77v2GNzhCzx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-5cb972-dark.svg"><img alt="Going Under · Vanglowe" src="assets/track-5-5cb972-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2ekvSQupVG7X88fjjdYScf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-5cb972-dark.svg"><img alt="Times Are Changing · Astrality, Thandi" src="assets/track-6-5cb972-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,442 commits</summary>
+<summary><b>2026</b> · 3,448 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 498 commits</summary>
+<summary>December 2026 · 504 commits</summary>
 <br>
 
 <picture>
