@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f1c080-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f1c080-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/034loPMhDruRIVviCdoe08"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f1c080-dark.svg"><img alt="relax my eyes x children - nightcore · neko" src="assets/track-0-f1c080-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0KdgkImLHstT78XKNpz1T3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f1c080-dark.svg"><img alt="Lost · Swimming Paul" src="assets/track-1-f1c080-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0kqykDxfqfsJRUKsSz3VEC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f1c080-dark.svg"><img alt="In The Sky · Jacob Vallen" src="assets/track-2-f1c080-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/63oLL7nhjCx3hqNQWfwYVM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f1c080-dark.svg"><img alt="Never Enough · Tonic Walter" src="assets/track-3-f1c080-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0jUKv9zqYGZ0SIZQeCYaF7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f1c080-dark.svg"><img alt="In The Dark · Jend" src="assets/track-4-f1c080-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7jNnW7e1prkMtR7EKsTElp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f1c080-dark.svg"><img alt="Price · PALASTIC" src="assets/track-5-f1c080-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0nYRjrllQ5fiPUlss7DCbk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f1c080-dark.svg"><img alt="Feels Amazing · PHANTOMA" src="assets/track-6-f1c080-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3ba5aa-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3ba5aa-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2A7n6aoRd0pxfwasvN4Fh9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3ba5aa-dark.svg"><img alt="Say Yes To Heaven - sim0ne &amp; Melo Nada Remix · Lana Del Rey, sim0ne, Melo Nada" src="assets/track-0-3ba5aa-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/034loPMhDruRIVviCdoe08"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3ba5aa-dark.svg"><img alt="relax my eyes x children - nightcore · neko" src="assets/track-1-3ba5aa-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0KdgkImLHstT78XKNpz1T3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3ba5aa-dark.svg"><img alt="Lost · Swimming Paul" src="assets/track-2-3ba5aa-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0kqykDxfqfsJRUKsSz3VEC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3ba5aa-dark.svg"><img alt="In The Sky · Jacob Vallen" src="assets/track-3-3ba5aa-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/63oLL7nhjCx3hqNQWfwYVM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3ba5aa-dark.svg"><img alt="Never Enough · Tonic Walter" src="assets/track-4-3ba5aa-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0jUKv9zqYGZ0SIZQeCYaF7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3ba5aa-dark.svg"><img alt="In The Dark · Jend" src="assets/track-5-3ba5aa-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7jNnW7e1prkMtR7EKsTElp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3ba5aa-dark.svg"><img alt="Price · PALASTIC" src="assets/track-6-3ba5aa-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,459 commits</summary>
+<summary><b>2026</b> · 3,460 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 515 commits</summary>
+<summary>December 2026 · 516 commits</summary>
 <br>
 
 <picture>
