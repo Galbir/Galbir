@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c2788e-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c2788e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7LUfUsIr9ocnn5dbl5kF3L"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c2788e-dark.svg"><img alt="Coastline · Deeperlove, Da Hool, Robster" src="assets/track-0-c2788e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6uhB0cuM92oSetkMGvRiyr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c2788e-dark.svg"><img alt="Life Lesson · Belters Only, Sonny Fodera, Jazzy" src="assets/track-1-c2788e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3rOhmTBrw4cRBgP04T9Dgr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c2788e-dark.svg"><img alt="Worth It · Lodola" src="assets/track-2-c2788e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0MyfdGptOUnUnGzJmiyCOG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c2788e-dark.svg"><img alt="VIRUS - Odd Mob Remix · GEN.KLOUD, Odd Mob" src="assets/track-3-c2788e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0yJHpYZ4uHFBiaKdJ6Vh9w"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c2788e-dark.svg"><img alt="The Rush · Love,Shaun" src="assets/track-4-c2788e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4Ukzy4l4mqn7AidALsnt9i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c2788e-dark.svg"><img alt="Just Friends · Haasy, Maggi" src="assets/track-5-c2788e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6sEyn1o2BvBXFgk7yOdo7p"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c2788e-dark.svg"><img alt="Mtsvane · fedor pate" src="assets/track-6-c2788e-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-508744-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-508744-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5sldxFuM496Xu7dt6r8Ckl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-508744-dark.svg"><img alt="Other Side · AVAION" src="assets/track-0-508744-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7M6P226DQjjLHo00HUZzSM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-508744-dark.svg"><img alt="Don&#39;t Forget My Love (Sped Up) · SPEEDY TURTLE, FUTURAMI" src="assets/track-1-508744-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6iaFDadGS6EqeyQb0c3QGZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-508744-dark.svg"><img alt="Electric Feeling · TELYKAST" src="assets/track-2-508744-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4oZnV1W54b1TIn96i0KIwV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-508744-dark.svg"><img alt="Let Go · Duskus" src="assets/track-3-508744-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3HNbICBDBS2sn2LUP913qW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-508744-dark.svg"><img alt="The Way You Feel · The Obscure, Wolvo" src="assets/track-4-508744-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4r0xTOQroAH2kPowRZpINL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-508744-dark.svg"><img alt="Alright · SOULO" src="assets/track-5-508744-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/01PL4bGWzeAlH8Wi438JFE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-508744-dark.svg"><img alt="Royalty - Don Diablo Remix · Egzod, Maestro Chives, Don Diablo" src="assets/track-6-508744-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,453 commits</summary>
+<summary><b>2026</b> · 3,454 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 509 commits</summary>
+<summary>December 2026 · 510 commits</summary>
 <br>
 
 <picture>
