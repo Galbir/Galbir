@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6fbb54-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6fbb54-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4ohryTtmDg7s1dPKqZBd0l"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6fbb54-dark.svg"><img alt="WorLd DeSirE · Elliot Skyfall, Akari Sora" src="assets/track-0-6fbb54-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3ZxXa0AWt19ijdEvsey5kZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6fbb54-dark.svg"><img alt="Mind Still (feat. blythe) · Sonny Fodera, blythe" src="assets/track-1-6fbb54-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4V2sk2zV24zkUxoOscR3eN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6fbb54-dark.svg"><img alt="ID (If there&#39;s one thing) - Sped Up · Lumine" src="assets/track-2-6fbb54-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/49frwp277WHBgpwBHeyOSO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6fbb54-dark.svg"><img alt="Rain · Astrality, MNRT, S:NE" src="assets/track-3-6fbb54-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0hfcipUc0QlPcqwa9LhQKK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6fbb54-dark.svg"><img alt="Hanging On · Simon Cutsem, NEIV" src="assets/track-4-6fbb54-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0eVQvpOoTd1XkecZKtMufY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6fbb54-dark.svg"><img alt="Life Gets Hard · Lønely" src="assets/track-5-6fbb54-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/65ChWf4VupTqn8YLzdvMTY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6fbb54-dark.svg"><img alt="Crossed the Line · hittrr, Aldo Briant" src="assets/track-6-6fbb54-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ea72d5-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ea72d5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3JWKhPP6muh6tjR8b7PDOb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ea72d5-dark.svg"><img alt="Paperplanes · BUNT." src="assets/track-0-ea72d5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3csQrA6PS6jmDacrkIYHkB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ea72d5-dark.svg"><img alt="Got Me Hypnotized · Michael Caspar" src="assets/track-1-ea72d5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4VVOWIzHxhgGPdvUltK2W0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ea72d5-dark.svg"><img alt="Time Of Our Lives · Simon Cutsem" src="assets/track-2-ea72d5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2laT20Ykz1zEKGQXXfehpm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ea72d5-dark.svg"><img alt="Skin &amp; Bones - Techno Version · Emilie Charlotte, MYKA, KYRA" src="assets/track-3-ea72d5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/15fJ4ZyNRBCryyERk12dFk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ea72d5-dark.svg"><img alt="Wake Up · SOULO" src="assets/track-4-ea72d5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1JVlr2bSM8FguB3zvMaRNc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ea72d5-dark.svg"><img alt="Headlights · NONSENSE" src="assets/track-5-ea72d5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1hZrP0VIX9aiFdAWh3JlIW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ea72d5-dark.svg"><img alt="Devil · BL3SS" src="assets/track-6-ea72d5-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,436 commits</summary>
+<summary><b>2026</b> · 3,437 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 492 commits</summary>
+<summary>December 2026 · 493 commits</summary>
 <br>
 
 <picture>
