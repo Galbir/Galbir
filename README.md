@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-401e1b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-401e1b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/22vFGfX5ldeI0dcnsPd2sC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-401e1b-dark.svg"><img alt="Sweet Nothing - Remix · CDEX1" src="assets/track-0-401e1b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7fxZ3gyttWZKnyVhDTrnIj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-401e1b-dark.svg"><img alt="Tonight - Extended Mix · SOULO" src="assets/track-1-401e1b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/79fIQTrSfK6J9r8va0INAo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-401e1b-dark.svg"><img alt="Mood Song · Why U So, Lua Sola" src="assets/track-2-401e1b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3AxAoddb3bAQOQShUP6S3G"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-401e1b-dark.svg"><img alt="Keep On Running · Nico Saint" src="assets/track-3-401e1b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6Xn3ss3WhxXKS6W0Mi2RR1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-401e1b-dark.svg"><img alt="For You · Lumine" src="assets/track-4-401e1b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7ClE91ZjLxV5do8bAAxDe0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-401e1b-dark.svg"><img alt="Decision · PALASTIC, Mary Jensen" src="assets/track-5-401e1b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5SZsGJhX0Iumrx5zRM0fvD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-401e1b-dark.svg"><img alt="COLD - Sped Up Version · James Carter, sped up nightcore, sped up viral" src="assets/track-6-401e1b-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-784558-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-784558-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2oBje7u1mBFIxurtNHBbjF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-784558-dark.svg"><img alt="Regret · Astrality, Arinn, B-Goss" src="assets/track-0-784558-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6C0Q3uMhZCF3AsMqCQnIOM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-784558-dark.svg"><img alt="Feeling · SOULO" src="assets/track-1-784558-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0zCIiBHKWGJejY3ji35IVr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-784558-dark.svg"><img alt="So Much In Love - Sped Up · D.O.D, xxtristanxo" src="assets/track-2-784558-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6FZHtWdNSgPhbdKUOpxLAP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-784558-dark.svg"><img alt="sicklysweet · Lønely" src="assets/track-3-784558-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4t2FflbnB32eoBNUdj6a0Q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-784558-dark.svg"><img alt="Can&#39;t Get Over · AURIq, R eyes" src="assets/track-4-784558-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4zAhG4ecNkhzPbn6qDrY3p"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-784558-dark.svg"><img alt="strangers tekkno · BananaCar" src="assets/track-5-784558-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Gbpzzf8oLuFNSLYAvov3I"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-784558-dark.svg"><img alt="Heartbreak · James Carter, Lavern, SHELLS" src="assets/track-6-784558-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,448 commits</summary>
+<summary><b>2026</b> · 3,451 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 504 commits</summary>
+<summary>December 2026 · 507 commits</summary>
 <br>
 
 <picture>
