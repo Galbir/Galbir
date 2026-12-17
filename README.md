@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-b69d78-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-b69d78-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/329PAO2XpurUBEWszXKG5K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-b69d78-dark.svg"><img alt="Miss You · Nu Aspect, Jamis, Poppy Baskcomb" src="assets/track-0-b69d78-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6RLBwMcxEX9QS2XYO7Xc52"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-b69d78-dark.svg"><img alt="Heartbeat · MIND" src="assets/track-1-b69d78-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/53Gry1El7oMQm4fh21eXZe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-b69d78-dark.svg"><img alt="Closer · SOULO" src="assets/track-2-b69d78-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3UgUOY2mFLBueoiDuhC4m8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-b69d78-dark.svg"><img alt="Breathe · VisionV, Kiiwi" src="assets/track-3-b69d78-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7u38KYuUzBy0I6wOh17Ckc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-b69d78-dark.svg"><img alt="Fading · Swimming Paul" src="assets/track-4-b69d78-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/04auoPb57UxidIDto6il20"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-b69d78-dark.svg"><img alt="LIGHTS GO DOWN · HMWME" src="assets/track-5-b69d78-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4TpVesGZdBvHErCYo9bexj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-b69d78-dark.svg"><img alt="Lost In This Moment · Nico Saint" src="assets/track-6-b69d78-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-10548a-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-10548a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3D1gyyq9jqz3lYKrL7pxrS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-10548a-dark.svg"><img alt="Superlike · Crunkz" src="assets/track-0-10548a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1l5NqOrcL5B2MDlaowAYcD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-10548a-dark.svg"><img alt="Placebo · AURIq" src="assets/track-1-10548a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5C6IIw94zDPZMH8TT4VIOm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-10548a-dark.svg"><img alt="Fknow It · Swimming Paul" src="assets/track-2-10548a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3HvnYVNNNJ1YC4zRNi1Aox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-10548a-dark.svg"><img alt="Tough - Gravagerz Remix · Quavo, Lana Del Rey, Gravagerz" src="assets/track-3-10548a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6I3vPqMmEv0pjRBxKBnrk7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-10548a-dark.svg"><img alt="Nobody · 19Clouds" src="assets/track-4-10548a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3EthY53s7VOoanEIyQVelI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-10548a-dark.svg"><img alt="Help Me Lose My Mind · Gravagerz" src="assets/track-5-10548a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2aahxM4jGWFWgMzmHpelAR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-10548a-dark.svg"><img alt="Caught in a Dream · PALASTIC, LissA" src="assets/track-6-10548a-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,454 commits</summary>
+<summary><b>2026</b> · 3,455 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 510 commits</summary>
+<summary>December 2026 · 511 commits</summary>
 <br>
 
 <picture>
