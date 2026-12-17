@@ -5,6 +5,7 @@ import { createReadStream, readdirSync, statSync, readFileSync, writeFileSync, e
 import { createInterface } from 'node:readline';
 import { join } from 'node:path';
 import { homedir } from 'node:os';
+import { fetchLimits, fetchApi } from './claude-limits.mjs';
 
 const ROOT = process.env.CLAUDE_PROJECTS_DIR || join(homedir(), '.claude', 'projects');
 const OUT = 'docs/claude.json';
@@ -92,6 +93,12 @@ const out = {
   },
   models, tools, hours, days,
 };
+// plan limits (5h window + weekly), for the phone widget; keep the last good reading when the call fails
+const limits = (await fetchLimits()) || prev.limits;
+if (limits) out.limits = limits;
+// API-equivalent cost from optimaizr; keep the last good reading when it is unavailable
+const api = fetchApi() || prev.api;
+if (api) out.api = api;
 out.totals.toolCalls = sum((d) => Object.values(d.tl || {}).reduce((s, c) => s + c, 0));
 mkdirSync('docs', { recursive: true });
 // leave the file untouched when nothing changed, so hourly runs do not create empty commits
