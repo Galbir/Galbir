@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c63cff-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c63cff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1SWC2QO7JQJdRH7QqFy3vl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c63cff-dark.svg"><img alt="Saturday Night · Effemar, Nina Carr" src="assets/track-0-c63cff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3KxmI0mee34kUEqIrXxozL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c63cff-dark.svg"><img alt="Never Been To Berlin · DHALI, Lili Pistorius" src="assets/track-1-c63cff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5CFiKvfU476EZrcLMvixnU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c63cff-dark.svg"><img alt="FWM (Not Really Me) iilliaa Remix · iilliaa, alan vuong" src="assets/track-2-c63cff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7c87NBp808HkgxfDzQCs4j"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c63cff-dark.svg"><img alt="Jet Plane · Gusted" src="assets/track-3-c63cff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5vqaxhBBQmMSOdbx1VuQNI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c63cff-dark.svg"><img alt="Moving On · STOREY, Julia Kleijn, Lumine" src="assets/track-4-c63cff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2OKkvOv2jrcysLdhmTnaO2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c63cff-dark.svg"><img alt="Hey (nothing like I thought it&#39;d be) · Bassi Fox" src="assets/track-5-c63cff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5rh2zHFAI1ebnAmO3FfbaB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c63cff-dark.svg"><img alt="Isolate · D.O.D" src="assets/track-6-c63cff-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0a825c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0a825c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4WWdzgApSRfHVfKve4DqBx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0a825c-dark.svg"><img alt="Reminds Me Of You · Hii Spirits, Rromarin" src="assets/track-0-0a825c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6Q7q6xiZSD6coRbP6fWUyB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0a825c-dark.svg"><img alt="Feel Alive · Jason Wats, Scane" src="assets/track-1-0a825c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2hH1hb5wEZF4khL2voO9gF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0a825c-dark.svg"><img alt="Gotta Be Over · Merlin" src="assets/track-2-0a825c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2qk5umFMr2jeKWQigqEEHy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0a825c-dark.svg"><img alt="Matter of Time - Swingz Remix · Vandelux, Alex Maher, swingz" src="assets/track-3-0a825c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2EphCkHwxnplLCvPslzS74"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0a825c-dark.svg"><img alt="Too Much · Jess Ball" src="assets/track-4-0a825c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5eYt43KKoozTGthKRNQ6JW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0a825c-dark.svg"><img alt="gone for life · iilliaa" src="assets/track-5-0a825c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5HlctFqbvJLSHM07UjjUqq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0a825c-dark.svg"><img alt="Chihiro - Ice Version · Gravagerz" src="assets/track-6-0a825c-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,434 commits</summary>
+<summary><b>2026</b> · 3,436 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 490 commits</summary>
+<summary>December 2026 · 492 commits</summary>
 <br>
 
 <picture>
