@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d84341-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d84341-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/65FtIT9LaWdq7tU7vALHux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d84341-dark.svg"><img alt="we&#39;re the last to leave · Ordley" src="assets/track-0-d84341-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/24Gzednu7PlkAPIzquB4Sq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d84341-dark.svg"><img alt="Never Gonna Stop · 49th &amp; Main" src="assets/track-1-d84341-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1so4GFCujGNaWimi1IDUk4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d84341-dark.svg"><img alt="The Heat · Love,Shaun" src="assets/track-2-d84341-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0QoH6zCabjpdBgs3gkFgEF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d84341-dark.svg"><img alt="Stay For A While · Oliver River" src="assets/track-3-d84341-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0QAanF5Xa61yfG3ShSJRMl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d84341-dark.svg"><img alt="I can share my love with you · Bassi Fox" src="assets/track-4-d84341-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5GbsM9xps85Q3ZyHHGdHvX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d84341-dark.svg"><img alt="Cross Your Mind · Tobiahs" src="assets/track-5-d84341-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/28hTeaB71uZwYFqxuSPdF9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d84341-dark.svg"><img alt="I NEED U · Mild Minds" src="assets/track-6-d84341-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-38aac5-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-38aac5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4LXSD3lgc9qa364vt8ach5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-38aac5-dark.svg"><img alt="Gabapentin · projektbau" src="assets/track-0-38aac5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6Kl0BmROA5CAwtQOEFd99y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-38aac5-dark.svg"><img alt="Human · Lavern" src="assets/track-1-38aac5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5RWdq2jT298p5iKTuEsiL0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-38aac5-dark.svg"><img alt="Without you · EBEN" src="assets/track-2-38aac5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/47fOtKyt7VeUIer3SqgNOp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-38aac5-dark.svg"><img alt="Never Known · MR TOUT LE MONDE" src="assets/track-3-38aac5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1Svb3ko4yoMkMEnPYhP6T6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-38aac5-dark.svg"><img alt="Best Day of My Life · missed." src="assets/track-4-38aac5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2fRuqQskF7cBlzqkW0xG1z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-38aac5-dark.svg"><img alt="Mwaki - Sped Up · Zerb, Sofiya Nzau" src="assets/track-5-38aac5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/12xfoDYIisiEQcZoTuYVoN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-38aac5-dark.svg"><img alt="Living In The Night · German Club Mafia" src="assets/track-6-38aac5-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,406 commits</summary>
+<summary><b>2026</b> · 3,434 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 462 commits</summary>
+<summary>December 2026 · 490 commits</summary>
 <br>
 
 <picture>
