@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-7330bc-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-7330bc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/676RXg2sl4XXXpC1SB3mjS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-7330bc-dark.svg"><img alt="Sucker · Nicolas Julian" src="assets/track-0-7330bc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4LT65C6Ph9ZDj57luHC4HB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-7330bc-dark.svg"><img alt="Giving Me - Symmetrik Remix · Jazzy, Symmetrik" src="assets/track-1-7330bc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-7330bc-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-2-7330bc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-7330bc-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-3-7330bc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-7330bc-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-4-7330bc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-7330bc-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-5-7330bc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1Xwmm4J0BYmSRush63By5y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-7330bc-dark.svg"><img alt="Jungle · Fred again.." src="assets/track-6-7330bc-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-cb26c4-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-cb26c4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4v7kKFlEDmpVToHOICsXaM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-cb26c4-dark.svg"><img alt="Hooked · NOTION" src="assets/track-0-cb26c4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/00IoNpGuWfcDS3y0TRb60E"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-cb26c4-dark.svg"><img alt="Sunglasses · Macon, Chacel" src="assets/track-1-cb26c4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1halfbhGjFShZwxmnbWE8u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-cb26c4-dark.svg"><img alt="Clara (the night is dark) · Fred again.., Clara Ward" src="assets/track-2-cb26c4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6Q1cWeSU2JPfgxBBr0PYbN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-cb26c4-dark.svg"><img alt="Ain&#39;t Good For Me · CH4YN" src="assets/track-3-cb26c4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3NO0uDaqtPzSSU9GAj39hC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-cb26c4-dark.svg"><img alt="Sleepless (feat. GoldFord) · Restricted, Topic, GoldFord" src="assets/track-4-cb26c4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2EjKCIlZ28Uq5cDuaaddaT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-cb26c4-dark.svg"><img alt="Cool for the Summer · PHANTOMA" src="assets/track-5-cb26c4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0buvr23Xkpe54fGb0Xqsc6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-cb26c4-dark.svg"><img alt="Bongo Remix · Max + Johann" src="assets/track-6-cb26c4-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,495 commits</summary>
+<summary><b>2026</b> · 3,499 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 551 commits</summary>
+<summary>December 2026 · 555 commits</summary>
 <br>
 
 <picture>
