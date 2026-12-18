@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f8d57e-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f8d57e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0oQ7YweFVQIWHPkN1p13QK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f8d57e-dark.svg"><img alt="1:01 AM · Vnce Dolanbay" src="assets/track-0-f8d57e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6jJlkCpr5ztFNIhEUWbMrE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f8d57e-dark.svg"><img alt="Turn On The Lights again.. (feat. Future) · Fred again.., Swedish House Mafia, Future" src="assets/track-1-f8d57e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5Vt2RvS1jDGbuMhQltnMQE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f8d57e-dark.svg"><img alt="Oxygen · OSVISS" src="assets/track-2-f8d57e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/59o6ojGNGJOYiVJSzC6Lsa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f8d57e-dark.svg"><img alt="Memories (feat. Kid Cudi) - 2021 Remix · David Guetta, Kid Cudi" src="assets/track-3-f8d57e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4PfnalD9fzuJ5Kx58Bwmu5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f8d57e-dark.svg"><img alt="All Good Things (Come To An End) · DJ Traytex" src="assets/track-4-f8d57e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4y4g8oUhA6SODQzbKY7GVp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f8d57e-dark.svg"><img alt="It&#39;s a Fine Day · JKRS" src="assets/track-5-f8d57e-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5CpT9tz6T8wpzNqqDU98Hm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f8d57e-dark.svg"><img alt="I Wanna Be Yours · Vie Sev7n" src="assets/track-6-f8d57e-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-278878-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-278878-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3Ulp1eAMmhPq8NaxzxXbDw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-278878-dark.svg"><img alt="Wind Me Up · Iyam Fine" src="assets/track-0-278878-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bxdZIOK3zpVOcJhMPLgGq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-278878-dark.svg"><img alt="Gonna Dance with Somebody - Extended Mix · Alle Farben, LUM!X, Noel Holler" src="assets/track-1-278878-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6FLy94dzkNx7uikh1nZTng"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-278878-dark.svg"><img alt="i walk this earth all by myself · KXXMA, IOMMI" src="assets/track-2-278878-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5KBM1vB9oIFyw95YgAfRbN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-278878-dark.svg"><img alt="Babydoll · Ely Oaks" src="assets/track-3-278878-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2E7AvgTYsaavMkKeH9TH6d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-278878-dark.svg"><img alt="ALREADY OVER IT · bystander, emerge" src="assets/track-4-278878-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5SnGzL6HUhPi68muTOttIf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-278878-dark.svg"><img alt="Lose U · Toby Romeo" src="assets/track-5-278878-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Z0XlaMehqybnKfHgdpflw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-278878-dark.svg"><img alt="IN AND OUT OF INFINITY · HMWME" src="assets/track-6-278878-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,499 commits</summary>
+<summary><b>2026</b> · 3,500 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 555 commits</summary>
+<summary>December 2026 · 556 commits</summary>
 <br>
 
 <picture>
