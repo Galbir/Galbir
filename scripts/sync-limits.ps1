@@ -4,6 +4,7 @@ $ErrorActionPreference = 'Continue'
 Set-Location (Split-Path $PSScriptRoot -Parent)
 git -c core.safecrlf=false pull -q --rebase --autostash 2>&1 | Out-Null
 node scripts/claude-limits.mjs 2>&1 | Out-Null
+node scripts/claude-projects.mjs 2>&1 | Out-Null
 git -c core.safecrlf=false add docs/claude.json 2>&1 | Out-Null
 git diff --cached --quiet
 if ($LASTEXITCODE -ne 0) {
