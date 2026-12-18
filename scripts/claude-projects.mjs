@@ -33,7 +33,7 @@ export async function fetchProjectsUsage() {
   let list = projects;
   if (!list.length) {
     const j = await get(`${API}?scope=joined&include_archived=true&limit=200`, h);
-    list = (j.data || []).map((c) => ({ id: c.id, name: c.name, icon: c.icon || null, color: c.color || null }));
+    list = (j.data || []).map((c) => ({ id: c.id, name: c.name, icon: c.icon || null, color: c.color || null, lastActive: c.last_activity_at || c.last_message_at || c.updated_at || null }));
   }
   const at = new Date().toISOString();
   const out = {};
@@ -41,7 +41,7 @@ export async function fetchProjectsUsage() {
     try {
       const u = (await get(`${API}/${encodeURIComponent(p.id)}/usage`, h)).totals || {};
       out[p.id] = {
-        name: p.name, icon: p.icon || null, color: p.color || null, at,
+        name: p.name, icon: p.icon || null, color: p.color || null, lastActive: p.lastActive || null, at,
         input: n(u.input_tokens), output: n(u.output_tokens),
         cacheWrite: n(u.cache_write_tokens), cacheRead: n(u.cache_read_tokens),
         total: n(u.total_tokens), costUsd: Math.round(n(u.cost_usd) * 100) / 100,
