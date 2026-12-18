@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6e3b88-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6e3b88-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3deZ4afG0Y4WhbSBEp97oK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6e3b88-dark.svg"><img alt="MONEY ON THE DASH - SPED UP · Elley Duhé, Whethan" src="assets/track-0-6e3b88-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/59AhbmCmtzcGVEYuzNXFIx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6e3b88-dark.svg"><img alt="Quiver · SILK" src="assets/track-1-6e3b88-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2apRbQlpckuUM282gW1Z6p"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6e3b88-dark.svg"><img alt="Maneater · JKRS, ECHO" src="assets/track-2-6e3b88-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4UWDgSvethiugRKFdbaiik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6e3b88-dark.svg"><img alt="Bittersweet Goodbye - Tiësto’s Hardcore Remix · Issey Cross, Tiësto" src="assets/track-3-6e3b88-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5HY6wvH4sD3t7LOqGBOOSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6e3b88-dark.svg"><img alt="Too Much · Marc Benjamin, Ansun" src="assets/track-4-6e3b88-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/61NbiaRTC0Xye7aaBNwWTC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6e3b88-dark.svg"><img alt="Dancin&#39; - Dancing Is What To Do - TECHNO SPED UP REMIX · ViralityX, Bloomy." src="assets/track-5-6e3b88-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7jURkEKDVEm9sHueqUX0ko"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6e3b88-dark.svg"><img alt="Gimme That Bounce · Mau P" src="assets/track-6-6e3b88-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-9bba04-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-9bba04-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/52v78uRcitGliX5fSbzBQV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-9bba04-dark.svg"><img alt="Missing You · Maltorian, HRDTKKKID" src="assets/track-0-9bba04-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6ZCAoPaurm8pUPDj6bODf2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-9bba04-dark.svg"><img alt="Cinema · JKRS" src="assets/track-1-9bba04-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3EJpdBgJr8iRch5wNq46Cy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-9bba04-dark.svg"><img alt="4am · Crunkz" src="assets/track-2-9bba04-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2ASCVk6mKurUo56yU4Ecz3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-9bba04-dark.svg"><img alt="Formula · AJAK" src="assets/track-3-9bba04-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1hmI7H4W0ChPH6vfa9i2CQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-9bba04-dark.svg"><img alt="Prada (feat. D-Block Europe) - Valexus Remix · cassö, RAYE, Valexus, D-Block Europe" src="assets/track-4-9bba04-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3pUz2qJe5nqZemi3hhIxMk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-9bba04-dark.svg"><img alt="Where You Are · John Summit, HAYLA" src="assets/track-5-9bba04-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1ACFweuuvf6MHtptObgreR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-9bba04-dark.svg"><img alt="Giving Me · Jazzy" src="assets/track-6-9bba04-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,481 commits</summary>
+<summary><b>2026</b> · 3,482 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 537 commits</summary>
+<summary>December 2026 · 538 commits</summary>
 <br>
 
 <picture>
