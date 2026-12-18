@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3b0e07-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3b0e07-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/52J5G1z4DN0EWeAVsW7Uob"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3b0e07-dark.svg"><img alt="NOW IT&#39;S GONE - ELY OAKS REMIX · IN PARALLEL, Ely Oaks" src="assets/track-0-3b0e07-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7A0xA68c4NiTvbWWAsIsoN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3b0e07-dark.svg"><img alt="Tears In Ibiza (feat. AR/CO) · The Stickmen Project, AR/CO" src="assets/track-1-3b0e07-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/39glDGcpBhLVMSsQhvtqHR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3b0e07-dark.svg"><img alt="I Only Smoke When I Drink · nimino" src="assets/track-2-3b0e07-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1eazMLblFwx60PlH6e506v"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3b0e07-dark.svg"><img alt="Borderline · Ely Oaks, LAVINIA" src="assets/track-3-3b0e07-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2ouFrmMwYik8nQX2n9SeZu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3b0e07-dark.svg"><img alt="On My Knees · RÜFÜS DU SOL" src="assets/track-4-3b0e07-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6vu5xJWIvukCK8cwBXOOj0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3b0e07-dark.svg"><img alt="Living In A Haze · Milky Chance" src="assets/track-5-3b0e07-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7yWThuQJPb0a3V50g9sXl2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3b0e07-dark.svg"><img alt="YOU MAKE ME FEEL ALIVE · FoxTune" src="assets/track-6-3b0e07-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-53dc5b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-53dc5b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1q3qh7hEJrPmPH7uOteYSr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-53dc5b-dark.svg"><img alt="No Fun · Armin van Buuren, The Stickmen Project" src="assets/track-0-53dc5b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7yNQ5oPcuCC4wTqTcMRIrE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-53dc5b-dark.svg"><img alt="Running Around · Ely Oaks" src="assets/track-1-53dc5b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6EKsjAUbhZ47iWcaaQT4eW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-53dc5b-dark.svg"><img alt="Red Car · Mashmex" src="assets/track-2-53dc5b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2JFsWfRq1r6CmUnk1GSuXs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-53dc5b-dark.svg"><img alt="Next By Me · Neelix, Interactive Noise" src="assets/track-3-53dc5b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/32fmwlkq7srmOAb5N0vdyj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-53dc5b-dark.svg"><img alt="Echo · RSCL, Repiet, Julia Kleijn" src="assets/track-4-53dc5b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7DnI3ktF2vcmzKuCCKseQL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-53dc5b-dark.svg"><img alt="So Much In Love · D.O.D" src="assets/track-5-53dc5b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7AFAB7RL8PXHrSf4uY10Z6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-53dc5b-dark.svg"><img alt="Mask Off · Nicolas Julian" src="assets/track-6-53dc5b-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,480 commits</summary>
+<summary><b>2026</b> · 3,481 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 536 commits</summary>
+<summary>December 2026 · 537 commits</summary>
 <br>
 
 <picture>
