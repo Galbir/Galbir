@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-de78fb-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-de78fb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1Xwmm4J0BYmSRush63By5y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-de78fb-dark.svg"><img alt="Jungle · Fred again.." src="assets/track-0-de78fb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0JZ1ABjN8q7TNwMP39NjvU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-de78fb-dark.svg"><img alt="Not Fair · Niklas Dee, Old Jim, Enny-Mae" src="assets/track-1-de78fb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6d1AuFOL1YBzLcruapNbZV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-de78fb-dark.svg"><img alt="Wonders · Neelix, Ghost Rider, The Gardener &amp; The Tree" src="assets/track-2-de78fb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/77fafaDntRMMnvMqQzJnAZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-de78fb-dark.svg"><img alt="One Last Dance · PHANTOMA" src="assets/track-3-de78fb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0w7JPlp7eEQI2EKW3ayXrv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-de78fb-dark.svg"><img alt="Drugs From Amsterdam · Mau P" src="assets/track-4-de78fb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1X094QmqS6TzLf8FrVnY7L"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-de78fb-dark.svg"><img alt="The Feeling - Lost Frequencies &amp; Andromedik Deluxe Mix · Lost Frequencies, Andromedik, Bonn" src="assets/track-5-de78fb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0qWivU8hvQeQAwpdk6cgKM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-de78fb-dark.svg"><img alt="It Comes In Waves - Radio Edit · Hidden Voices" src="assets/track-6-de78fb-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-7330bc-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-7330bc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/676RXg2sl4XXXpC1SB3mjS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-7330bc-dark.svg"><img alt="Sucker · Nicolas Julian" src="assets/track-0-7330bc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4LT65C6Ph9ZDj57luHC4HB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-7330bc-dark.svg"><img alt="Giving Me - Symmetrik Remix · Jazzy, Symmetrik" src="assets/track-1-7330bc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-7330bc-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-2-7330bc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-7330bc-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-3-7330bc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-7330bc-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-4-7330bc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-7330bc-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-5-7330bc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1Xwmm4J0BYmSRush63By5y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-7330bc-dark.svg"><img alt="Jungle · Fred again.." src="assets/track-6-7330bc-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,490 commits</summary>
+<summary><b>2026</b> · 3,495 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 546 commits</summary>
+<summary>December 2026 · 551 commits</summary>
 <br>
 
 <picture>
