@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a786e7-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a786e7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7yXxtcLkncLplQKCnb06NV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a786e7-dark.svg"><img alt="REALIZE · FoxTune, lekri" src="assets/track-0-a786e7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2v9ySfi8XwVEgoZou7yWLc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a786e7-dark.svg"><img alt="COLOUR MY HEART - Sped Up · HMWME" src="assets/track-1-a786e7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5TSosWUBCHu3s2se2XdAi7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a786e7-dark.svg"><img alt="Mania - Alice Merton Remix · Ely Oaks, LAVINIA, Alice Merton" src="assets/track-2-a786e7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/63Kmpyscqw048OExyjOekc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a786e7-dark.svg"><img alt="Back to Life · missed." src="assets/track-3-a786e7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7JBRIB1jEfVA3Ht06F6Ytr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a786e7-dark.svg"><img alt="DOING THIS FOR ME (SPED UP) · bystander, emerge" src="assets/track-4-a786e7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3DOD9Qqoq99wlCxh2g5h5A"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a786e7-dark.svg"><img alt="Sundowner Vibe · German Club Mafia" src="assets/track-5-a786e7-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3I7T1Mr96ls5VanKA4w0Pk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a786e7-dark.svg"><img alt="4AM - SPED UP · emerge, bystander" src="assets/track-6-a786e7-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-4e35b0-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-4e35b0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2Z7YNXaewyttyqU3TelbCa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-4e35b0-dark.svg"><img alt="BURN FOR YOU · FoxTune, lekri" src="assets/track-0-4e35b0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/13JRjckFdJGsmk75YWCpF8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-4e35b0-dark.svg"><img alt="Us Two · L.zwo" src="assets/track-1-4e35b0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/14V5wVAZqXit01rYatHB6J"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-4e35b0-dark.svg"><img alt="Spectrum (Say My Name) · Ely Oaks" src="assets/track-2-4e35b0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0nPRRrlZk8rZsnTb5AsMW9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-4e35b0-dark.svg"><img alt="I Don&#39;t Even Like You · LUM!X" src="assets/track-3-4e35b0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2kVdxDRRTgLs7ikCfne8KI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-4e35b0-dark.svg"><img alt="XOXO · Doctor Dussel, Hektic Squad" src="assets/track-4-4e35b0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5WYPB3uzcHMRr9vUAiQvr7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-4e35b0-dark.svg"><img alt="Never Worry · German Club Mafia" src="assets/track-5-4e35b0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4LFAy1d7DQnAIS0fOELbQF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-4e35b0-dark.svg"><img alt="video games tekkno · TEKKNO" src="assets/track-6-4e35b0-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,501 commits</summary>
+<summary><b>2026</b> · 3,502 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 557 commits</summary>
+<summary>December 2026 · 558 commits</summary>
 <br>
 
 <picture>
