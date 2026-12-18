@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a865cc-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a865cc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5M3xzovJtHaW5SpZ168Ydg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a865cc-dark.svg"><img alt="you left me on read · FoxTune, lekri" src="assets/track-0-a865cc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2MZXlqtqEqp711PQ9ojg9Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a865cc-dark.svg"><img alt="LIGHTS GO DOWN - Sped Up · HMWME" src="assets/track-1-a865cc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0i6IwA0yEGjxHaY7O2PKMH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a865cc-dark.svg"><img alt="Self Aware · Ely Oaks" src="assets/track-2-a865cc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5QUQKfOB6b9rIIYT9RVbdp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a865cc-dark.svg"><img alt="Fly High · Toby Romeo" src="assets/track-3-a865cc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1F35GEOhxBME6se7ABZwXy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a865cc-dark.svg"><img alt="Strangers · TEKKMODE" src="assets/track-4-a865cc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5wr2qcL5WxTMQyiEzQvANe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a865cc-dark.svg"><img alt="ART DECO - (TEKKNO) · Clarke 99, TEKKNO" src="assets/track-5-a865cc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/330EbvPP0Xdj0xQasv29Bv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a865cc-dark.svg"><img alt="WE ARE THE PEOPLE (TECHNO) · TECHNO N TEQUILLA, chloe evee" src="assets/track-6-a865cc-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3fa646-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3fa646-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4fGkQsxCEmK6feSRhHnabg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3fa646-dark.svg"><img alt="MEMORIES OF YOU · FoxTune" src="assets/track-0-3fa646-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3sC2hdQKBFx16XPTt1smll"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3fa646-dark.svg"><img alt="RESCUE ME · HMWME" src="assets/track-1-3fa646-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2gwwaKey9eBYYh5RRK39Xf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3fa646-dark.svg"><img alt="Dumb Decisions · Ely Oaks, LAVINIA" src="assets/track-2-3fa646-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6alXb4pazgMER0DukD5SCX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3fa646-dark.svg"><img alt="Loud Enough · Akros" src="assets/track-3-3fa646-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/64PotOrWMBk5ik67Lt0yNx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3fa646-dark.svg"><img alt="ALL IN MY HEAD · bystander, emerge" src="assets/track-4-3fa646-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4IfN5m708CGe0zO2PlRZIe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3fa646-dark.svg"><img alt="Miss You A Little - Techno · VORTRØN" src="assets/track-5-3fa646-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5CteVFkxiW0XfzCbTyh4Pc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3fa646-dark.svg"><img alt="Patience · L.zwo" src="assets/track-6-3fa646-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,500 commits</summary>
+<summary><b>2026</b> · 3,501 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 556 commits</summary>
+<summary>December 2026 · 557 commits</summary>
 <br>
 
 <picture>
