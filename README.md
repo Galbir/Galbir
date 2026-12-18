@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-dcfd12-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-dcfd12-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5KBM1vB9oIFyw95YgAfRbN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-dcfd12-dark.svg"><img alt="Babydoll · Ely Oaks" src="assets/track-0-dcfd12-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2E7AvgTYsaavMkKeH9TH6d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-dcfd12-dark.svg"><img alt="ALREADY OVER IT · bystander, emerge" src="assets/track-1-dcfd12-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5SnGzL6HUhPi68muTOttIf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-dcfd12-dark.svg"><img alt="Lose U · Toby Romeo" src="assets/track-2-dcfd12-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Z0XlaMehqybnKfHgdpflw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-dcfd12-dark.svg"><img alt="IN AND OUT OF INFINITY · HMWME" src="assets/track-3-dcfd12-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Ko5SpOe66Q1kADA4LiIk3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-dcfd12-dark.svg"><img alt="Wicked Game · Toby Romeo" src="assets/track-4-dcfd12-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Ko5SpOe66Q1kADA4LiIk3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-dcfd12-dark.svg"><img alt="Wicked Game · Toby Romeo" src="assets/track-5-dcfd12-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7nlXnPut4jwIgx1PRS9Bi1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-dcfd12-dark.svg"><img alt="Self Aware · KAOS" src="assets/track-6-dcfd12-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-61e46a-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-61e46a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0ioP5NQ9LeSqPShk8XTcMc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-61e46a-dark.svg"><img alt="ALREADY OVER IT - SPED UP · bystander, emerge" src="assets/track-0-61e46a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2BrXyws6nGMptYOUB3HmHx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-61e46a-dark.svg"><img alt="All Good Things (Come To An End) · Blura" src="assets/track-1-61e46a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6vasga4tz2Fa4fZIGSgGvh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-61e46a-dark.svg"><img alt="Heartbeat · nate band, Inéz" src="assets/track-2-61e46a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-61e46a-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-3-61e46a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3ERChRE7Dm39bbszsnfnGb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-61e46a-dark.svg"><img alt="Graveyard · missed." src="assets/track-4-61e46a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1TvCFECySQJejesGb5Ora0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-61e46a-dark.svg"><img alt="I Tremble · BASS DRIFTER" src="assets/track-5-61e46a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3Ulp1eAMmhPq8NaxzxXbDw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-61e46a-dark.svg"><img alt="Wind Me Up · Iyam Fine" src="assets/track-6-61e46a-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,502 commits</summary>
+<summary><b>2026</b> · 3,503 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 558 commits</summary>
+<summary>December 2026 · 559 commits</summary>
 <br>
 
 <picture>
