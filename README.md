@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-429599-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-429599-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5FiMZQNTyEdRGormnOuHqg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-429599-dark.svg"><img alt="Lick It · BEAUZ" src="assets/track-0-429599-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4JI0s5xB9A7BqI0zTBaW8P"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-429599-dark.svg"><img alt="Nanana x Cola · easymoneysniper" src="assets/track-1-429599-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2AeZKalqK8SYHE3AE3KOKP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-429599-dark.svg"><img alt="Lollipop · FOVOS" src="assets/track-2-429599-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2BgTiewiwz0itycfTVQcV3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-429599-dark.svg"><img alt="Vertigo - Luis Ake&#39;s Trance Atlantic Remix · Edwin Rosen, Luis Ake" src="assets/track-3-429599-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/15VVzJaPwynalIksfy7Krl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-429599-dark.svg"><img alt="Flying - Extended Mix · Curbi" src="assets/track-4-429599-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3IhM5Mber8KA0NaRNpK2px"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-429599-dark.svg"><img alt="Lay Low · Tiësto" src="assets/track-5-429599-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2e2yKavdT6WQzzMHwNtPFa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-429599-dark.svg"><img alt="In The Yuma (feat. Aatig) · Chris Lake, Aatig" src="assets/track-6-429599-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-de78fb-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-de78fb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1Xwmm4J0BYmSRush63By5y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-de78fb-dark.svg"><img alt="Jungle · Fred again.." src="assets/track-0-de78fb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0JZ1ABjN8q7TNwMP39NjvU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-de78fb-dark.svg"><img alt="Not Fair · Niklas Dee, Old Jim, Enny-Mae" src="assets/track-1-de78fb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6d1AuFOL1YBzLcruapNbZV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-de78fb-dark.svg"><img alt="Wonders · Neelix, Ghost Rider, The Gardener &amp; The Tree" src="assets/track-2-de78fb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/77fafaDntRMMnvMqQzJnAZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-de78fb-dark.svg"><img alt="One Last Dance · PHANTOMA" src="assets/track-3-de78fb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0w7JPlp7eEQI2EKW3ayXrv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-de78fb-dark.svg"><img alt="Drugs From Amsterdam · Mau P" src="assets/track-4-de78fb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1X094QmqS6TzLf8FrVnY7L"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-de78fb-dark.svg"><img alt="The Feeling - Lost Frequencies &amp; Andromedik Deluxe Mix · Lost Frequencies, Andromedik, Bonn" src="assets/track-5-de78fb-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0qWivU8hvQeQAwpdk6cgKM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-de78fb-dark.svg"><img alt="It Comes In Waves - Radio Edit · Hidden Voices" src="assets/track-6-de78fb-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,482 commits</summary>
+<summary><b>2026</b> · 3,490 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 538 commits</summary>
+<summary>December 2026 · 546 commits</summary>
 <br>
 
 <picture>
