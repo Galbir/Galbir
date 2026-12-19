@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a0246d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a0246d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7AeO055D3854g5aUQduAmA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a0246d-dark.svg"><img alt="Shameless · YUNIQUE., REBI" src="assets/track-0-a0246d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5KGDy2P0xT4k5YZ5gt80E0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a0246d-dark.svg"><img alt="Should Have Never Loved You · Toby Romeo" src="assets/track-1-a0246d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a0246d-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-2-a0246d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3UKIS4ih7fZCtRS85Zgm6B"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a0246d-dark.svg"><img alt="If We Go Out · Paul Schulze, Beaux Neptune" src="assets/track-3-a0246d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5bRXRA709LlmdfPOROHEpo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a0246d-dark.svg"><img alt="Care 4 U · Last Sun" src="assets/track-4-a0246d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0ioP5NQ9LeSqPShk8XTcMc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a0246d-dark.svg"><img alt="ALREADY OVER IT - SPED UP · bystander, emerge" src="assets/track-5-a0246d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2BrXyws6nGMptYOUB3HmHx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a0246d-dark.svg"><img alt="All Good Things (Come To An End) · Blura" src="assets/track-6-a0246d-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-8fcf5d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-8fcf5d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-8fcf5d-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-0-8fcf5d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7AeO055D3854g5aUQduAmA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-8fcf5d-dark.svg"><img alt="Shameless · YUNIQUE., REBI" src="assets/track-1-8fcf5d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5KGDy2P0xT4k5YZ5gt80E0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-8fcf5d-dark.svg"><img alt="Should Have Never Loved You · Toby Romeo" src="assets/track-2-8fcf5d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-8fcf5d-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-3-8fcf5d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3UKIS4ih7fZCtRS85Zgm6B"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-8fcf5d-dark.svg"><img alt="If We Go Out · Paul Schulze, Beaux Neptune" src="assets/track-4-8fcf5d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5bRXRA709LlmdfPOROHEpo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-8fcf5d-dark.svg"><img alt="Care 4 U · Last Sun" src="assets/track-5-8fcf5d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0ioP5NQ9LeSqPShk8XTcMc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-8fcf5d-dark.svg"><img alt="ALREADY OVER IT - SPED UP · bystander, emerge" src="assets/track-6-8fcf5d-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,534 commits</summary>
+<summary><b>2026</b> · 3,535 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 590 commits</summary>
+<summary>December 2026 · 591 commits</summary>
 <br>
 
 <picture>
