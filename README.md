@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f566b1-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f566b1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2xOtP9kLhKElespbFZRuam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f566b1-dark.svg"><img alt="Little Talks · Carter Walsh" src="assets/track-0-f566b1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/05oo8uFSqisMbLKFQGzUEv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f566b1-dark.svg"><img alt="Stay - Slowed · Misdemeanor" src="assets/track-1-f566b1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5gHF1EIrJX1CdlyYZ1ZZlD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f566b1-dark.svg"><img alt="Cold as Ice · TEKKMODE" src="assets/track-2-f566b1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5PWUBCQxyefIgfiBLkfOs9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f566b1-dark.svg"><img alt="Like U · Bachi" src="assets/track-3-f566b1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3Ulp1eAMmhPq8NaxzxXbDw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f566b1-dark.svg"><img alt="Wind Me Up · Iyam Fine" src="assets/track-4-f566b1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3sC2hdQKBFx16XPTt1smll"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f566b1-dark.svg"><img alt="RESCUE ME · HMWME" src="assets/track-5-f566b1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7jzSBql5qemZ7MiAn70lDO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f566b1-dark.svg"><img alt="COMING BACK · MATRAKK" src="assets/track-6-f566b1-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a7393f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a7393f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3RVkUqBaV3f8TZRESsLtAq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a7393f-dark.svg"><img alt="Jar Of Hearts · YUNIQUE." src="assets/track-0-a7393f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0OdOcPsaLFiUNvNJUaFLSJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a7393f-dark.svg"><img alt="Bongo Bong · Rene Rodrigezz, Jean Juan, DON SANDRO" src="assets/track-1-a7393f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7pOch3UhGobQjmg1pMPdka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a7393f-dark.svg"><img alt="on my grind (no time) · Project 98" src="assets/track-2-a7393f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/46it1zNfCh3IvYmS72enpW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a7393f-dark.svg"><img alt="Shameless (Techno) · ΛTLΛS" src="assets/track-3-a7393f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4d2RVaW1zU6Fo70VNN9U4m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a7393f-dark.svg"><img alt="Sex on Fire · Guala" src="assets/track-4-a7393f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6wSEQjF03gVTMF2gTK3099"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a7393f-dark.svg"><img alt="All My Life · NSLZ, jnny" src="assets/track-5-a7393f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3Q4PhFSeSM0ihd5eGPKPGx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a7393f-dark.svg"><img alt="Catch Your Feelings · Feta Felice" src="assets/track-6-a7393f-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,591 commits</summary>
+<summary><b>2026</b> · 3,592 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 647 commits</summary>
+<summary>December 2026 · 648 commits</summary>
 <br>
 
 <picture>
