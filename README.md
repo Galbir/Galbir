@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-dfd331-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-dfd331-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5K4UnTflom1ns46TTUYBFq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-dfd331-dark.svg"><img alt="Good Life · German Club Mafia" src="assets/track-0-dfd331-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1FJ4EgUAtiZ8ruj4ZW3Vsk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-dfd331-dark.svg"><img alt="Key To My Heart · BOVSKI" src="assets/track-1-dfd331-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3Wk84Lz3sRl9LeF56043Cm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-dfd331-dark.svg"><img alt="Nobody Cares · Spicy Mentality" src="assets/track-2-dfd331-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5SnGzL6HUhPi68muTOttIf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-dfd331-dark.svg"><img alt="Lose U · Toby Romeo" src="assets/track-3-dfd331-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1JVlr2bSM8FguB3zvMaRNc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-dfd331-dark.svg"><img alt="Headlights · NONSENSE" src="assets/track-4-dfd331-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3bcV8Z0eTnh8I7qx2hcytY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-dfd331-dark.svg"><img alt="meet you at the graveyard · edphorix, I Don&#39;t Speak French" src="assets/track-5-dfd331-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5ohhRA1GMQE0iu7zkZbzrK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-dfd331-dark.svg"><img alt="LIGHT - TEKKNO · TEKKNO GOD" src="assets/track-6-dfd331-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-432c5b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-432c5b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/753IL3M004m9xo6EDzu0Yz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-432c5b-dark.svg"><img alt="Techno From Bavaria · German Club Mafia" src="assets/track-0-432c5b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6FRhhrCPKV49craqSPc05c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-432c5b-dark.svg"><img alt="Airplane Mode (feat. Limbo) · BOVSKI, ALTA, Limbo" src="assets/track-1-432c5b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4DHVE0BM5qX1OZPluqhgq9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-432c5b-dark.svg"><img alt="Begs Me To Dance · LAENNERTON, Feta Felice, Agatha is Dead!" src="assets/track-2-432c5b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5QUQKfOB6b9rIIYT9RVbdp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-432c5b-dark.svg"><img alt="Fly High · Toby Romeo" src="assets/track-3-432c5b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7p024zy1LBUoStENbvM28K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-432c5b-dark.svg"><img alt="ride or die · FLOWFAZE" src="assets/track-4-432c5b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3H4urQCiMmcwZN6iQiHqzo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-432c5b-dark.svg"><img alt="ART DECO - TEKKNO SPED UP · Clarke 99" src="assets/track-5-432c5b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3oiZjZ9TjJxSV8Qj9mD74E"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-432c5b-dark.svg"><img alt="New World · Maltorian" src="assets/track-6-432c5b-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,588 commits</summary>
+<summary><b>2026</b> · 3,589 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 644 commits</summary>
+<summary>December 2026 · 645 commits</summary>
 <br>
 
 <picture>
