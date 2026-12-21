@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1de987-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1de987-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0nPRRrlZk8rZsnTb5AsMW9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1de987-dark.svg"><img alt="I Don&#39;t Even Like You · LUM!X" src="assets/track-0-1de987-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2GUJVz8cDtBePu2hd9oYZx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1de987-dark.svg"><img alt="i like the way you kiss me · Valexus" src="assets/track-1-1de987-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0QoC2XcKlfcRzSRV1snBX8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1de987-dark.svg"><img alt="ART DECO - TEKKNO SLOWED + REVERB · Clarke 99" src="assets/track-2-1de987-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2DWGrgku09fr3Y3SHNEsZp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1de987-dark.svg"><img alt="I Run - speed garage · UK AUX &amp; UK ARYA (Duo)" src="assets/track-3-1de987-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5TSosWUBCHu3s2se2XdAi7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1de987-dark.svg"><img alt="Mania - Alice Merton Remix · Ely Oaks, LAVINIA, Alice Merton" src="assets/track-4-1de987-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4nOVDcu9Vv4owjeonZx5Qs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1de987-dark.svg"><img alt="Stolen Dance - Hypertechno · Macon" src="assets/track-5-1de987-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4zAhG4ecNkhzPbn6qDrY3p"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1de987-dark.svg"><img alt="strangers tekkno · BananaCar" src="assets/track-6-1de987-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d24fc9-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d24fc9-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6xRLvYRfJU5mkirKczGXpJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d24fc9-dark.svg"><img alt="love u so · Majes" src="assets/track-0-d24fc9-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0UtlZyWEuemk3I72YyZpyq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d24fc9-dark.svg"><img alt="Life. Gets Hard. - sped up · Stella" src="assets/track-1-d24fc9-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Nn0HIkkTdRsLC6CvZtvEH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d24fc9-dark.svg"><img alt="Le Dernier Voyage · noggerchoc" src="assets/track-2-d24fc9-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/59CEoxNV1hGBKEctnj8Pyj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d24fc9-dark.svg"><img alt="Chemical Light · UK AUX &amp; UK ARYA (Duo)" src="assets/track-3-d24fc9-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2exDvqB0bBpqny655tCpxQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d24fc9-dark.svg"><img alt="Dark Room in LA · Michael Caspar" src="assets/track-4-d24fc9-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4MYHHoLATYtfvRj6FgoRd4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d24fc9-dark.svg"><img alt="I found (Love) - Edit · Antonym" src="assets/track-5-d24fc9-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/12xfoDYIisiEQcZoTuYVoN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d24fc9-dark.svg"><img alt="Living In The Night · German Club Mafia" src="assets/track-6-d24fc9-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,582 commits</summary>
+<summary><b>2026</b> · 3,583 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 638 commits</summary>
+<summary>December 2026 · 639 commits</summary>
 <br>
 
 <picture>
