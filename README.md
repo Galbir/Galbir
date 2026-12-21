@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0f18dc-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0f18dc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4CKTzU1sKGCXBthbqbqsjm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0f18dc-dark.svg"><img alt="BAD IDEA · bystander" src="assets/track-0-0f18dc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/53KWEmCiWOvYyDWk27ILSB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0f18dc-dark.svg"><img alt="A Little Bit Of Peace - Sped Up · Dope Amine" src="assets/track-1-0f18dc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5wr2qcL5WxTMQyiEzQvANe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0f18dc-dark.svg"><img alt="ART DECO - (TEKKNO) · Clarke 99, TEKKNO" src="assets/track-2-0f18dc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1bBFxzDGyITloroyFHWVug"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0f18dc-dark.svg"><img alt="These Days · Akros" src="assets/track-3-0f18dc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0f18dc-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-4-0f18dc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3KzT60ql73doDwBHzQlrcC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0f18dc-dark.svg"><img alt="Babydoll - DnB · tripperbeats (uk)" src="assets/track-5-0f18dc-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4hrTmm1tJVYn7WfM1vyGug"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0f18dc-dark.svg"><img alt="Love Me Again · KAOS" src="assets/track-6-0f18dc-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d52e66-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d52e66-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7Mh8NbSFgo0hMGE3A4oK5G"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d52e66-dark.svg"><img alt="too much (Super Slowed) · bullish" src="assets/track-0-d52e66-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5FSPp2su3Vde3CaVI99gyU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d52e66-dark.svg"><img alt="Sosa · PdeX" src="assets/track-1-d52e66-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4ZtKSaX5nWnu0aMxa1G20e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d52e66-dark.svg"><img alt="Postman · Akros" src="assets/track-2-d52e66-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5wrrrD16NokT83A7zONN2l"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d52e66-dark.svg"><img alt="WASTING TIME · IN PARALLEL, Baika" src="assets/track-3-d52e66-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0crnEDU69yZ3wGEhYTg6Nj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d52e66-dark.svg"><img alt="NACHTS WACH (TECHNO) · TECHNO N TEQUILLA, chloe evee" src="assets/track-4-d52e66-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/14ycQuhMTCjrK6B130gHS2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d52e66-dark.svg"><img alt="I DON&#39;T NEED YOU - SPED UP · bystander" src="assets/track-5-d52e66-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1q9tvfBJ59MFGk6MdBht81"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d52e66-dark.svg"><img alt="Black Out Days - speed garage · UK AUX &amp; UK ARYA (Duo)" src="assets/track-6-d52e66-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,583 commits</summary>
+<summary><b>2026</b> · 3,584 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 639 commits</summary>
+<summary>December 2026 · 640 commits</summary>
 <br>
 
 <picture>
