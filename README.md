@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-142e9a-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-142e9a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-142e9a-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-0-142e9a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4FOdgYVV5xaMjY0NCZoFEu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-142e9a-dark.svg"><img alt="Hold My Breath · Albi, Oaks" src="assets/track-1-142e9a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7bkDb5gGvNSD9U61pxmbt2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-142e9a-dark.svg"><img alt="All That We Need - Speed Up · LAVISH" src="assets/track-2-142e9a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5eJDURIMywoJ69TembbwQp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-142e9a-dark.svg"><img alt="Self Aware - Techno · FUTURAMI" src="assets/track-3-142e9a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7Bi1bTW1cc3Gn0r51H0PLG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-142e9a-dark.svg"><img alt="I DON&#39;T NEED YOU · bystander" src="assets/track-4-142e9a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7oRSg7r6H8FXlOjuEW4GEE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-142e9a-dark.svg"><img alt="Abasazi · Architactics" src="assets/track-5-142e9a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7oRSg7r6H8FXlOjuEW4GEE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-142e9a-dark.svg"><img alt="Abasazi · Architactics" src="assets/track-6-142e9a-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d8986c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d8986c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0smPpUafZRcZ42KTbFSa5I"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d8986c-dark.svg"><img alt="Save Me (feat. Hanniou) · BENNETT, Hanniou" src="assets/track-0-d8986c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6vwSowJjUtRE3L0EibpBIf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d8986c-dark.svg"><img alt="LUST · HMWME" src="assets/track-1-d8986c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d8986c-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-2-d8986c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5bRXRA709LlmdfPOROHEpo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d8986c-dark.svg"><img alt="Care 4 U · Last Sun" src="assets/track-3-d8986c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d8986c-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-4-d8986c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4FOdgYVV5xaMjY0NCZoFEu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d8986c-dark.svg"><img alt="Hold My Breath · Albi, Oaks" src="assets/track-5-d8986c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bkDb5gGvNSD9U61pxmbt2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d8986c-dark.svg"><img alt="All That We Need - Speed Up · LAVISH" src="assets/track-6-d8986c-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,594 commits</summary>
+<summary><b>2026</b> · 3,595 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 650 commits</summary>
+<summary>December 2026 · 651 commits</summary>
 <br>
 
 <picture>
