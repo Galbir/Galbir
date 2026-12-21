@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-9244c8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-9244c8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Z0XlaMehqybnKfHgdpflw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-9244c8-dark.svg"><img alt="IN AND OUT OF INFINITY · HMWME" src="assets/track-0-9244c8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0bRygxau6wABXiIJTJDMaI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-9244c8-dark.svg"><img alt="All The Things She Said (Techno) · Astech" src="assets/track-1-9244c8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/68A24LdTPdQyUuWCBSBG8E"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-9244c8-dark.svg"><img alt="People You Know - Techno Version · Hyper Fox, Tyanna" src="assets/track-2-9244c8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2E7AvgTYsaavMkKeH9TH6d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-9244c8-dark.svg"><img alt="ALREADY OVER IT · bystander, emerge" src="assets/track-3-9244c8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4hHVnu5YNJFhzFBxOe2nat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-9244c8-dark.svg"><img alt="sun don&#39;t shine tekkno · TEKKNO" src="assets/track-4-9244c8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/12zVdigZKf0DIyOZPmlRxE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-9244c8-dark.svg"><img alt="Love · DJ Traytex" src="assets/track-5-9244c8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0biHUK6inUe0Z6wmQPu90U"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-9244c8-dark.svg"><img alt="Calling You · Valexus, Beehav3" src="assets/track-6-9244c8-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f1e2b6-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4vgGLSuAksJkvCCoLf4tSX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f1e2b6-dark.svg"><img alt="Open Up · NONSENSE" src="assets/track-0-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3n671VTwG3GlBMvUpdAk00"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f1e2b6-dark.svg"><img alt="Stay · Misdemeanor" src="assets/track-1-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4U0bA2JElbMSB11HJzQL2I"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f1e2b6-dark.svg"><img alt="Out Of This World - It&#39;s A Dream · WhyAsk!" src="assets/track-2-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/02GPCqwsvBuCi1bd1sq3xC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f1e2b6-dark.svg"><img alt="Sonnentanz - Sun Don&#39;t Shine (ELIASDASS Remix) · Klangkarussell, Will Heard, ELIASDASS" src="assets/track-3-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2pqS6HSTewVQfyvlw7QR6y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f1e2b6-dark.svg"><img alt="You Make The World Stop · LAUWEND, m3gatron" src="assets/track-4-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3qsBXmsptOTE6v8W2WbZkN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f1e2b6-dark.svg"><img alt="Young &amp; Rough · Mashmex, Van Der Karsten" src="assets/track-5-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0PXXa9VPlHmdZO1Y2ce5mw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f1e2b6-dark.svg"><img alt="Ur Face · LeDorean" src="assets/track-6-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,585 commits</summary>
+<summary><b>2026</b> · 3,586 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 641 commits</summary>
+<summary>December 2026 · 642 commits</summary>
 <br>
 
 <picture>
