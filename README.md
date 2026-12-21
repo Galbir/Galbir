@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-81bf05-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-81bf05-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1tm9YtkPaT2OhwiTVpPxw7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-81bf05-dark.svg"><img alt="this could be forever · FoxTune" src="assets/track-0-81bf05-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7DK2J9oOTqXCdMYkluYfjX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-81bf05-dark.svg"><img alt="Low Again - Niall T Remix · BOVSKI, Niall T" src="assets/track-1-81bf05-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3n4LuSft7rKVnpkAHBls4S"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-81bf05-dark.svg"><img alt="ART DECO - TEKKNO SPED UP · Clarke 99" src="assets/track-2-81bf05-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2wUmENDPjBtgNvP2XmnRr7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-81bf05-dark.svg"><img alt="How I Fell in Love · CH4YN" src="assets/track-3-81bf05-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0CyprQxMwhiRfOz0vgowVr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-81bf05-dark.svg"><img alt="Help Me Lose My Mind (Sped Up) · Gravagerz" src="assets/track-4-81bf05-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1rtKyOgrNiqSNJbLl5Fdzp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-81bf05-dark.svg"><img alt="you&#39;re everywhere · Ecchi.mp4, Orlando, Kilu" src="assets/track-5-81bf05-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0xt4DaXesoDRDMPcnhDF7u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-81bf05-dark.svg"><img alt="Race Along The Beach · German Club Mafia" src="assets/track-6-81bf05-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-9a8353-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-9a8353-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4TrBLvKMx9IlA12IzDXae1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-9a8353-dark.svg"><img alt="YOUNG FOLKS (TECHNO) · BASSTON, STRØBE, Tazzy" src="assets/track-0-9a8353-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2IB9kL5NEP1ViLU9iBZpEJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-9a8353-dark.svg"><img alt="Blue Strips · Emilio" src="assets/track-1-9a8353-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1JyXKNSrn3Rd6IHRuWznwI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-9a8353-dark.svg"><img alt="Where is my Mind? · WhyAsk!" src="assets/track-2-9a8353-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1ALr0DrAAO2AG2iYC4Hs4m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-9a8353-dark.svg"><img alt="Around The World (Sped Up) · Niklas Dee, René Miller" src="assets/track-3-9a8353-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/074f4jrTu2HTH918R2bUdI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-9a8353-dark.svg"><img alt="Sweet Escape · HUTS, Paradex" src="assets/track-4-9a8353-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6pZHezCZ6nER350lMeaNeO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-9a8353-dark.svg"><img alt="daylight - tekkno · TEKKNO" src="assets/track-5-9a8353-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1nPPnwjk8gFqBHxRrzAIec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-9a8353-dark.svg"><img alt="Right Here · Ely Oaks" src="assets/track-6-9a8353-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,584 commits</summary>
+<summary><b>2026</b> · 3,585 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 640 commits</summary>
+<summary>December 2026 · 641 commits</summary>
 <br>
 
 <picture>
