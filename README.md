@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a49167-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a49167-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/49gwuv5k0Wuv7Y0VfHwsep"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a49167-dark.svg"><img alt="Walk This Earth · missed." src="assets/track-0-a49167-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6hQR2EAhTRrbfnKM8Z9j5O"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a49167-dark.svg"><img alt="Just Can&#39;t Get Enough - Techno Version · Hypermorph, Snoblack" src="assets/track-1-a49167-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6tbkzfwXzvYWUffN6tVxKh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a49167-dark.svg"><img alt="I Wanna Be Yours - Techno Version · Hyper Fox, Tyanna" src="assets/track-2-a49167-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0xkejJAX04sKXIVWDbHCgb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a49167-dark.svg"><img alt="Press Rewind · CH4YN" src="assets/track-3-a49167-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3kx8b4sfaxtFVKVUKNrlmt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a49167-dark.svg"><img alt="Black Out Days - TECHNO · DAXTX" src="assets/track-4-a49167-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2EFUhgxpNeMSZthPydeeLd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a49167-dark.svg"><img alt="like a comet · GROMIT, Frederico" src="assets/track-5-a49167-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0thJE1Qfv4yxYxKSvgUYsL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a49167-dark.svg"><img alt="Dreamland · Maltorian" src="assets/track-6-a49167-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-717263-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-717263-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2kVdxDRRTgLs7ikCfne8KI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-717263-dark.svg"><img alt="XOXO · Doctor Dussel, Hektic Squad" src="assets/track-0-717263-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/14V5wVAZqXit01rYatHB6J"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-717263-dark.svg"><img alt="Spectrum (Say My Name) · Ely Oaks" src="assets/track-1-717263-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0wj1YxUboSYUffv7byiwum"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-717263-dark.svg"><img alt="Supergirl - Techno Version · Astech" src="assets/track-2-717263-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5Dth35XofwTavwuCHO0CHy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-717263-dark.svg"><img alt="Little Talks - Extended Mix · Carter Walsh" src="assets/track-3-717263-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3xW6Kb3xpdfmmFVZo1It3g"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-717263-dark.svg"><img alt="Bulletproof · Macon" src="assets/track-4-717263-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6XHUtuq6uXV1ZYgDhRbuNL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-717263-dark.svg"><img alt="Lucky N7 · Iyam Fine" src="assets/track-5-717263-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5qlUx9z0dElbbWFP8VRz4p"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-717263-dark.svg"><img alt="Mirrors · Valexus" src="assets/track-6-717263-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,589 commits</summary>
+<summary><b>2026</b> · 3,590 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 645 commits</summary>
+<summary>December 2026 · 646 commits</summary>
 <br>
 
 <picture>
