@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f1e2b6-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4vgGLSuAksJkvCCoLf4tSX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f1e2b6-dark.svg"><img alt="Open Up · NONSENSE" src="assets/track-0-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3n671VTwG3GlBMvUpdAk00"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f1e2b6-dark.svg"><img alt="Stay · Misdemeanor" src="assets/track-1-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4U0bA2JElbMSB11HJzQL2I"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f1e2b6-dark.svg"><img alt="Out Of This World - It&#39;s A Dream · WhyAsk!" src="assets/track-2-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/02GPCqwsvBuCi1bd1sq3xC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f1e2b6-dark.svg"><img alt="Sonnentanz - Sun Don&#39;t Shine (ELIASDASS Remix) · Klangkarussell, Will Heard, ELIASDASS" src="assets/track-3-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2pqS6HSTewVQfyvlw7QR6y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f1e2b6-dark.svg"><img alt="You Make The World Stop · LAUWEND, m3gatron" src="assets/track-4-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3qsBXmsptOTE6v8W2WbZkN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f1e2b6-dark.svg"><img alt="Young &amp; Rough · Mashmex, Van Der Karsten" src="assets/track-5-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0PXXa9VPlHmdZO1Y2ce5mw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f1e2b6-dark.svg"><img alt="Ur Face · LeDorean" src="assets/track-6-f1e2b6-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ecb49d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ecb49d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5WYPB3uzcHMRr9vUAiQvr7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ecb49d-dark.svg"><img alt="Never Worry · German Club Mafia" src="assets/track-0-ecb49d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2rVX1TsrEF5D9sD4O6kSA2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ecb49d-dark.svg"><img alt="Falling · BOVSKI" src="assets/track-1-ecb49d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/01Tqud4zlIcF8FbYaMzDaM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ecb49d-dark.svg"><img alt="Cry Baby Cry · CH4YN" src="assets/track-2-ecb49d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/18uJTaK0NjkytnnUOIVNyW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ecb49d-dark.svg"><img alt="Fine Day · Valexus, D.T.E, PaSt" src="assets/track-3-ecb49d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5aRzgBs51auWve1w3wMT3N"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ecb49d-dark.svg"><img alt="life gets hard - Nicolas Binder Remix · iilliaa, Nicolas Binder" src="assets/track-4-ecb49d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3fTDG7wP8Mw2aYo7DddK9u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ecb49d-dark.svg"><img alt="Born To Die - Techno · M1RK0" src="assets/track-5-ecb49d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1lTFbSXmKB2DDrvgupU3uO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ecb49d-dark.svg"><img alt="Sky · Supermassive" src="assets/track-6-ecb49d-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,586 commits</summary>
+<summary><b>2026</b> · 3,587 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 642 commits</summary>
+<summary>December 2026 · 643 commits</summary>
 <br>
 
 <picture>
