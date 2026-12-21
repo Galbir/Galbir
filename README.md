@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-99e06f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-99e06f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/17y61noxOOx7sTuFTbMqHp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-99e06f-dark.svg"><img alt="Avenir · Jason Wats" src="assets/track-0-99e06f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2k2blhbZPiA8wt7I2WqueS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-99e06f-dark.svg"><img alt="A Little Bit Of Peace · Dope Amine" src="assets/track-1-99e06f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7xu4tV2YDKy6yseGdygaKb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-99e06f-dark.svg"><img alt="Sweet About Me · BOVSKI" src="assets/track-2-99e06f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2gwwaKey9eBYYh5RRK39Xf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-99e06f-dark.svg"><img alt="Dumb Decisions · Ely Oaks, LAVINIA" src="assets/track-3-99e06f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7JBRIB1jEfVA3Ht06F6Ytr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-99e06f-dark.svg"><img alt="DOING THIS FOR ME (SPED UP) · bystander, emerge" src="assets/track-4-99e06f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/09aUakRmeFZz2bbCXr2xsU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-99e06f-dark.svg"><img alt="Team - Techno · VORTRØN" src="assets/track-5-99e06f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6HbkY2GpucVoeGkU1J7vqh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-99e06f-dark.svg"><img alt="BAD IDEAS (TEKKNO) (SLOWED + REVERB) · Clarke 99" src="assets/track-6-99e06f-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-824d4b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-824d4b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4fdnp49RLeOlUKWjoYx4F0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-824d4b-dark.svg"><img alt="SEX, DRUGS, ETC. (TECHNO) · TECHNO N TEQUILLA, chloe evee" src="assets/track-0-824d4b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3qt89WzannOnNcmnP1xion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-824d4b-dark.svg"><img alt="Cooler Than Me · KAOS" src="assets/track-1-824d4b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3I7T1Mr96ls5VanKA4w0Pk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-824d4b-dark.svg"><img alt="4AM - SPED UP · emerge, bystander" src="assets/track-2-824d4b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/17y61noxOOx7sTuFTbMqHp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-824d4b-dark.svg"><img alt="Avenir · Jason Wats" src="assets/track-3-824d4b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2k2blhbZPiA8wt7I2WqueS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-824d4b-dark.svg"><img alt="A Little Bit Of Peace · Dope Amine" src="assets/track-4-824d4b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7xu4tV2YDKy6yseGdygaKb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-824d4b-dark.svg"><img alt="Sweet About Me · BOVSKI" src="assets/track-5-824d4b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2gwwaKey9eBYYh5RRK39Xf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-824d4b-dark.svg"><img alt="Dumb Decisions · Ely Oaks, LAVINIA" src="assets/track-6-824d4b-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,579 commits</summary>
+<summary><b>2026</b> · 3,581 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 635 commits</summary>
+<summary>December 2026 · 637 commits</summary>
 <br>
 
 <picture>
