@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c501de-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c501de-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/75MmLq1lgOUiBhLzXL3nXF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c501de-dark.svg"><img alt="Legend On The Street · German Club Mafia" src="assets/track-0-c501de-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6i2mZ6UDp0hU6yM6lq57ue"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c501de-dark.svg"><img alt="Turn L&#39;s Into Lemonade · Spicy Mentality" src="assets/track-1-c501de-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/11gPgAB32wiwX9RnckkPuv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c501de-dark.svg"><img alt="Shut Up And Drive · Techno Mike" src="assets/track-2-c501de-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0TRacXQJQUwnAexcZJOZ8t"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c501de-dark.svg"><img alt="Feel It In Your Soul (Run It Up) · Feta Felice" src="assets/track-3-c501de-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5JZm3XfxBTGICbNk9LjQE7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c501de-dark.svg"><img alt="Smack That · D-Push" src="assets/track-4-c501de-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3shlF4VgwcbrQvmj98hE5c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c501de-dark.svg"><img alt="Low Again · BOVSKI" src="assets/track-5-c501de-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3QZIWz848L4wL7NGiWeXH4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c501de-dark.svg"><img alt="Wake up (Sped Up) · SOULO" src="assets/track-6-c501de-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-7a5dbe-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-7a5dbe-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/35FEiRpkb0EAB5Exrxz1bo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-7a5dbe-dark.svg"><img alt="Open Up - Extended Mix · NONSENSE" src="assets/track-0-7a5dbe-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5KWlttlxtvmcPigdrfpQnz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-7a5dbe-dark.svg"><img alt="REHAB · Blair Muir" src="assets/track-1-7a5dbe-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7MlPHiWm0VEvqbkfckf3NO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-7a5dbe-dark.svg"><img alt="Blue Strips - TECHNO - Extended Mix · DAXTX" src="assets/track-2-7a5dbe-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1WVOvyozqEQxm8Jo0giT40"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-7a5dbe-dark.svg"><img alt="Tonight · SOULO" src="assets/track-3-7a5dbe-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7kTPgQdMGuPCaWSQf0nuPf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-7a5dbe-dark.svg"><img alt="PAPER PLANES (TEKKNO) · TEKKNO GOD" src="assets/track-4-7a5dbe-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/04auoPb57UxidIDto6il20"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-7a5dbe-dark.svg"><img alt="LIGHTS GO DOWN · HMWME" src="assets/track-5-7a5dbe-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1Fjvt3hs8mTJHfbj2tCVmz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-7a5dbe-dark.svg"><img alt="Sorry Mama - Techno Mix · Lindberg, Amy Lyons" src="assets/track-6-7a5dbe-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,590 commits</summary>
+<summary><b>2026</b> · 3,591 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 646 commits</summary>
+<summary>December 2026 · 647 commits</summary>
 <br>
 
 <picture>
