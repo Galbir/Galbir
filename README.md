@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-113fe4-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-113fe4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7nlXnPut4jwIgx1PRS9Bi1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-113fe4-dark.svg"><img alt="Self Aware · KAOS" src="assets/track-0-113fe4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7AeO055D3854g5aUQduAmA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-113fe4-dark.svg"><img alt="Shameless · YUNIQUE., REBI" src="assets/track-1-113fe4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2RgMQ3C5e5FSlAHSYCanFV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-113fe4-dark.svg"><img alt="One Day · Jason Wats" src="assets/track-2-113fe4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2sgbEfih4ClTQ13fo3zaOl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-113fe4-dark.svg"><img alt="Why Do You Hate Me · CH4YN" src="assets/track-3-113fe4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5fwwENiftIO9neqHBvscs4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-113fe4-dark.svg"><img alt="EXIT · ONY" src="assets/track-4-113fe4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6lFZSr6tHaO6fqRfMsds62"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-113fe4-dark.svg"><img alt="Lay Low (Macon&#39;s HYPERTECHNO Remix) · Tiësto, Macon" src="assets/track-5-113fe4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5UU7Ujl6Bx0orUt9LPntU0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-113fe4-dark.svg"><img alt="Prayer in C · overrated, angst" src="assets/track-6-113fe4-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-bb3bb1-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-bb3bb1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Ly2rwk9f03w0rI0zf4WCM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-bb3bb1-dark.svg"><img alt="GIRL YOU LOOK SO FANCY - TECHNO · KETNO" src="assets/track-0-bb3bb1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7497JVKnHOECG0B7qE84Bi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-bb3bb1-dark.svg"><img alt="ride or die - bass edit · FLOWFAZE" src="assets/track-1-bb3bb1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2Z7YNXaewyttyqU3TelbCa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-bb3bb1-dark.svg"><img alt="BURN FOR YOU · FoxTune, lekri" src="assets/track-2-bb3bb1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7uu5X0WfUllHJCnLweLFMu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-bb3bb1-dark.svg"><img alt="Too Lost To Be Found · CH4YN" src="assets/track-3-bb3bb1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5JhnPJ9sjaLcQ75vhGZzws"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-bb3bb1-dark.svg"><img alt="NOW IT&#39;S GONE - BL3SS REMIX · IN PARALLEL, BL3SS" src="assets/track-4-bb3bb1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2ASCVk6mKurUo56yU4Ecz3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-bb3bb1-dark.svg"><img alt="Formula · AJAK" src="assets/track-5-bb3bb1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5CteVFkxiW0XfzCbTyh4Pc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-bb3bb1-dark.svg"><img alt="Patience · L.zwo" src="assets/track-6-bb3bb1-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,592 commits</summary>
+<summary><b>2026</b> · 3,593 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 648 commits</summary>
+<summary>December 2026 · 649 commits</summary>
 <br>
 
 <picture>
