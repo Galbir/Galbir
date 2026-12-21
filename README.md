@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c56d4b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c56d4b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c56d4b-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-0-c56d4b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0F07aAx61BGVJ0S1BJX6pY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c56d4b-dark.svg"><img alt="By My Side (Stolen Dance) · southstar, Milky Chance" src="assets/track-1-c56d4b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c56d4b-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-2-c56d4b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c56d4b-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-3-c56d4b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7AeO055D3854g5aUQduAmA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c56d4b-dark.svg"><img alt="Shameless · YUNIQUE., REBI" src="assets/track-4-c56d4b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5KGDy2P0xT4k5YZ5gt80E0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c56d4b-dark.svg"><img alt="Should Have Never Loved You · Toby Romeo" src="assets/track-5-c56d4b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c56d4b-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-6-c56d4b-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-80b0da-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-80b0da-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2ZoBfe7JetuNgq2bJnDfP6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-80b0da-dark.svg"><img alt="I&#39;m Not Angry Anymore · LUCØ, Alice Gray" src="assets/track-0-80b0da-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/75jolAshddwheKexdxRoFO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-80b0da-dark.svg"><img alt="I&#39;m Not Angry Anymore - UK HOUSE · UK AUX &amp; UK ARYA (Duo)" src="assets/track-1-80b0da-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4J1PBlBUBgD8IMOlqTJ9Ys"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-80b0da-dark.svg"><img alt="I Don´t Mind · Akros" src="assets/track-2-80b0da-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5s18ni4a4NCSFBXaXLwKfO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-80b0da-dark.svg"><img alt="BAD IDEA - SPED UP · bystander" src="assets/track-3-80b0da-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2XMpj3bqDIa9IBYHvWgAFY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-80b0da-dark.svg"><img alt="COLOUR MY HEART · HMWME" src="assets/track-4-80b0da-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0F07aAx61BGVJ0S1BJX6pY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-80b0da-dark.svg"><img alt="By My Side (Stolen Dance) · southstar, Milky Chance" src="assets/track-5-80b0da-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-80b0da-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-6-80b0da-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,578 commits</summary>
+<summary><b>2026</b> · 3,579 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 634 commits</summary>
+<summary>December 2026 · 635 commits</summary>
 <br>
 
 <picture>
