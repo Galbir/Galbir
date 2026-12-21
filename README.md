@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a02f4d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a02f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7MWZVJnzWaHBzlwJGWy2Pf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a02f4d-dark.svg"><img alt="Stars Still Shine but Not the Same · DJ Traytex, Dschinn" src="assets/track-0-a02f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2XHGnNZmQEWAETib1JDYW1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a02f4d-dark.svg"><img alt="WHERE&#39;S MY LOVE (TEKKNO) · TEKKNO GOD" src="assets/track-1-a02f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4jFAUnl8wjOM7LGaYmbTSc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a02f4d-dark.svg"><img alt="Sick and Tired · Baxker, Greenice" src="assets/track-2-a02f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4lCgiEtUm2rLnN8Oia50JB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a02f4d-dark.svg"><img alt="save your tears hardstyle · HARDSTYLE CHAMP" src="assets/track-3-a02f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6BsCZ4Ufsg8pOwi39xbpPN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a02f4d-dark.svg"><img alt="Lost · L.zwo" src="assets/track-4-a02f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3oxN88qT6Qw2Pk5AEWdf8S"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a02f4d-dark.svg"><img alt="Lose You · angst" src="assets/track-5-a02f4d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7J9UfGlbrztnuRsCl5BPxA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a02f4d-dark.svg"><img alt="All The Right Moves - Techno Version · D-Push" src="assets/track-6-a02f4d-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-dfe63b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-dfe63b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/07OnvK3iYR81XhERwhZfhA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-dfe63b-dark.svg"><img alt="Let Me Go · TOPFLOOR" src="assets/track-0-dfe63b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2kQ9AUWiggYieryKrKMe71"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-dfe63b-dark.svg"><img alt="Kisses x My Love (feat. bbyclose) - Caleb Laurenson Mashup · BL3SS, CamrinWatsin, bbyclose, Caleb Laurenson" src="assets/track-1-dfe63b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7jrO7Q1nheyE4TSSAnNFve"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-dfe63b-dark.svg"><img alt="Kiss Me Till I&#39;m Okay · Jacob Vallen" src="assets/track-2-dfe63b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5cyHqE6XsCHVf9LdJE4s1m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-dfe63b-dark.svg"><img alt="See The Moon · Subsurface" src="assets/track-3-dfe63b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-dfe63b-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-4-dfe63b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-dfe63b-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-5-dfe63b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-dfe63b-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-6-dfe63b-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,593 commits</summary>
+<summary><b>2026</b> · 3,594 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 649 commits</summary>
+<summary>December 2026 · 650 commits</summary>
 <br>
 
 <picture>
