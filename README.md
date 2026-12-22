@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-43635d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-43635d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6gKL3vOUWqT3BTvhbDRKzb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-43635d-dark.svg"><img alt="Turn All The Lights On - Sped up · Valexus" src="assets/track-0-43635d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/002IjXRNRBA4FqHWGtB3OX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-43635d-dark.svg"><img alt="Faux Fur (like you like it) · Niklas Dee" src="assets/track-1-43635d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2jAfYbjoS2e73IStnGP3Tl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-43635d-dark.svg"><img alt="Dernière Danse (Techno) · ΛTLΛS" src="assets/track-2-43635d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0jxq5tdp6JAo1iIYM6BBow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-43635d-dark.svg"><img alt="No More Sorries · Kid Kobe" src="assets/track-3-43635d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/62Q0E5X2vLBZkgv4g6IhfO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-43635d-dark.svg"><img alt="Last Escape · KaaCee, HRDSFCK, Lucie" src="assets/track-4-43635d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1VDfvBUMwL3m1Sd9dMorR4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-43635d-dark.svg"><img alt="Money Made Me A Savage - Calabria · Ely Oaks, LAVINIA" src="assets/track-5-43635d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1otEy9kQnCyhQa1qvl7KoM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-43635d-dark.svg"><img alt="Come To Me · YouNotUs, ÄTNA" src="assets/track-6-43635d-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-49ed5d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-49ed5d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/75jolAshddwheKexdxRoFO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-49ed5d-dark.svg"><img alt="I&#39;m Not Angry Anymore - UK HOUSE · UK AUX &amp; UK ARYA (Duo)" src="assets/track-0-49ed5d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2gwwaKey9eBYYh5RRK39Xf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-49ed5d-dark.svg"><img alt="Dumb Decisions · Ely Oaks, LAVINIA" src="assets/track-1-49ed5d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/32xJ5JNxi5mPGvVo7JLWnk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-49ed5d-dark.svg"><img alt="taste ur luv · Mausio, Trancemaster Krause" src="assets/track-2-49ed5d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1Vy9xmZoGJyH8T85e5EKui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-49ed5d-dark.svg"><img alt="Enjoy The Thrill · German Club Mafia" src="assets/track-3-49ed5d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2JI4l38QEH9Qi7OtC21H3a"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-49ed5d-dark.svg"><img alt="Losing My Head - CamrinWatsin Remix · BL3SS, CamrinWatsin" src="assets/track-4-49ed5d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/46CxPdtJQZxGsU0MHKEsiV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-49ed5d-dark.svg"><img alt="Whenever, Wherever · D-Push" src="assets/track-5-49ed5d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4MYHHoLATYtfvRj6FgoRd4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-49ed5d-dark.svg"><img alt="I found (Love) - Edit · Antonym" src="assets/track-6-49ed5d-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,614 commits</summary>
+<summary><b>2026</b> · 3,615 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 670 commits</summary>
+<summary>December 2026 · 671 commits</summary>
 <br>
 
 <picture>
