@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-af9492-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-af9492-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4U2v1vLfpfNjOEXVuY1aHd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-af9492-dark.svg"><img alt="Sadness and Sorrow (Naruto) · Taylor Davis" src="assets/track-0-af9492-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0smPpUafZRcZ42KTbFSa5I"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-af9492-dark.svg"><img alt="Save Me (feat. Hanniou) · BENNETT, Hanniou" src="assets/track-1-af9492-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6vwSowJjUtRE3L0EibpBIf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-af9492-dark.svg"><img alt="LUST · HMWME" src="assets/track-2-af9492-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-af9492-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-3-af9492-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5bRXRA709LlmdfPOROHEpo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-af9492-dark.svg"><img alt="Care 4 U · Last Sun" src="assets/track-4-af9492-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-af9492-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-5-af9492-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4FOdgYVV5xaMjY0NCZoFEu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-af9492-dark.svg"><img alt="Hold My Breath · Albi, Oaks" src="assets/track-6-af9492-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-2a691c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-2a691c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6PEMoTaIca2MeEa19X0InC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-2a691c-dark.svg"><img alt="i don&#39;t know you · MADNICE, messwave" src="assets/track-0-2a691c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-2a691c-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-1-2a691c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4U2v1vLfpfNjOEXVuY1aHd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-2a691c-dark.svg"><img alt="Sadness and Sorrow (Naruto) · Taylor Davis" src="assets/track-2-2a691c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0smPpUafZRcZ42KTbFSa5I"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-2a691c-dark.svg"><img alt="Save Me (feat. Hanniou) · BENNETT, Hanniou" src="assets/track-3-2a691c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6vwSowJjUtRE3L0EibpBIf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-2a691c-dark.svg"><img alt="LUST · HMWME" src="assets/track-4-2a691c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-2a691c-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-5-2a691c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5bRXRA709LlmdfPOROHEpo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-2a691c-dark.svg"><img alt="Care 4 U · Last Sun" src="assets/track-6-2a691c-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,608 commits</summary>
+<summary><b>2026</b> · 3,609 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 664 commits</summary>
+<summary>December 2026 · 665 commits</summary>
 <br>
 
 <picture>
