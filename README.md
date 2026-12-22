@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0f3560-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0f3560-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2pqS6HSTewVQfyvlw7QR6y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0f3560-dark.svg"><img alt="You Make The World Stop · LAUWEND, m3gatron" src="assets/track-0-0f3560-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/42O31gY8N28p4DAk7YYkeM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0f3560-dark.svg"><img alt="Get Shaky (Macon&#39;s Remix) · The Ian Carey Project, Macon" src="assets/track-1-0f3560-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2QbhDP2ZE43O1afjNWmhUv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0f3560-dark.svg"><img alt="In Love With You · Nicolas Binder" src="assets/track-2-0f3560-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3bcV8Z0eTnh8I7qx2hcytY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0f3560-dark.svg"><img alt="meet you at the graveyard · edphorix, I Don&#39;t Speak French" src="assets/track-3-0f3560-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2rSimyLiVCXuz549VP8Xiq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0f3560-dark.svg"><img alt="Some Of Your Love · The Good Son, Jaxxtone" src="assets/track-4-0f3560-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1q9tvfBJ59MFGk6MdBht81"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0f3560-dark.svg"><img alt="Black Out Days - speed garage · UK AUX &amp; UK ARYA (Duo)" src="assets/track-5-0f3560-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6IghKQqcfhMl4jLHDz7Y63"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0f3560-dark.svg"><img alt="Pool - Ely Oaks Remix · kiki wera, Ely Oaks" src="assets/track-6-0f3560-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-43166f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-43166f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3NS4Ig26lvvVoIz0CngOmm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-43166f-dark.svg"><img alt="Never Fall Down · Mondello&#39;G, LAUWEND" src="assets/track-0-43166f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/074f4jrTu2HTH918R2bUdI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-43166f-dark.svg"><img alt="Sweet Escape · HUTS, Paradex" src="assets/track-1-43166f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0yXn03nEJB9cy77EafyqQe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-43166f-dark.svg"><img alt="Write My Name in Your Heart - angst remix · IVOXYGEN, angst" src="assets/track-2-43166f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5yk2rZuhHrlj0JiL7bOLlx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-43166f-dark.svg"><img alt="Babylon · KaaCee" src="assets/track-3-43166f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2T3hmxdfYj2alR0Iv2Tl0c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-43166f-dark.svg"><img alt="Chihiro · Gravagerz" src="assets/track-4-43166f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3fNJrf0J02nn5ZLMdF1ioT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-43166f-dark.svg"><img alt="Ja sagen - Techno - Speed · Ole Römer, moonii" src="assets/track-5-43166f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7tR1JTP7sfSgBatBg3knIa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-43166f-dark.svg"><img alt="Self Aware · UK AUX &amp; UK ARYA (Duo)" src="assets/track-6-43166f-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,618 commits</summary>
+<summary><b>2026</b> · 3,619 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 674 commits</summary>
+<summary>December 2026 · 675 commits</summary>
 <br>
 
 <picture>
