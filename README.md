@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6cb1b8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6cb1b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6CfBuoxaCmRKvJpIXozjJ3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6cb1b8-dark.svg"><img alt="Ride · Emilio" src="assets/track-0-6cb1b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/053L7EmQMu2i4en1eMYN8X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6cb1b8-dark.svg"><img alt="gonna have a good time · NOVEMBER KID" src="assets/track-1-6cb1b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0UzKgCp1lmDDBZ9OBaE8Qp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6cb1b8-dark.svg"><img alt="RUN · Tiefundton" src="assets/track-2-6cb1b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7LosQAztJC0MpFXkKEst6z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6cb1b8-dark.svg"><img alt="Low Again - speed garage · UK AUX" src="assets/track-3-6cb1b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3i2Fyrs26UPeSzkabaRAr1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6cb1b8-dark.svg"><img alt="eyes don&#39;t lie - Valexus Remix · Isabel LaRosa, Valexus" src="assets/track-4-6cb1b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2zK0rIEIUXZ359OwxrL6lQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6cb1b8-dark.svg"><img alt="no love tonight · Project 98" src="assets/track-5-6cb1b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4b2UoM79Fle1Lhkbf5bmgi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6cb1b8-dark.svg"><img alt="Ja sagen - Techno - Bass Boosted · Ole Römer, moonii" src="assets/track-6-6cb1b8-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3a2ddc-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3a2ddc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/50CYtxaqDAWDvxbbP11C2F"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3a2ddc-dark.svg"><img alt="FREAKS · ONY" src="assets/track-0-3a2ddc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0UtlZyWEuemk3I72YyZpyq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3a2ddc-dark.svg"><img alt="Life. Gets Hard. - sped up · Stella" src="assets/track-1-3a2ddc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/11HJl5tbn30hcxLFZEGBkn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3a2ddc-dark.svg"><img alt="i like the way you kiss me - TECHNO - Radio Edit · DAXTX" src="assets/track-2-3a2ddc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0hEGq8206xu2UZyezFq2PI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3a2ddc-dark.svg"><img alt="Bonnie and Clyde · CH4YN" src="assets/track-3-3a2ddc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0b09oOnIhEAVNAAkkAjFVE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3a2ddc-dark.svg"><img alt="Time With You · Dylan Linde" src="assets/track-4-3a2ddc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2OAd53Q9nr9o0lZsy8LW8O"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3a2ddc-dark.svg"><img alt="on my grind (no time) - Sped up · Project 98" src="assets/track-5-3a2ddc-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3bkH1u3eBcPNQKCfyXHRWk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3a2ddc-dark.svg"><img alt="Messing With My Head · MAYUL, Maya Efraim" src="assets/track-6-3a2ddc-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,617 commits</summary>
+<summary><b>2026</b> · 3,618 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 673 commits</summary>
+<summary>December 2026 · 674 commits</summary>
 <br>
 
 <picture>
