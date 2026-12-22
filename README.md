@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-5b604a-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-5b604a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7a9IUIeOuDUBJn6jJ2EhJI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-5b604a-dark.svg"><img alt="VIDEO GAMES TECHNO · Don Alvera" src="assets/track-0-5b604a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4PfnalD9fzuJ5Kx58Bwmu5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-5b604a-dark.svg"><img alt="All Good Things (Come To An End) · DJ Traytex" src="assets/track-1-5b604a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0R91YG6rVtQiWFKZQHgSsV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-5b604a-dark.svg"><img alt="Cool Kids - Hardtekk · FoxTune" src="assets/track-2-5b604a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3DOD9Qqoq99wlCxh2g5h5A"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-5b604a-dark.svg"><img alt="Sundowner Vibe · German Club Mafia" src="assets/track-3-5b604a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3n671VTwG3GlBMvUpdAk00"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-5b604a-dark.svg"><img alt="Stay · Misdemeanor" src="assets/track-4-5b604a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6YkDf4uAPOdAnMM0JHTOz9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-5b604a-dark.svg"><img alt="It&#39;s Raining Men · D-Push" src="assets/track-5-5b604a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3IrEUnKdWe4OVwROb1PcYJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-5b604a-dark.svg"><img alt="Lost My Mind (Wake Up) - Sped Up · BUNT., Elley Duhé" src="assets/track-6-5b604a-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-519aab-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-519aab-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/55rjP7JPJjUeBfZM1pP6Nt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-519aab-dark.svg"><img alt="Human · L.zwo" src="assets/track-0-519aab-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/79Wmo05H41QDz1OHk1kdBx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-519aab-dark.svg"><img alt="They Keep Us Waiting.. · Project 98, Rütekker, MOKE" src="assets/track-1-519aab-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2tB60UK740Zi0LCe7oSSnr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-519aab-dark.svg"><img alt="I Guess I&#39;m Too Much · PSYXOKXD, 101LaFlareCEO" src="assets/track-2-519aab-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1niwJWXhhH2SBfkhfHjvDH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-519aab-dark.svg"><img alt="Face It · OSTEKKE" src="assets/track-3-519aab-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7a9IUIeOuDUBJn6jJ2EhJI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-519aab-dark.svg"><img alt="VIDEO GAMES TECHNO · Don Alvera" src="assets/track-4-519aab-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4QdFcfeMCMGOLOKaFyDisq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-519aab-dark.svg"><img alt="I See You · Fella, Jordan Grace" src="assets/track-5-519aab-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7KhT1uCXFocwzoDXwdNtYO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-519aab-dark.svg"><img alt="Pool - Gravagerz Version · Gravagerz, kiki wera" src="assets/track-6-519aab-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,615 commits</summary>
+<summary><b>2026</b> · 3,616 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 671 commits</summary>
+<summary>December 2026 · 672 commits</summary>
 <br>
 
 <picture>
