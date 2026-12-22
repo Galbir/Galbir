@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6a7b6c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6a7b6c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/65yADaIFXxc3Scfz3gDxHz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6a7b6c-dark.svg"><img alt="Talk About - Techno Version · Hypermorph, Snoblack" src="assets/track-0-6a7b6c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7M2Dwnp3lljp1D6J0vKElX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6a7b6c-dark.svg"><img alt="Big Trouble · Maltorian, Antonia Meh" src="assets/track-1-6a7b6c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4g316n0GDpcs6j16sctFqU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6a7b6c-dark.svg"><img alt="Wanna Make New Memories · German Club Mafia" src="assets/track-2-6a7b6c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2ZoBfe7JetuNgq2bJnDfP6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6a7b6c-dark.svg"><img alt="I&#39;m Not Angry Anymore · LUCØ, Alice Gray" src="assets/track-3-6a7b6c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5KBM1vB9oIFyw95YgAfRbN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6a7b6c-dark.svg"><img alt="Babydoll · Ely Oaks" src="assets/track-4-6a7b6c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6IiSsjuKiOIbOCSv10SqPn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6a7b6c-dark.svg"><img alt="Stay Lucky · Bachi" src="assets/track-5-6a7b6c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6qDiT0tIyIi6lt4CFkkTNg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6a7b6c-dark.svg"><img alt="Lonely Boy · L.zwo" src="assets/track-6-6a7b6c-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0976c6-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0976c6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2OlWj3MnKCEOELsZ1uM4Mb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0976c6-dark.svg"><img alt="I look sh!t (and i‘m fine with it) · LAVINIA, Ely Oaks" src="assets/track-0-0976c6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1OtXi4T2K3FhSjnvPZmiDw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0976c6-dark.svg"><img alt="ALL THAT SHE WANTS TECHNO · Don Alvera, Clarke 99, TEKKNO" src="assets/track-1-0976c6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6WUxcpdLCTlp8kHK79vRMQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0976c6-dark.svg"><img alt="Uh Na Na · Ely Oaks" src="assets/track-2-0976c6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6ZpLzlHarNRJwd86jnyXYF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0976c6-dark.svg"><img alt="paradise tekkno (sped up) · TEKKNO" src="assets/track-3-0976c6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bUSKh5RFNXFsXwhQYiZFr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0976c6-dark.svg"><img alt="Since You Been Gone · Snorre Glimbat" src="assets/track-4-0976c6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6qYzbxLhUGH3wRX7VcirDK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0976c6-dark.svg"><img alt="Moving On · angst" src="assets/track-5-0976c6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/14ycQuhMTCjrK6B130gHS2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0976c6-dark.svg"><img alt="I DON&#39;T NEED YOU - SPED UP · bystander" src="assets/track-6-0976c6-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,611 commits</summary>
+<summary><b>2026</b> · 3,612 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 667 commits</summary>
+<summary>December 2026 · 668 commits</summary>
 <br>
 
 <picture>
