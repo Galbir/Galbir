@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-14ba69-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-14ba69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1F35GEOhxBME6se7ABZwXy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-14ba69-dark.svg"><img alt="Strangers · TEKKMODE" src="assets/track-0-14ba69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0i6IwA0yEGjxHaY7O2PKMH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-14ba69-dark.svg"><img alt="Self Aware · Ely Oaks" src="assets/track-1-14ba69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7x0SwQUtAYnRShcYcTAI2S"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-14ba69-dark.svg"><img alt="Habits (Stay High)[Techno Edit] · PASSIK, techno rave" src="assets/track-2-14ba69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2nVObDdEcHwMsWjq30YWbq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-14ba69-dark.svg"><img alt="I need your kiss (sadagain version) · sadagain, iilliaa" src="assets/track-3-14ba69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5bRXRA709LlmdfPOROHEpo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-14ba69-dark.svg"><img alt="Care 4 U · Last Sun" src="assets/track-4-14ba69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0REe8sIYdFPMwXmsCEzxH0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-14ba69-dark.svg"><img alt="Blue Strips - TECHNO · DAXTX" src="assets/track-5-14ba69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1U0BV6qq7d6znyKCK25ZAq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-14ba69-dark.svg"><img alt="Ja sagen - Techno · Ole Römer, moonii" src="assets/track-6-14ba69-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d3b46d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5gHF1EIrJX1CdlyYZ1ZZlD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d3b46d-dark.svg"><img alt="Cold as Ice · TEKKMODE" src="assets/track-0-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3B4654ue1pxRBl9AcsMDBz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d3b46d-dark.svg"><img alt="Mini Skirt · Dennmak, Kane Slack" src="assets/track-1-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1K0w2s2CQ1FcFSAZPJdI4R"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d3b46d-dark.svg"><img alt="All The Legends · Feta Felice" src="assets/track-2-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/76OalTYUc5Jv3RpMpc72tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d3b46d-dark.svg"><img alt="tell you straight - Ely Oaks’ version · jigitz, Ely Oaks" src="assets/track-3-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1lE05OUq0chdD67s3Su6uH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d3b46d-dark.svg"><img alt="All That She Wants · missed." src="assets/track-4-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5SiK0dJjL6TFihlfwz3CxY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d3b46d-dark.svg"><img alt="Dream · Schleini" src="assets/track-5-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4ewaOSkjBDXsi07rIizr2d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d3b46d-dark.svg"><img alt="New Soul · PdeX" src="assets/track-6-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,622 commits</summary>
+<summary><b>2026</b> · 3,623 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 678 commits</summary>
+<summary>December 2026 · 679 commits</summary>
 <br>
 
 <picture>
