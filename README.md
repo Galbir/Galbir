@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6097be-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6097be-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2k2blhbZPiA8wt7I2WqueS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6097be-dark.svg"><img alt="A Little Bit Of Peace · Dope Amine" src="assets/track-0-6097be-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0VDs90zZyk1uMOWWiUUITr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6097be-dark.svg"><img alt="Smokin´blunts · Sparky" src="assets/track-1-6097be-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Sh7dM6bcGCfiUFa36CVXw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6097be-dark.svg"><img alt="Regenbogenbrücke (Let Them Go) · Alfred Heinrichs, Haexxa" src="assets/track-2-6097be-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4hHVnu5YNJFhzFBxOe2nat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6097be-dark.svg"><img alt="sun don&#39;t shine tekkno · TEKKNO" src="assets/track-3-6097be-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4hrTmm1tJVYn7WfM1vyGug"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6097be-dark.svg"><img alt="Love Me Again · KAOS" src="assets/track-4-6097be-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2jB1WuIjd9DypY5n7dkl28"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6097be-dark.svg"><img alt="Leben Leicht (Intro) · Unda" src="assets/track-5-6097be-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0T7tmHtBP6KYhdb4B9c8Az"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6097be-dark.svg"><img alt="Bullet · Modern Tales" src="assets/track-6-6097be-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-83314a-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-83314a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bwerSZfAnLDqKp0UyuxiQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-83314a-dark.svg"><img alt="DMT · ALVIDO, Futurezound" src="assets/track-0-83314a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2exDvqB0bBpqny655tCpxQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-83314a-dark.svg"><img alt="Dark Room in LA · Michael Caspar" src="assets/track-1-83314a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0UsVhVuFkSPzcDOE7x0O7T"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-83314a-dark.svg"><img alt="Running Through My Mind · The Holy Santa Barbara, BASSMASSAGE" src="assets/track-2-83314a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2GCCMoooEvkuUVzmSDugZx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-83314a-dark.svg"><img alt="Never Adds Up - Blair Muir Remix · Luude, Inéz, Blair Muir" src="assets/track-3-83314a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4fdnp49RLeOlUKWjoYx4F0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-83314a-dark.svg"><img alt="SEX, DRUGS, ETC. (TECHNO) · TECHNO N TEQUILLA, chloe evee" src="assets/track-4-83314a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6z0ZU2R27oRSBVQ7f856RW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-83314a-dark.svg"><img alt="Dreamchaser · Unda" src="assets/track-5-83314a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6vahRdmGtlv1xU18KJRrvB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-83314a-dark.svg"><img alt="Electrify Me · Alfred Heinrichs, Haexxa" src="assets/track-6-83314a-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,620 commits</summary>
+<summary><b>2026</b> · 3,621 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 676 commits</summary>
+<summary>December 2026 · 677 commits</summary>
 <br>
 
 <picture>
