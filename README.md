@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d3b46d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5gHF1EIrJX1CdlyYZ1ZZlD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d3b46d-dark.svg"><img alt="Cold as Ice · TEKKMODE" src="assets/track-0-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3B4654ue1pxRBl9AcsMDBz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d3b46d-dark.svg"><img alt="Mini Skirt · Dennmak, Kane Slack" src="assets/track-1-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1K0w2s2CQ1FcFSAZPJdI4R"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d3b46d-dark.svg"><img alt="All The Legends · Feta Felice" src="assets/track-2-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/76OalTYUc5Jv3RpMpc72tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d3b46d-dark.svg"><img alt="tell you straight - Ely Oaks’ version · jigitz, Ely Oaks" src="assets/track-3-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1lE05OUq0chdD67s3Su6uH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d3b46d-dark.svg"><img alt="All That She Wants · missed." src="assets/track-4-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5SiK0dJjL6TFihlfwz3CxY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d3b46d-dark.svg"><img alt="Dream · Schleini" src="assets/track-5-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4ewaOSkjBDXsi07rIizr2d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d3b46d-dark.svg"><img alt="New Soul · PdeX" src="assets/track-6-d3b46d-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-9764f8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-9764f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5XXqbLNU37yCCh0IepBFgG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-9764f8-dark.svg"><img alt="The Anthem (White House) · White House" src="assets/track-0-9764f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4d2RVaW1zU6Fo70VNN9U4m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-9764f8-dark.svg"><img alt="Sex on Fire · Guala" src="assets/track-1-9764f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2RgMQ3C5e5FSlAHSYCanFV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-9764f8-dark.svg"><img alt="One Day · Jason Wats" src="assets/track-2-9764f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/62F1BVNG6gHWEa08QbH5uU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-9764f8-dark.svg"><img alt="Drugs In My System · JOXION, Ariel Hill" src="assets/track-3-9764f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/02Q8Nh2fGqnoHUf1opzyXR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-9764f8-dark.svg"><img alt="Heartbroken · Bachi" src="assets/track-4-9764f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2r6qllf5GhYdbN6eSCg5OS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-9764f8-dark.svg"><img alt="I LOVE YOU SO - SCHRANZ EDIT · Fabiowski" src="assets/track-5-9764f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2r6qllf5GhYdbN6eSCg5OS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-9764f8-dark.svg"><img alt="I LOVE YOU SO - SCHRANZ EDIT · Fabiowski" src="assets/track-6-9764f8-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,623 commits</summary>
+<summary><b>2026</b> · 3,624 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 679 commits</summary>
+<summary>December 2026 · 680 commits</summary>
 <br>
 
 <picture>
