@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-665b69-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-665b69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1JyXKNSrn3Rd6IHRuWznwI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-665b69-dark.svg"><img alt="Where is my Mind? · WhyAsk!" src="assets/track-0-665b69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5GUwbmgZHaFM9rxNyr4G1z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-665b69-dark.svg"><img alt="When I&#39;m High · missed." src="assets/track-1-665b69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2xOtP9kLhKElespbFZRuam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-665b69-dark.svg"><img alt="Little Talks · Carter Walsh" src="assets/track-2-665b69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5cI7wTs2GfuRqO4hP5rKBw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-665b69-dark.svg"><img alt="For All Time · 18th Avenue" src="assets/track-3-665b69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1063GFPy3iVt1HjNLCxD9C"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-665b69-dark.svg"><img alt="The Night We Met - Techno Version · NO EMOTION" src="assets/track-4-665b69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2qBvMS0wrblOabxtkZAiip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-665b69-dark.svg"><img alt="High Speed Goosebumps · German Club Mafia" src="assets/track-5-665b69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5TSosWUBCHu3s2se2XdAi7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-665b69-dark.svg"><img alt="Mania - Alice Merton Remix · Ely Oaks, LAVINIA, Alice Merton" src="assets/track-6-665b69-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6097be-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6097be-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2k2blhbZPiA8wt7I2WqueS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6097be-dark.svg"><img alt="A Little Bit Of Peace · Dope Amine" src="assets/track-0-6097be-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0VDs90zZyk1uMOWWiUUITr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6097be-dark.svg"><img alt="Smokin´blunts · Sparky" src="assets/track-1-6097be-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Sh7dM6bcGCfiUFa36CVXw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6097be-dark.svg"><img alt="Regenbogenbrücke (Let Them Go) · Alfred Heinrichs, Haexxa" src="assets/track-2-6097be-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4hHVnu5YNJFhzFBxOe2nat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6097be-dark.svg"><img alt="sun don&#39;t shine tekkno · TEKKNO" src="assets/track-3-6097be-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4hrTmm1tJVYn7WfM1vyGug"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6097be-dark.svg"><img alt="Love Me Again · KAOS" src="assets/track-4-6097be-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2jB1WuIjd9DypY5n7dkl28"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6097be-dark.svg"><img alt="Leben Leicht (Intro) · Unda" src="assets/track-5-6097be-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0T7tmHtBP6KYhdb4B9c8Az"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6097be-dark.svg"><img alt="Bullet · Modern Tales" src="assets/track-6-6097be-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,619 commits</summary>
+<summary><b>2026</b> · 3,620 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 675 commits</summary>
+<summary>December 2026 · 676 commits</summary>
 <br>
 
 <picture>
