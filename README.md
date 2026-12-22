@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-262923-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-262923-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6f0SWrG8zPQVda02f9yaQO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-262923-dark.svg"><img alt="Running Around - Niall T Remix · Ely Oaks, Niall T" src="assets/track-0-262923-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/24rmDKuYOhiHPCnSkJ8FYp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-262923-dark.svg"><img alt="Hypnose - Fappe &amp; Bru Remix · MilleniumKid, JBS, Fappe &amp; Bru" src="assets/track-1-262923-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6Wjs96DrbanK7yuqsK9B5X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-262923-dark.svg"><img alt="Weißes Haus · PRADA" src="assets/track-2-262923-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7oJfO1Lhby4tMZVUCSMOvw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-262923-dark.svg"><img alt="FORGET ME · FoxTune" src="assets/track-3-262923-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6SnbdAuGo08V06Rija4HQJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-262923-dark.svg"><img alt="Habits (Stay High) - TECHNO · DAXTX" src="assets/track-4-262923-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4CKTzU1sKGCXBthbqbqsjm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-262923-dark.svg"><img alt="BAD IDEA · bystander" src="assets/track-5-262923-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5HyzqdOM55hvpXrShgk67i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-262923-dark.svg"><img alt="4AM · emerge, bystander" src="assets/track-6-262923-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-28005b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-28005b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4oDzkgu5WCmcdGmnxlq7wp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-28005b-dark.svg"><img alt="Where Do You Want To Go · skywave" src="assets/track-0-28005b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5lPRXtYsUNWrMypmqiIgGY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-28005b-dark.svg"><img alt="I Wanna Go · Ely Oaks, LAVINIA" src="assets/track-1-28005b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6mvdPmvjk0Mg89Nj84bOFW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-28005b-dark.svg"><img alt="But I&#39;m Fine · Bachi" src="assets/track-2-28005b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1wVhLq9a71z89n7TxFCYJC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-28005b-dark.svg"><img alt="Applause (Techno) · ΛTLΛS" src="assets/track-3-28005b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3B0yfh6T70EwViMhNf7k07"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-28005b-dark.svg"><img alt="SAVE U · ONY" src="assets/track-4-28005b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7xf1bubzo9RRkg83Q5rKeJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-28005b-dark.svg"><img alt="CHIHIRO TECHNO · KETNO" src="assets/track-5-28005b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/64PotOrWMBk5ik67Lt0yNx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-28005b-dark.svg"><img alt="ALL IN MY HEAD · bystander, emerge" src="assets/track-6-28005b-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,610 commits</summary>
+<summary><b>2026</b> · 3,611 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 666 commits</summary>
+<summary>December 2026 · 667 commits</summary>
 <br>
 
 <picture>
