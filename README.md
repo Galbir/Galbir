@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d5ca0c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d5ca0c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1eazMLblFwx60PlH6e506v"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d5ca0c-dark.svg"><img alt="Borderline · Ely Oaks, LAVINIA" src="assets/track-0-d5ca0c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0gWRa5RyaaWYyELjYmmsCs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d5ca0c-dark.svg"><img alt="in your trance · Its Jakes, m3gatron" src="assets/track-1-d5ca0c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5OIpfEK99jn4sY14ANEPyo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d5ca0c-dark.svg"><img alt="Waste No Time · Niall T, DJun3" src="assets/track-2-d5ca0c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5K18P7555IoMV2cHaGB7Th"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d5ca0c-dark.svg"><img alt="end of summer (angst Remix) · angst, ailias" src="assets/track-3-d5ca0c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4zIW7XujTWvhf5By0XXQtK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d5ca0c-dark.svg"><img alt="Rollin Down The Block · German Club Mafia" src="assets/track-4-d5ca0c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3UNFxlBjWm6zcu8Dm11XvX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d5ca0c-dark.svg"><img alt="Cure For Me - Slowed · Dark Triad Hardcore" src="assets/track-5-d5ca0c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4FbCfr8aes7ijk4uccuZhv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d5ca0c-dark.svg"><img alt="Trades · OSTEKKE" src="assets/track-6-d5ca0c-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-68a549-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-68a549-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1lTFbSXmKB2DDrvgupU3uO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-68a549-dark.svg"><img alt="Sky · Supermassive" src="assets/track-0-68a549-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3bTZqvSjLOcNmbkpmdhNM1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-68a549-dark.svg"><img alt="Out Of My Life · Baika" src="assets/track-1-68a549-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/589TgV1mQ90rVJv9FpLxC5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-68a549-dark.svg"><img alt="THIRTEEN THIRTYFIVE · ONY" src="assets/track-2-68a549-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2TIcKA2jfl6MqjH3FM2WLm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-68a549-dark.svg"><img alt="Out Of The Dark (Sped Up) · ATALE" src="assets/track-3-68a549-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7JBRIB1jEfVA3Ht06F6Ytr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-68a549-dark.svg"><img alt="DOING THIS FOR ME (SPED UP) · bystander, emerge" src="assets/track-4-68a549-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3YolktwmGt2nwFD8KMlJfh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-68a549-dark.svg"><img alt="1999 · Beauty &amp; the Beats, NAJA" src="assets/track-5-68a549-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2zVALMkuzZKnoZpX8jTnEQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-68a549-dark.svg"><img alt="Niemals Vorbei · angst" src="assets/track-6-68a549-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,612 commits</summary>
+<summary><b>2026</b> · 3,614 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 668 commits</summary>
+<summary>December 2026 · 670 commits</summary>
 <br>
 
 <picture>
