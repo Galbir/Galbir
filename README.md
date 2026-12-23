@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-2ed909-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-2ed909-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/45s45TfxwJNJ9ciUX0fE9U"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-2ed909-dark.svg"><img alt="Habits (Stay High) - speed garage · UK AUX" src="assets/track-0-2ed909-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/154QqAh0DPzKGL82NFv8zY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-2ed909-dark.svg"><img alt="Why Am I Losing Me · FoxTune, lekri" src="assets/track-1-2ed909-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3eNzbY1WUpkve835a1O7iL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-2ed909-dark.svg"><img alt="Summertime Sadness - Techno · TEKKNO" src="assets/track-2-2ed909-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0lhoVR74o44bq2HGPNEviO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-2ed909-dark.svg"><img alt="DANCE WITH SOMEBODY (TECHNO) · TECHNO N TEQUILLA, chloe evee" src="assets/track-3-2ed909-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0aCCUVKEAKFYGsUJDrIRsk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-2ed909-dark.svg"><img alt="Stand Your Ground · Akros" src="assets/track-4-2ed909-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/00IoNpGuWfcDS3y0TRb60E"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-2ed909-dark.svg"><img alt="Sunglasses · Macon, Chacel" src="assets/track-5-2ed909-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7MrRdAWVEmcZqnQfBiAmWp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-2ed909-dark.svg"><img alt="Sailor Moon · NONSENSE" src="assets/track-6-2ed909-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6f390a-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6f390a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/27PDof4FAFzEctIRIZdq17"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6f390a-dark.svg"><img alt="Flying High - Techno · VORTRØN" src="assets/track-0-6f390a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/27PDof4FAFzEctIRIZdq17"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6f390a-dark.svg"><img alt="Flying High - Techno · VORTRØN" src="assets/track-1-6f390a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/45s45TfxwJNJ9ciUX0fE9U"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6f390a-dark.svg"><img alt="Habits (Stay High) - speed garage · UK AUX" src="assets/track-2-6f390a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/154QqAh0DPzKGL82NFv8zY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6f390a-dark.svg"><img alt="Why Am I Losing Me · FoxTune, lekri" src="assets/track-3-6f390a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3eNzbY1WUpkve835a1O7iL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6f390a-dark.svg"><img alt="Summertime Sadness - Techno · TEKKNO" src="assets/track-4-6f390a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0lhoVR74o44bq2HGPNEviO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6f390a-dark.svg"><img alt="DANCE WITH SOMEBODY (TECHNO) · TECHNO N TEQUILLA, chloe evee" src="assets/track-5-6f390a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0aCCUVKEAKFYGsUJDrIRsk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6f390a-dark.svg"><img alt="Stand Your Ground · Akros" src="assets/track-6-6f390a-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,644 commits</summary>
+<summary><b>2026</b> · 3,646 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 700 commits</summary>
+<summary>December 2026 · 702 commits</summary>
 <br>
 
 <picture>
