@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-4cfc0b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-4cfc0b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/17V5ezjVMZXLV8NluaS2Vk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-4cfc0b-dark.svg"><img alt="RUNNING AWAY FROM LOVE · Travmkind" src="assets/track-0-4cfc0b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/12Uewf1PMZIZ5E5SgXg2ZO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-4cfc0b-dark.svg"><img alt="Lose My Breath · Nik Taylor" src="assets/track-1-4cfc0b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0jlZ6IlN7JZK78jab5Kxnr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-4cfc0b-dark.svg"><img alt="Again · Unda" src="assets/track-2-4cfc0b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4F1Rn7hLL2m5l66NYzzb4H"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-4cfc0b-dark.svg"><img alt="Give Me Your Love (Baby) · Christian Rogers" src="assets/track-3-4cfc0b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/02SoRA39QjtrY6j4MpyR6V"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-4cfc0b-dark.svg"><img alt="Stole The Show · Doctor Dussel, Doctor Hazen" src="assets/track-4-4cfc0b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5bj5jaBO8XXHwtDSm4JPti"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-4cfc0b-dark.svg"><img alt="plateau - angst remix · IVOXYGEN, angst" src="assets/track-5-4cfc0b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3o4v5PqQVu3dqw4ZXuxOo6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-4cfc0b-dark.svg"><img alt="Chihiro - Fire Version · Gravagerz" src="assets/track-6-4cfc0b-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-4fd9ac-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-4fd9ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1nPPnwjk8gFqBHxRrzAIec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-4fd9ac-dark.svg"><img alt="Right Here · Ely Oaks" src="assets/track-0-4fd9ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/79xfYbLTPgWrkSqNcJmlpk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-4fd9ac-dark.svg"><img alt="Rockstar · Durdenhauer" src="assets/track-1-4fd9ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3a04t7Rnd6bYpnwioGTbhn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-4fd9ac-dark.svg"><img alt="i wanna be your girlfriend · Dj Brice" src="assets/track-2-4fd9ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6CfBuoxaCmRKvJpIXozjJ3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-4fd9ac-dark.svg"><img alt="Ride · Emilio" src="assets/track-3-4fd9ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/053L7EmQMu2i4en1eMYN8X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-4fd9ac-dark.svg"><img alt="gonna have a good time · NOVEMBER KID" src="assets/track-4-4fd9ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0UzKgCp1lmDDBZ9OBaE8Qp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-4fd9ac-dark.svg"><img alt="RUN · Tiefundton" src="assets/track-5-4fd9ac-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7LosQAztJC0MpFXkKEst6z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-4fd9ac-dark.svg"><img alt="Low Again - speed garage · UK AUX" src="assets/track-6-4fd9ac-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,653 commits</summary>
+<summary><b>2026</b> · 3,654 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 709 commits</summary>
+<summary>December 2026 · 710 commits</summary>
 <br>
 
 <picture>
