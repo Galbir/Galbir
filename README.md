@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-b72780-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-b72780-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0kvvkf9kuJSsZJ0NbI1YVA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-b72780-dark.svg"><img alt="She&#39;s Mine · KXXMA, Maph" src="assets/track-0-b72780-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/17y61noxOOx7sTuFTbMqHp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-b72780-dark.svg"><img alt="Avenir · Jason Wats" src="assets/track-1-b72780-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3gCOHPzD8BICRM5xR1XBQS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-b72780-dark.svg"><img alt="Lost My Mind (Wake Up) · BUNT., Elley Duhé" src="assets/track-2-b72780-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1C3AMOSfHfoLZ04rtQ7CeH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-b72780-dark.svg"><img alt="Stay - Sped Up · Misdemeanor" src="assets/track-3-b72780-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/50CYtxaqDAWDvxbbP11C2F"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-b72780-dark.svg"><img alt="FREAKS · ONY" src="assets/track-4-b72780-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0UtlZyWEuemk3I72YyZpyq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-b72780-dark.svg"><img alt="Life. Gets Hard. - sped up · Stella" src="assets/track-5-b72780-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/11HJl5tbn30hcxLFZEGBkn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-b72780-dark.svg"><img alt="i like the way you kiss me - TECHNO - Radio Edit · DAXTX" src="assets/track-6-b72780-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-b0d191-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-b0d191-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3l2MrVBKA4GJycN54lK1wl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-b0d191-dark.svg"><img alt="put me on a tränce · Project 98" src="assets/track-0-b0d191-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2UuFaRPQxv7UUiEfC9ReVr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-b0d191-dark.svg"><img alt="MEET YOU AT THE GRAVEYARD - TECHNO · FUTURAMI" src="assets/track-1-b0d191-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2pqS6HSTewVQfyvlw7QR6y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-b0d191-dark.svg"><img alt="You Make The World Stop · LAUWEND, m3gatron" src="assets/track-2-b0d191-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2pqS6HSTewVQfyvlw7QR6y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-b0d191-dark.svg"><img alt="You Make The World Stop · LAUWEND, m3gatron" src="assets/track-3-b0d191-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/42O31gY8N28p4DAk7YYkeM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-b0d191-dark.svg"><img alt="Get Shaky (Macon&#39;s Remix) · The Ian Carey Project, Macon" src="assets/track-4-b0d191-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2QbhDP2ZE43O1afjNWmhUv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-b0d191-dark.svg"><img alt="In Love With You · Nicolas Binder" src="assets/track-5-b0d191-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3bcV8Z0eTnh8I7qx2hcytY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-b0d191-dark.svg"><img alt="meet you at the graveyard · edphorix, I Don&#39;t Speak French" src="assets/track-6-b0d191-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,654 commits</summary>
+<summary><b>2026</b> · 3,655 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 710 commits</summary>
+<summary>December 2026 · 711 commits</summary>
 <br>
 
 <picture>
