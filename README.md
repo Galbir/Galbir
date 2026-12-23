@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-bb14c5-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-bb14c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1EjJ512YZVvL0tZY7F6erj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-bb14c5-dark.svg"><img alt="Yeah We Can Ride · German Club Mafia" src="assets/track-0-bb14c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3kx8b4sfaxtFVKVUKNrlmt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-bb14c5-dark.svg"><img alt="Black Out Days - TECHNO · DAXTX" src="assets/track-1-bb14c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4nmUevszAHukOrUZkmGRyz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-bb14c5-dark.svg"><img alt="On The Run · CH4YN" src="assets/track-2-bb14c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0yQOKvmYpZDzMmOMS9qY1u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-bb14c5-dark.svg"><img alt="Pool - Gravagerz Version - Sped Up · Gravagerz, kiki wera" src="assets/track-3-bb14c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5s18ni4a4NCSFBXaXLwKfO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-bb14c5-dark.svg"><img alt="BAD IDEA - SPED UP · bystander" src="assets/track-4-bb14c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/54MD91u2FSvLu5p5kwktF7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-bb14c5-dark.svg"><img alt="Leap Of Faith · Its Jakes" src="assets/track-5-bb14c5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5XXqbLNU37yCCh0IepBFgG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-bb14c5-dark.svg"><img alt="The Anthem (White House) · White House" src="assets/track-6-bb14c5-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d94e8d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d94e8d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1ALr0DrAAO2AG2iYC4Hs4m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d94e8d-dark.svg"><img alt="Around The World (Sped Up) · Niklas Dee, René Miller" src="assets/track-0-d94e8d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1EjJ512YZVvL0tZY7F6erj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d94e8d-dark.svg"><img alt="Yeah We Can Ride · German Club Mafia" src="assets/track-1-d94e8d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1EjJ512YZVvL0tZY7F6erj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d94e8d-dark.svg"><img alt="Yeah We Can Ride · German Club Mafia" src="assets/track-2-d94e8d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3kx8b4sfaxtFVKVUKNrlmt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d94e8d-dark.svg"><img alt="Black Out Days - TECHNO · DAXTX" src="assets/track-3-d94e8d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4nmUevszAHukOrUZkmGRyz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d94e8d-dark.svg"><img alt="On The Run · CH4YN" src="assets/track-4-d94e8d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0yQOKvmYpZDzMmOMS9qY1u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d94e8d-dark.svg"><img alt="Pool - Gravagerz Version - Sped Up · Gravagerz, kiki wera" src="assets/track-5-d94e8d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5s18ni4a4NCSFBXaXLwKfO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d94e8d-dark.svg"><img alt="BAD IDEA - SPED UP · bystander" src="assets/track-6-d94e8d-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,643 commits</summary>
+<summary><b>2026</b> · 3,644 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 699 commits</summary>
+<summary>December 2026 · 700 commits</summary>
 <br>
 
 <picture>
