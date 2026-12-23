@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d98116-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d98116-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1VDfvBUMwL3m1Sd9dMorR4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d98116-dark.svg"><img alt="Money Made Me A Savage - Calabria · Ely Oaks, LAVINIA" src="assets/track-0-d98116-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1otEy9kQnCyhQa1qvl7KoM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d98116-dark.svg"><img alt="Come To Me · YouNotUs, ÄTNA" src="assets/track-1-d98116-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4YULjpe4q71CrqgXIwoe77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d98116-dark.svg"><img alt="Past Lives - Hardtekk · FoxTune" src="assets/track-2-d98116-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2Ne3Z7QaIv96tGyGwkYpN5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d98116-dark.svg"><img alt="Outro · YUNIQUE., Deso Latee, Laureta" src="assets/track-3-d98116-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/41oBNW7MKrLF6INt76Dzwk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d98116-dark.svg"><img alt="u are my high &lt;3 · Project 98" src="assets/track-4-d98116-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/70YdcFjh8nsI9r9dPgCgss"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d98116-dark.svg"><img alt="one of these days - dyfmh flip · Butschi, Sandsy" src="assets/track-5-d98116-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2DHp0IORPARsQ39tppMzgW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d98116-dark.svg"><img alt="say it right hypertechno · LET ME GO" src="assets/track-6-d98116-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-681c1d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-681c1d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3Q0LwUx2Re5WIGWuDGr96w"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-681c1d-dark.svg"><img alt="Chase the sun - Techno Version · Tekuno, Rawri" src="assets/track-0-681c1d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2KLQ5UoVmyo3G2DrH56Rwq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-681c1d-dark.svg"><img alt="all that she wants tekno · BananaCar" src="assets/track-1-681c1d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4b69UsMle6rgrreYs3m70s"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-681c1d-dark.svg"><img alt="Nie Mehr · LOUI, Feta Felice" src="assets/track-2-681c1d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0RufEEFMY8DXQ7ZwKqyrhx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-681c1d-dark.svg"><img alt="End this Way · Sparky" src="assets/track-3-681c1d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3qt89WzannOnNcmnP1xion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-681c1d-dark.svg"><img alt="Cooler Than Me · KAOS" src="assets/track-4-681c1d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6gKL3vOUWqT3BTvhbDRKzb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-681c1d-dark.svg"><img alt="Turn All The Lights On - Sped up · Valexus" src="assets/track-5-681c1d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/002IjXRNRBA4FqHWGtB3OX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-681c1d-dark.svg"><img alt="Faux Fur (like you like it) · Niklas Dee" src="assets/track-6-681c1d-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,651 commits</summary>
+<summary><b>2026</b> · 3,652 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 707 commits</summary>
+<summary>December 2026 · 708 commits</summary>
 <br>
 
 <picture>
