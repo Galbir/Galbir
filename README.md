@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-98f6df-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-98f6df-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6YkDf4uAPOdAnMM0JHTOz9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-98f6df-dark.svg"><img alt="It&#39;s Raining Men · D-Push" src="assets/track-0-98f6df-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3IrEUnKdWe4OVwROb1PcYJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-98f6df-dark.svg"><img alt="Lost My Mind (Wake Up) - Sped Up · BUNT., Elley Duhé" src="assets/track-1-98f6df-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0qtQPmrqQq09KKDqxNltgM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-98f6df-dark.svg"><img alt="S&amp;M (With Chacel) - HYPERTECHNO Edit · Macon, Chacel" src="assets/track-2-98f6df-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2Kyvw9yW0qNaZWwuYepfwt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-98f6df-dark.svg"><img alt="LMB · newvo1d, visioner." src="assets/track-3-98f6df-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4lqXHIlyWwiOhLeLg5UbVv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-98f6df-dark.svg"><img alt="La La La · Nicolas J" src="assets/track-4-98f6df-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/01QHCRXnT5tXUf4UP7qfkD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-98f6df-dark.svg"><img alt="Spirit Of Freedom · Dope Amine" src="assets/track-5-98f6df-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/75jolAshddwheKexdxRoFO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-98f6df-dark.svg"><img alt="I&#39;m Not Angry Anymore - UK HOUSE · UK AUX &amp; UK ARYA (Duo)" src="assets/track-6-98f6df-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-82513d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-82513d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1niwJWXhhH2SBfkhfHjvDH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-82513d-dark.svg"><img alt="Face It · OSTEKKE" src="assets/track-0-82513d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7a9IUIeOuDUBJn6jJ2EhJI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-82513d-dark.svg"><img alt="VIDEO GAMES TECHNO · Don Alvera" src="assets/track-1-82513d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4QdFcfeMCMGOLOKaFyDisq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-82513d-dark.svg"><img alt="I See You · Fella, Jordan Grace" src="assets/track-2-82513d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7KhT1uCXFocwzoDXwdNtYO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-82513d-dark.svg"><img alt="Pool - Gravagerz Version · Gravagerz, kiki wera" src="assets/track-3-82513d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7a9IUIeOuDUBJn6jJ2EhJI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-82513d-dark.svg"><img alt="VIDEO GAMES TECHNO · Don Alvera" src="assets/track-4-82513d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4PfnalD9fzuJ5Kx58Bwmu5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-82513d-dark.svg"><img alt="All Good Things (Come To An End) · DJ Traytex" src="assets/track-5-82513d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0R91YG6rVtQiWFKZQHgSsV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-82513d-dark.svg"><img alt="Cool Kids - Hardtekk · FoxTune" src="assets/track-6-82513d-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,652 commits</summary>
+<summary><b>2026</b> · 3,653 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 708 commits</summary>
+<summary>December 2026 · 709 commits</summary>
 <br>
 
 <picture>
