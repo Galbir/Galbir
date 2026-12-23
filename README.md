@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a5fa19-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a5fa19-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4CKTzU1sKGCXBthbqbqsjm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a5fa19-dark.svg"><img alt="BAD IDEA · bystander" src="assets/track-0-a5fa19-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5HyzqdOM55hvpXrShgk67i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a5fa19-dark.svg"><img alt="4AM · emerge, bystander" src="assets/track-1-a5fa19-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6HbkY2GpucVoeGkU1J7vqh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a5fa19-dark.svg"><img alt="BAD IDEAS (TEKKNO) (SLOWED + REVERB) · Clarke 99" src="assets/track-2-a5fa19-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2AntqrOAGgb5JecbPDkxbD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a5fa19-dark.svg"><img alt="BAD IDEAS (TEKKNO) (SPED UP) · Clarke 99" src="assets/track-3-a5fa19-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a5fa19-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-4-a5fa19-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/63wvdjsNzsdRWEQQnZViuu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a5fa19-dark.svg"><img alt="Wasting My Time - Speed Garage · ALEXYS, Strn." src="assets/track-5-a5fa19-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/62CGp6p2hFH78gdbeM7HT1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a5fa19-dark.svg"><img alt="Look in Your Eyes · Akros, GTown, Amigogrande" src="assets/track-6-a5fa19-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-2aa787-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-2aa787-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/64PotOrWMBk5ik67Lt0yNx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-2aa787-dark.svg"><img alt="ALL IN MY HEAD · bystander, emerge" src="assets/track-0-2aa787-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6I96oT2ZcOypVJkmqSujtr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-2aa787-dark.svg"><img alt="Drugs I Like · nate band" src="assets/track-1-2aa787-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4IfN5m708CGe0zO2PlRZIe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-2aa787-dark.svg"><img alt="Miss You A Little - Techno · VORTRØN" src="assets/track-2-2aa787-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6gmYZx4exxD0UlsAN0VKA0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-2aa787-dark.svg"><img alt="Sunset Vibes · Maltorian, HRDTKKKID" src="assets/track-3-2aa787-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3ebyuXHn5KBZG3Ofw3u1gX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-2aa787-dark.svg"><img alt="Voices in my head X After Dark X Freaks X Love Parade · 6laze." src="assets/track-4-2aa787-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5t0qRntRsZqsCmr8bGNrze"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-2aa787-dark.svg"><img alt="Again - Techno Version · Sophisticated, Round Light" src="assets/track-5-2aa787-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6f0SWrG8zPQVda02f9yaQO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-2aa787-dark.svg"><img alt="Running Around - Niall T Remix · Ely Oaks, Niall T" src="assets/track-6-2aa787-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,646 commits</summary>
+<summary><b>2026</b> · 3,647 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 702 commits</summary>
+<summary>December 2026 · 703 commits</summary>
 <br>
 
 <picture>
