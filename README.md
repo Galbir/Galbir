@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3dac0c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3dac0c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5HlctFqbvJLSHM07UjjUqq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3dac0c-dark.svg"><img alt="Chihiro - Ice Version · Gravagerz" src="assets/track-0-3dac0c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7tUCtatVQf4W08vVthMRja"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3dac0c-dark.svg"><img alt="Pretty Lies - Sped Up · Its Jakes" src="assets/track-1-3dac0c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0ioP5NQ9LeSqPShk8XTcMc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3dac0c-dark.svg"><img alt="ALREADY OVER IT - SPED UP · bystander, emerge" src="assets/track-2-3dac0c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3o6zsr2uNfq5Uno6eYLJla"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3dac0c-dark.svg"><img alt="BLOODY ASS SHOES - Sped Up · Project 98" src="assets/track-3-3dac0c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6Q7q6xiZSD6coRbP6fWUyB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3dac0c-dark.svg"><img alt="Feel Alive · Jason Wats, Scane" src="assets/track-4-3dac0c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7n2zENg6NhGQSMWl61lTQi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3dac0c-dark.svg"><img alt="Bad Things · Maltorian" src="assets/track-5-3dac0c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0JwC6efaHDJUT1aFmKYWJM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3dac0c-dark.svg"><img alt="Metamorphosis - Sped Up · emi" src="assets/track-6-3dac0c-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-34411b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-34411b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bUSKh5RFNXFsXwhQYiZFr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-34411b-dark.svg"><img alt="Since You Been Gone · Snorre Glimbat" src="assets/track-0-34411b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6qYzbxLhUGH3wRX7VcirDK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-34411b-dark.svg"><img alt="Moving On · angst" src="assets/track-1-34411b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/14ycQuhMTCjrK6B130gHS2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-34411b-dark.svg"><img alt="I DON&#39;T NEED YOU - SPED UP · bystander" src="assets/track-2-34411b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7aHchxAlDSkmmoa57CR3U5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-34411b-dark.svg"><img alt="I GOT U · FUZION" src="assets/track-3-34411b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5wrrrD16NokT83A7zONN2l"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-34411b-dark.svg"><img alt="WASTING TIME · IN PARALLEL, Baika" src="assets/track-4-34411b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/65yADaIFXxc3Scfz3gDxHz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-34411b-dark.svg"><img alt="Talk About - Techno Version · Hypermorph, Snoblack" src="assets/track-5-34411b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7M2Dwnp3lljp1D6J0vKElX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-34411b-dark.svg"><img alt="Big Trouble · Maltorian, Antonia Meh" src="assets/track-6-34411b-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,647 commits</summary>
+<summary><b>2026</b> · 3,649 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 703 commits</summary>
+<summary>December 2026 · 705 commits</summary>
 <br>
 
 <picture>
