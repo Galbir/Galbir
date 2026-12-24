@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-8506a5-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-8506a5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2hqYXrqzmYWhQQH9wvccdT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-8506a5-dark.svg"><img alt="Ex&#39;s &amp; Oh&#39;s · Ely Oaks, Elle King" src="assets/track-0-8506a5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/36ynN6GyVbPfHgVDFHdJJT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-8506a5-dark.svg"><img alt="The Funeral - Techno · VORTRØN" src="assets/track-1-8506a5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/36ynN6GyVbPfHgVDFHdJJT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-8506a5-dark.svg"><img alt="The Funeral - Techno · VORTRØN" src="assets/track-2-8506a5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6XKLjJ3MaAH32e5xILIFaL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-8506a5-dark.svg"><img alt="Lost · Die Gebrüder Brett, Chacel" src="assets/track-3-8506a5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2pgfgEF6CWsrPFF8HB6Xra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-8506a5-dark.svg"><img alt="Transgender · POLTERGST, Police In Paris, Staarz" src="assets/track-4-8506a5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1JyXKNSrn3Rd6IHRuWznwI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-8506a5-dark.svg"><img alt="Where is my Mind? · WhyAsk!" src="assets/track-5-8506a5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2xOtP9kLhKElespbFZRuam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-8506a5-dark.svg"><img alt="Little Talks · Carter Walsh" src="assets/track-6-8506a5-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-31a63f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-31a63f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0CyprQxMwhiRfOz0vgowVr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-31a63f-dark.svg"><img alt="Help Me Lose My Mind (Sped Up) · Gravagerz" src="assets/track-0-31a63f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3r4DLC45owczmUBNGKs1EF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-31a63f-dark.svg"><img alt="DOING THIS FOR ME · bystander, emerge" src="assets/track-1-31a63f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5wr2qcL5WxTMQyiEzQvANe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-31a63f-dark.svg"><img alt="ART DECO - (TEKKNO) · Clarke 99, TEKKNO" src="assets/track-2-31a63f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/426To4tny30rz1UL7bbRUZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-31a63f-dark.svg"><img alt="Dog Days Are Over · Jack McCrindle" src="assets/track-3-31a63f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2vmuR6Zh4WI4KRuRo1IMtq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-31a63f-dark.svg"><img alt="Baianá · southstar" src="assets/track-4-31a63f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/54oHT7nCnru1kUHYY9WOza"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-31a63f-dark.svg"><img alt="Sweet Dreams · Maltorian" src="assets/track-5-31a63f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bxdZIOK3zpVOcJhMPLgGq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-31a63f-dark.svg"><img alt="Gonna Dance with Somebody - Extended Mix · Alle Farben, LUM!X, Noel Holler" src="assets/track-6-31a63f-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,678 commits</summary>
+<summary><b>2026</b> · 3,679 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 734 commits</summary>
+<summary>December 2026 · 735 commits</summary>
 <br>
 
 <picture>
