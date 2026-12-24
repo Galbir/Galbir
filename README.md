@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-23cfa2-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-23cfa2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2gwwaKey9eBYYh5RRK39Xf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-23cfa2-dark.svg"><img alt="Dumb Decisions · Ely Oaks, LAVINIA" src="assets/track-0-23cfa2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2olXIRG0Nev7cr9D8Z340Q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-23cfa2-dark.svg"><img alt="Pool - Gravagerz Version - Slowed Down · Gravagerz, kiki wera" src="assets/track-1-23cfa2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6MXeIXc43nla0eciMHDahN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-23cfa2-dark.svg"><img alt="Break the Rules · LUCØ" src="assets/track-2-23cfa2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4LFAy1d7DQnAIS0fOELbQF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-23cfa2-dark.svg"><img alt="video games tekkno · TEKKNO" src="assets/track-3-23cfa2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6RNkUkopEwuX1MirnyNgmN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-23cfa2-dark.svg"><img alt="take a deep breath · Willy P, Gravagerz" src="assets/track-4-23cfa2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5bad0bmasmpiK5EdAQDXrG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-23cfa2-dark.svg"><img alt="Cover Up My Face · southstar" src="assets/track-5-23cfa2-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7kbww3vuJKmNImw3choNvf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-23cfa2-dark.svg"><img alt="relax my eyes x children - sped up · badkarma" src="assets/track-6-23cfa2-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-34341c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-34341c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0nPRRrlZk8rZsnTb5AsMW9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-34341c-dark.svg"><img alt="I Don&#39;t Even Like You · LUM!X" src="assets/track-0-34341c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/07OnvK3iYR81XhERwhZfhA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-34341c-dark.svg"><img alt="Let Me Go · TOPFLOOR" src="assets/track-1-34341c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5eJDURIMywoJ69TembbwQp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-34341c-dark.svg"><img alt="Self Aware - Techno · FUTURAMI" src="assets/track-2-34341c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1TvCFECySQJejesGb5Ora0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-34341c-dark.svg"><img alt="I Tremble · BASS DRIFTER" src="assets/track-3-34341c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5XXqbLNU37yCCh0IepBFgG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-34341c-dark.svg"><img alt="The Anthem (White House) · White House" src="assets/track-4-34341c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/52J5G1z4DN0EWeAVsW7Uob"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-34341c-dark.svg"><img alt="NOW IT&#39;S GONE - ELY OAKS REMIX · IN PARALLEL, Ely Oaks" src="assets/track-5-34341c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7vrwYefwNbruKOEHMt4ytU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-34341c-dark.svg"><img alt="Pretty · Schleini" src="assets/track-6-34341c-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,679 commits</summary>
+<summary><b>2026</b> · 3,680 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 735 commits</summary>
+<summary>December 2026 · 736 commits</summary>
 <br>
 
 <picture>
