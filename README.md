@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-2adf56-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-2adf56-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5fwwENiftIO9neqHBvscs4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-2adf56-dark.svg"><img alt="EXIT · ONY" src="assets/track-0-2adf56-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1JVlr2bSM8FguB3zvMaRNc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-2adf56-dark.svg"><img alt="Headlights · NONSENSE" src="assets/track-1-2adf56-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1iz7vF6qq1w0MgLzBc4Y6A"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-2adf56-dark.svg"><img alt="I&#39;m Blue · D-Push" src="assets/track-2-2adf56-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3Ulp1eAMmhPq8NaxzxXbDw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-2adf56-dark.svg"><img alt="Wind Me Up · Iyam Fine" src="assets/track-3-2adf56-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/63wvdjsNzsdRWEQQnZViuu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-2adf56-dark.svg"><img alt="Wasting My Time - Speed Garage · ALEXYS, Strn." src="assets/track-4-2adf56-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2ikOn3cqLFKmuMjNciUEPU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-2adf56-dark.svg"><img alt="Stay - Ely Oaks Version · Ely Oaks, Misdemeanor" src="assets/track-5-2adf56-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0JMc5HIprf20UZgrqriq37"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-2adf56-dark.svg"><img alt="your eyes don&#39;t glow · FoxTune" src="assets/track-6-2adf56-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-2971b7-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-2971b7-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7p024zy1LBUoStENbvM28K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-2971b7-dark.svg"><img alt="ride or die · FLOWFAZE" src="assets/track-0-2971b7-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/11gPgAB32wiwX9RnckkPuv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-2971b7-dark.svg"><img alt="Shut Up And Drive · Techno Mike" src="assets/track-1-2971b7-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/61Z2DubNtJ8XA73AzOBa91"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-2971b7-dark.svg"><img alt="Hold Tight · Noimage" src="assets/track-2-2971b7-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5K4UnTflom1ns46TTUYBFq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-2971b7-dark.svg"><img alt="Good Life · German Club Mafia" src="assets/track-3-2971b7-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3ERChRE7Dm39bbszsnfnGb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-2971b7-dark.svg"><img alt="Graveyard · missed." src="assets/track-4-2971b7-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6pZHezCZ6nER350lMeaNeO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-2971b7-dark.svg"><img alt="daylight - tekkno · TEKKNO" src="assets/track-5-2971b7-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/09aUakRmeFZz2bbCXr2xsU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-2971b7-dark.svg"><img alt="Team - Techno · VORTRØN" src="assets/track-6-2971b7-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,686 commits</summary>
+<summary><b>2026</b> · 3,687 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 742 commits</summary>
+<summary>December 2026 · 743 commits</summary>
 <br>
 
 <picture>
