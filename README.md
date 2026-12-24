@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3967d4-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3967d4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4atLPkcljMp14JBaigYFKC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3967d4-dark.svg"><img alt="We Are The People - southstar Remix · Empire Of The Sun, southstar" src="assets/track-0-3967d4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/35FEiRpkb0EAB5Exrxz1bo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3967d4-dark.svg"><img alt="Open Up - Extended Mix · NONSENSE" src="assets/track-1-3967d4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2EFUhgxpNeMSZthPydeeLd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3967d4-dark.svg"><img alt="like a comet · GROMIT, Frederico" src="assets/track-2-3967d4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7AyVWy9yyEYeLHMzGGwdsg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3967d4-dark.svg"><img alt="She smells like blackcurrant · rusbro." src="assets/track-3-3967d4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0FjsZFBHPkqai0pGGI0JGI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3967d4-dark.svg"><img alt="The Trip · Dope Amine" src="assets/track-4-3967d4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0OdOcPsaLFiUNvNJUaFLSJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3967d4-dark.svg"><img alt="Bongo Bong · Rene Rodrigezz, Jean Juan, DON SANDRO" src="assets/track-5-3967d4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4ZtKSaX5nWnu0aMxa1G20e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3967d4-dark.svg"><img alt="Postman · Akros" src="assets/track-6-3967d4-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-370a82-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-370a82-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/12zVdigZKf0DIyOZPmlRxE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-370a82-dark.svg"><img alt="Love · DJ Traytex" src="assets/track-0-370a82-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0yp1RkfjjFe0vOtC5QASCD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-370a82-dark.svg"><img alt="L.E.S. Artistes · Back Talk" src="assets/track-1-370a82-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5idsowhlO5CYYw0S8aYNZ2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-370a82-dark.svg"><img alt="Money or Love · LMA, Beaux Neptune" src="assets/track-2-370a82-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3RVkUqBaV3f8TZRESsLtAq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-370a82-dark.svg"><img alt="Jar Of Hearts · YUNIQUE." src="assets/track-3-370a82-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/53KWEmCiWOvYyDWk27ILSB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-370a82-dark.svg"><img alt="A Little Bit Of Peace - Sped Up · Dope Amine" src="assets/track-4-370a82-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/02GPCqwsvBuCi1bd1sq3xC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-370a82-dark.svg"><img alt="Sonnentanz - Sun Don&#39;t Shine (ELIASDASS Remix) · Klangkarussell, Will Heard, ELIASDASS" src="assets/track-5-370a82-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6d4o00VKYnYb1DgvZr2xuV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-370a82-dark.svg"><img alt="Lay All Your Love On Me · Lietru, YAMAS, LAVINIA" src="assets/track-6-370a82-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,690 commits</summary>
+<summary><b>2026</b> · 3,691 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 746 commits</summary>
+<summary>December 2026 · 747 commits</summary>
 <br>
 
 <picture>
