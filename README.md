@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d1a38b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d1a38b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2DWGrgku09fr3Y3SHNEsZp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d1a38b-dark.svg"><img alt="I Run - speed garage · UK AUX &amp; UK ARYA (Duo)" src="assets/track-0-d1a38b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0jP026rAZNwKyzOKPAGEeQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d1a38b-dark.svg"><img alt="Babydoll - TECHNO · DAXTX" src="assets/track-1-d1a38b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4nOVDcu9Vv4owjeonZx5Qs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d1a38b-dark.svg"><img alt="Stolen Dance - Hypertechno · Macon" src="assets/track-2-d1a38b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/09aUakRmeFZz2bbCXr2xsU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d1a38b-dark.svg"><img alt="Team - Techno · VORTRØN" src="assets/track-3-d1a38b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2k2blhbZPiA8wt7I2WqueS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d1a38b-dark.svg"><img alt="A Little Bit Of Peace · Dope Amine" src="assets/track-4-d1a38b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0VDs90zZyk1uMOWWiUUITr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d1a38b-dark.svg"><img alt="Smokin´blunts · Sparky" src="assets/track-5-d1a38b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Sh7dM6bcGCfiUFa36CVXw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d1a38b-dark.svg"><img alt="Regenbogenbrücke (Let Them Go) · Alfred Heinrichs, Haexxa" src="assets/track-6-d1a38b-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-cb0d63-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-cb0d63-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4omWAOOjTOq7hUS70jG5l1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-cb0d63-dark.svg"><img alt="Jungle · Dwin" src="assets/track-0-cb0d63-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1bBFxzDGyITloroyFHWVug"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-cb0d63-dark.svg"><img alt="These Days · Akros" src="assets/track-1-cb0d63-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6eObJoVyM5lSYP6eEejWPP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-cb0d63-dark.svg"><img alt="monster under my bed · sadagain" src="assets/track-2-cb0d63-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2Ud0U3EGKc2phvO5XTwusv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-cb0d63-dark.svg"><img alt="All Good Things (Come To An End) · Ian Asher, Nelly Furtado" src="assets/track-3-cb0d63-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4hA1bk7IVY3B0rJM8VOzvg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-cb0d63-dark.svg"><img alt="STAY A LITTLE · emerge" src="assets/track-4-cb0d63-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5u9Gd8LS4EAwRkG0iewlqX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-cb0d63-dark.svg"><img alt="I Can&#39;t Sleep · Albi, K.Flay" src="assets/track-5-cb0d63-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-cb0d63-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-6-cb0d63-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,695 commits</summary>
+<summary><b>2026</b> · 3,696 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 751 commits</summary>
+<summary>December 2026 · 752 commits</summary>
 <br>
 
 <picture>
