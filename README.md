@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-9fea5c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-9fea5c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2xOtP9kLhKElespbFZRuam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-9fea5c-dark.svg"><img alt="Little Talks · Carter Walsh" src="assets/track-0-9fea5c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5cI7wTs2GfuRqO4hP5rKBw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-9fea5c-dark.svg"><img alt="For All Time · 18th Avenue" src="assets/track-1-9fea5c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2qBvMS0wrblOabxtkZAiip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-9fea5c-dark.svg"><img alt="High Speed Goosebumps · German Club Mafia" src="assets/track-2-9fea5c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5TSosWUBCHu3s2se2XdAi7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-9fea5c-dark.svg"><img alt="Mania - Alice Merton Remix · Ely Oaks, LAVINIA, Alice Merton" src="assets/track-3-9fea5c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/106lf8VoTm5hPKxHIuYLVz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-9fea5c-dark.svg"><img alt="Night Patrollin · Unda" src="assets/track-4-9fea5c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/106lf8VoTm5hPKxHIuYLVz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-9fea5c-dark.svg"><img alt="Night Patrollin · Unda" src="assets/track-5-9fea5c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0PXXa9VPlHmdZO1Y2ce5mw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-9fea5c-dark.svg"><img alt="Ur Face · LeDorean" src="assets/track-6-9fea5c-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f376a8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f376a8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2pgfgEF6CWsrPFF8HB6Xra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f376a8-dark.svg"><img alt="Transgender · POLTERGST, Police In Paris, Staarz" src="assets/track-0-f376a8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1JyXKNSrn3Rd6IHRuWznwI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f376a8-dark.svg"><img alt="Where is my Mind? · WhyAsk!" src="assets/track-1-f376a8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2xOtP9kLhKElespbFZRuam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f376a8-dark.svg"><img alt="Little Talks · Carter Walsh" src="assets/track-2-f376a8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5cI7wTs2GfuRqO4hP5rKBw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f376a8-dark.svg"><img alt="For All Time · 18th Avenue" src="assets/track-3-f376a8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2qBvMS0wrblOabxtkZAiip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f376a8-dark.svg"><img alt="High Speed Goosebumps · German Club Mafia" src="assets/track-4-f376a8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5TSosWUBCHu3s2se2XdAi7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f376a8-dark.svg"><img alt="Mania - Alice Merton Remix · Ely Oaks, LAVINIA, Alice Merton" src="assets/track-5-f376a8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/106lf8VoTm5hPKxHIuYLVz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f376a8-dark.svg"><img alt="Night Patrollin · Unda" src="assets/track-6-f376a8-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,676 commits</summary>
+<summary><b>2026</b> · 3,677 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 732 commits</summary>
+<summary>December 2026 · 733 commits</summary>
 <br>
 
 <picture>
