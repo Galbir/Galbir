@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-720cef-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-720cef-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0T7tmHtBP6KYhdb4B9c8Az"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-720cef-dark.svg"><img alt="Bullet · Modern Tales" src="assets/track-0-720cef-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6XKLjJ3MaAH32e5xILIFaL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-720cef-dark.svg"><img alt="Lost · Die Gebrüder Brett, Chacel" src="assets/track-1-720cef-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7skteOnDbwZ3ZvjSe99xv2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-720cef-dark.svg"><img alt="i like the way you kiss me - southstar remix · Artemas, southstar" src="assets/track-2-720cef-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/12zVdigZKf0DIyOZPmlRxE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-720cef-dark.svg"><img alt="Love · DJ Traytex" src="assets/track-3-720cef-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0yp1RkfjjFe0vOtC5QASCD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-720cef-dark.svg"><img alt="L.E.S. Artistes · Back Talk" src="assets/track-4-720cef-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5idsowhlO5CYYw0S8aYNZ2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-720cef-dark.svg"><img alt="Money or Love · LMA, Beaux Neptune" src="assets/track-5-720cef-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3RVkUqBaV3f8TZRESsLtAq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-720cef-dark.svg"><img alt="Jar Of Hearts · YUNIQUE." src="assets/track-6-720cef-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f514ea-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f514ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/09aUakRmeFZz2bbCXr2xsU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f514ea-dark.svg"><img alt="Team - Techno · VORTRØN" src="assets/track-0-f514ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2k2blhbZPiA8wt7I2WqueS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f514ea-dark.svg"><img alt="A Little Bit Of Peace · Dope Amine" src="assets/track-1-f514ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0VDs90zZyk1uMOWWiUUITr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f514ea-dark.svg"><img alt="Smokin´blunts · Sparky" src="assets/track-2-f514ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Sh7dM6bcGCfiUFa36CVXw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f514ea-dark.svg"><img alt="Regenbogenbrücke (Let Them Go) · Alfred Heinrichs, Haexxa" src="assets/track-3-f514ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4hHVnu5YNJFhzFBxOe2nat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f514ea-dark.svg"><img alt="sun don&#39;t shine tekkno · TEKKNO" src="assets/track-4-f514ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4hrTmm1tJVYn7WfM1vyGug"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f514ea-dark.svg"><img alt="Love Me Again · KAOS" src="assets/track-5-f514ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2jB1WuIjd9DypY5n7dkl28"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f514ea-dark.svg"><img alt="Leben Leicht (Intro) · Unda" src="assets/track-6-f514ea-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,691 commits</summary>
+<summary><b>2026</b> · 3,693 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 747 commits</summary>
+<summary>December 2026 · 749 commits</summary>
 <br>
 
 <picture>
