@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-aee121-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-aee121-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0jP026rAZNwKyzOKPAGEeQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-aee121-dark.svg"><img alt="Babydoll - TECHNO · DAXTX" src="assets/track-0-aee121-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6nbSUzBdCYobsBhLAlJPF7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-aee121-dark.svg"><img alt="Turn Me On · Ely Oaks" src="assets/track-1-aee121-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/12xfoDYIisiEQcZoTuYVoN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-aee121-dark.svg"><img alt="Living In The Night · German Club Mafia" src="assets/track-2-aee121-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2kVdxDRRTgLs7ikCfne8KI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-aee121-dark.svg"><img alt="XOXO · Doctor Dussel, Hektic Squad" src="assets/track-3-aee121-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1WuZbGL7OM106CWRO2Xmdg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-aee121-dark.svg"><img alt="All Night - HYPERTECHNO · HYPER MOOD" src="assets/track-4-aee121-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/68A24LdTPdQyUuWCBSBG8E"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-aee121-dark.svg"><img alt="People You Know - Techno Version · Hyper Fox, Tyanna" src="assets/track-5-aee121-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7nlXnPut4jwIgx1PRS9Bi1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-aee121-dark.svg"><img alt="Self Aware · KAOS" src="assets/track-6-aee121-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-76f839-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-76f839-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7AyVWy9yyEYeLHMzGGwdsg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-76f839-dark.svg"><img alt="She smells like blackcurrant · rusbro." src="assets/track-0-76f839-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0FjsZFBHPkqai0pGGI0JGI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-76f839-dark.svg"><img alt="The Trip · Dope Amine" src="assets/track-1-76f839-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0OdOcPsaLFiUNvNJUaFLSJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-76f839-dark.svg"><img alt="Bongo Bong · Rene Rodrigezz, Jean Juan, DON SANDRO" src="assets/track-2-76f839-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4ZtKSaX5nWnu0aMxa1G20e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-76f839-dark.svg"><img alt="Postman · Akros" src="assets/track-3-76f839-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7JBRIB1jEfVA3Ht06F6Ytr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-76f839-dark.svg"><img alt="DOING THIS FOR ME (SPED UP) · bystander, emerge" src="assets/track-4-76f839-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6cIYbrD4X9gzm9kthSZVLy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-76f839-dark.svg"><img alt="Where We Belong · ShadowStep, Nova Whisper" src="assets/track-5-76f839-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0jP026rAZNwKyzOKPAGEeQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-76f839-dark.svg"><img alt="Babydoll - TECHNO · DAXTX" src="assets/track-6-76f839-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,688 commits</summary>
+<summary><b>2026</b> · 3,690 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 744 commits</summary>
+<summary>December 2026 · 746 commits</summary>
 <br>
 
 <picture>
