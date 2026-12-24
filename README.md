@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-34341c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-34341c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0nPRRrlZk8rZsnTb5AsMW9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-34341c-dark.svg"><img alt="I Don&#39;t Even Like You · LUM!X" src="assets/track-0-34341c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/07OnvK3iYR81XhERwhZfhA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-34341c-dark.svg"><img alt="Let Me Go · TOPFLOOR" src="assets/track-1-34341c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5eJDURIMywoJ69TembbwQp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-34341c-dark.svg"><img alt="Self Aware - Techno · FUTURAMI" src="assets/track-2-34341c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1TvCFECySQJejesGb5Ora0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-34341c-dark.svg"><img alt="I Tremble · BASS DRIFTER" src="assets/track-3-34341c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5XXqbLNU37yCCh0IepBFgG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-34341c-dark.svg"><img alt="The Anthem (White House) · White House" src="assets/track-4-34341c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/52J5G1z4DN0EWeAVsW7Uob"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-34341c-dark.svg"><img alt="NOW IT&#39;S GONE - ELY OAKS REMIX · IN PARALLEL, Ely Oaks" src="assets/track-5-34341c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7vrwYefwNbruKOEHMt4ytU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-34341c-dark.svg"><img alt="Pretty · Schleini" src="assets/track-6-34341c-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-b658e1-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-b658e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3eh8mblaSUb8n3PnvmRyyy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-b658e1-dark.svg"><img alt="Rock That Body · Techno Mike" src="assets/track-0-b658e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0aCCUVKEAKFYGsUJDrIRsk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-b658e1-dark.svg"><img alt="Stand Your Ground · Akros" src="assets/track-1-b658e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6TJjoT02x2CMmWtYc4z3XD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-b658e1-dark.svg"><img alt="CHASING HIGHS - TECHNO · TECHNO N TEQUILLA, chloe evee" src="assets/track-2-b658e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/59CEoxNV1hGBKEctnj8Pyj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-b658e1-dark.svg"><img alt="Chemical Light · UK AUX &amp; UK ARYA (Duo)" src="assets/track-3-b658e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5hGpFD1EqMLwWN3FoYncpo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-b658e1-dark.svg"><img alt="Echoes · YUNIQUE." src="assets/track-4-b658e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5KBM1vB9oIFyw95YgAfRbN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-b658e1-dark.svg"><img alt="Babydoll · Ely Oaks" src="assets/track-5-b658e1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7dhEkiWhI2uQE2voVWlej9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-b658e1-dark.svg"><img alt="Shower (Techno) · ΛTLΛS, EQRIC" src="assets/track-6-b658e1-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,680 commits</summary>
+<summary><b>2026</b> · 3,682 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 736 commits</summary>
+<summary>December 2026 · 738 commits</summary>
 <br>
 
 <picture>
