@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1f8e69-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1f8e69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7K4xma9MtF0NL7sgxyEka6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1f8e69-dark.svg"><img alt="Middle of Mountains · Nathan" src="assets/track-0-1f8e69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4FOdgYVV5xaMjY0NCZoFEu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1f8e69-dark.svg"><img alt="Hold My Breath · Albi, Oaks" src="assets/track-1-1f8e69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7bkDb5gGvNSD9U61pxmbt2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1f8e69-dark.svg"><img alt="All That We Need - Speed Up · LAVISH" src="assets/track-2-1f8e69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7bkDb5gGvNSD9U61pxmbt2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1f8e69-dark.svg"><img alt="All That We Need - Speed Up · LAVISH" src="assets/track-3-1f8e69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7vWkkgBXPU3yFG9fh9iqDA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1f8e69-dark.svg"><img alt="YOU TOOK MY HEART · HMWME" src="assets/track-4-1f8e69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2hH1hb5wEZF4khL2voO9gF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1f8e69-dark.svg"><img alt="Gotta Be Over · Merlin" src="assets/track-5-1f8e69-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6ilevjTuIVGyRkS6xDumYP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1f8e69-dark.svg"><img alt="Disparate Youth · Danell Arma" src="assets/track-6-1f8e69-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-222114-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-222114-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4SYl4HWSqXB5OnyeKgclgM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-222114-dark.svg"><img alt="Dark Horse x Memories · studiojenna" src="assets/track-0-222114-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6xupcsJHo3wW2tSVKwu4mf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-222114-dark.svg"><img alt="Self Aware · LUM!X" src="assets/track-1-222114-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7K4xma9MtF0NL7sgxyEka6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-222114-dark.svg"><img alt="Middle of Mountains · Nathan" src="assets/track-2-222114-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4FOdgYVV5xaMjY0NCZoFEu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-222114-dark.svg"><img alt="Hold My Breath · Albi, Oaks" src="assets/track-3-222114-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bkDb5gGvNSD9U61pxmbt2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-222114-dark.svg"><img alt="All That We Need - Speed Up · LAVISH" src="assets/track-4-222114-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bkDb5gGvNSD9U61pxmbt2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-222114-dark.svg"><img alt="All That We Need - Speed Up · LAVISH" src="assets/track-5-222114-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7vWkkgBXPU3yFG9fh9iqDA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-222114-dark.svg"><img alt="YOU TOOK MY HEART · HMWME" src="assets/track-6-222114-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,698 commits</summary>
+<summary><b>2026</b> · 3,699 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 754 commits</summary>
+<summary>December 2026 · 755 commits</summary>
 <br>
 
 <picture>
