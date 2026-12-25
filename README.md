@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-041c33-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-041c33-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7seWTRRSUDaxSAq1m7QPFh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-041c33-dark.svg"><img alt="time to turn it right - sped up · bbygirl" src="assets/track-0-041c33-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6f8GnHj4aba7zYZKwYL1J2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-041c33-dark.svg"><img alt="forever · iilliaa" src="assets/track-1-041c33-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0zCV5emcuD2htDhwe5tKmZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-041c33-dark.svg"><img alt="Running Nights [Jugende Remix] · MVCA, Julien Pockrandt, Jugende" src="assets/track-2-041c33-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2oG0H6QaOfGNrVwtVeO3Pw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-041c33-dark.svg"><img alt="Collapz · Guala" src="assets/track-3-041c33-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6MFCvyrlmoXPgVX2tzmjfD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-041c33-dark.svg"><img alt="Fever Dream Kerosene · Its Jakes" src="assets/track-4-041c33-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4KlCHK1Hs8kLeCWdlyBplx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-041c33-dark.svg"><img alt="Housewife · DAXTX" src="assets/track-5-041c33-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4KlCHK1Hs8kLeCWdlyBplx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-041c33-dark.svg"><img alt="Housewife · DAXTX" src="assets/track-6-041c33-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3898e0-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3898e0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5leHWyGGcGHxoSQix9qNwV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3898e0-dark.svg"><img alt="Kiss Me · Harry T, BBYx" src="assets/track-0-3898e0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7seWTRRSUDaxSAq1m7QPFh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3898e0-dark.svg"><img alt="time to turn it right - sped up · bbygirl" src="assets/track-1-3898e0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6f8GnHj4aba7zYZKwYL1J2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3898e0-dark.svg"><img alt="forever · iilliaa" src="assets/track-2-3898e0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0zCV5emcuD2htDhwe5tKmZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3898e0-dark.svg"><img alt="Running Nights [Jugende Remix] · MVCA, Julien Pockrandt, Jugende" src="assets/track-3-3898e0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2oG0H6QaOfGNrVwtVeO3Pw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3898e0-dark.svg"><img alt="Collapz · Guala" src="assets/track-4-3898e0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6MFCvyrlmoXPgVX2tzmjfD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3898e0-dark.svg"><img alt="Fever Dream Kerosene · Its Jakes" src="assets/track-5-3898e0-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4KlCHK1Hs8kLeCWdlyBplx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3898e0-dark.svg"><img alt="Housewife · DAXTX" src="assets/track-6-3898e0-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,709 commits</summary>
+<summary><b>2026</b> · 3,710 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 765 commits</summary>
+<summary>December 2026 · 766 commits</summary>
 <br>
 
 <picture>
