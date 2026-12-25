@@ -50,6 +50,8 @@ export async function fetchLimits(retried = false) {
     if (!res.ok) { console.log(`limits: HTTP ${res.status}`); return null; }
     const d = await res.json();
     const out = { at: new Date().toISOString(), fiveHour: win(d.five_hour), sevenDay: win(d.seven_day) };
+    // Date the Claude Code sign-in ends (refresh token expiry; fixed, not moved by renewals). After it, sign in once again.
+    try { const r = Number(JSON.parse(readFileSync(CRED, 'utf8'))?.claudeAiOauth?.refreshTokenExpiresAt); if (r) out.loginExpiresAt = new Date(r).toISOString(); } catch { /* optional */ }
     if (d.seven_day_opus) out.sevenDayOpus = win(d.seven_day_opus);
     if (d.seven_day_sonnet) out.sevenDaySonnet = win(d.seven_day_sonnet);
     return out.fiveHour || out.sevenDay ? out : null;
