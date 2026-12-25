@@ -15,10 +15,29 @@ function ccVersion() {
   catch { return '2.1.0'; }
 }
 
+// The OAuth access token lasts a few hours. When Claude Code is not used on this PC it is not renewed,
+// so the API calls below fail with 401. Let Claude Code renew it itself: one tiny non-interactive call
+// (Haiku, no tools, no saved session; about 4k tokens, under $0.001), only when the token has expired.
+// Never reads the refresh token and never writes the credentials file itself.
+const expiresAt = () => { try { return Number(JSON.parse(readFileSync(CRED, 'utf8'))?.claudeAiOauth?.expiresAt) || 0; } catch { return 0; } };
+export function ensureFreshToken(force = false) {
+  if (!existsSync(CRED)) return false;
+  if (!force && expiresAt() > Date.now() + 5 * 60 * 1000) return true;
+  try {
+    execSync('claude -p ok --model haiku --max-turns 1 --tools "" --strict-mcp-config --no-session-persistence --system-prompt "Reply ok."',
+      { timeout: 180000, stdio: 'ignore', windowsHide: true });
+  } catch { /* checked below */ }
+  const ok = expiresAt() > Date.now();
+  if (!ok) console.log('claude token: expired and could not be renewed; open Claude Code once on this PC');
+  else console.log('claude token: renewed by Claude Code');
+  return ok;
+}
+
 const win = (w) => (w && typeof w === 'object' ? { pct: Math.round((Number(w.utilization) || 0) * 10) / 10, resetsAt: w.resets_at || null } : null);
 
-export async function fetchLimits() {
+export async function fetchLimits(retried = false) {
   if (!existsSync(CRED)) return null;
+  ensureFreshToken();
   let token;
   try { token = JSON.parse(readFileSync(CRED, 'utf8'))?.claudeAiOauth?.accessToken; } catch { return null; }
   if (!token) return null;
@@ -27,6 +46,7 @@ export async function fetchLimits() {
       headers: { Authorization: `Bearer ${token}`, 'anthropic-beta': 'oauth-2025-04-20', 'User-Agent': `claude-code/${ccVersion()}`, Accept: 'application/json' },
       signal: AbortSignal.timeout(15000),
     });
+    if (res.status === 401 && !retried && ensureFreshToken(true)) return fetchLimits(true);
     if (!res.ok) { console.log(`limits: HTTP ${res.status}`); return null; }
     const d = await res.json();
     const out = { at: new Date().toISOString(), fiveHour: win(d.five_hour), sevenDay: win(d.seven_day) };

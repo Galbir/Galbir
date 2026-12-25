@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { homedir } from 'node:os';
 import { pathToFileURL } from 'node:url';
+import { ensureFreshToken } from './claude-limits.mjs';
 
 // Leave empty to include every project you have joined; or list ids to pin the set.
 const projects = [
@@ -28,11 +29,14 @@ async function get(url, h) {
   return res.json();
 }
 
-export async function fetchProjectsUsage() {
+export async function fetchProjectsUsage(retried = false) {
+  ensureFreshToken();
   const h = headers();
   let list = projects;
   if (!list.length) {
-    const j = await get(`${API}?scope=joined&include_archived=true&limit=200`, h);
+    let j;
+    try { j = await get(`${API}?scope=joined&include_archived=true&limit=200`, h); }
+    catch (e) { if (!retried && /HTTP 401/.test(e.message) && ensureFreshToken(true)) return fetchProjectsUsage(true); throw e; }
     list = (j.data || []).map((c) => ({ id: c.id, name: c.name, icon: c.icon || null, color: c.color || null, lastActive: c.last_activity_at || c.last_message_at || c.updated_at || null }));
   }
   const at = new Date().toISOString();
