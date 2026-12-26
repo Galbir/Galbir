@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-b418cd-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-b418cd-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2XMpj3bqDIa9IBYHvWgAFY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-b418cd-dark.svg"><img alt="COLOUR MY HEART · HMWME" src="assets/track-0-b418cd-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7HhEt94NDY99LtWUeNwbLh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-b418cd-dark.svg"><img alt="you feel like home · iilliaa, sadagain" src="assets/track-1-b418cd-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1UgdbBodMzelhIKzUI87sU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-b418cd-dark.svg"><img alt="Starz (DnB Remix) · Marz Fay, Gravagerz" src="assets/track-2-b418cd-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5QUQKfOB6b9rIIYT9RVbdp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-b418cd-dark.svg"><img alt="Fly High · Toby Romeo" src="assets/track-3-b418cd-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3iAjg1qlJ4QIlC1cDxzoD7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-b418cd-dark.svg"><img alt="Cry · OSVISS" src="assets/track-4-b418cd-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1OWrFn5ZO6K9aMpPZ3YCtE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-b418cd-dark.svg"><img alt="Echo In The Night · Manaawa, Cole Morehead" src="assets/track-5-b418cd-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3rTNuPByvFOzfkZ4lmqqRb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-b418cd-dark.svg"><img alt="disparity · FoxTune" src="assets/track-6-b418cd-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-082e80-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-082e80-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6XHUtuq6uXV1ZYgDhRbuNL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-082e80-dark.svg"><img alt="Lucky N7 · Iyam Fine" src="assets/track-0-082e80-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2XMpj3bqDIa9IBYHvWgAFY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-082e80-dark.svg"><img alt="COLOUR MY HEART · HMWME" src="assets/track-1-082e80-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7HhEt94NDY99LtWUeNwbLh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-082e80-dark.svg"><img alt="you feel like home · iilliaa, sadagain" src="assets/track-2-082e80-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1UgdbBodMzelhIKzUI87sU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-082e80-dark.svg"><img alt="Starz (DnB Remix) · Marz Fay, Gravagerz" src="assets/track-3-082e80-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5QUQKfOB6b9rIIYT9RVbdp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-082e80-dark.svg"><img alt="Fly High · Toby Romeo" src="assets/track-4-082e80-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3iAjg1qlJ4QIlC1cDxzoD7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-082e80-dark.svg"><img alt="Cry · OSVISS" src="assets/track-5-082e80-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1OWrFn5ZO6K9aMpPZ3YCtE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-082e80-dark.svg"><img alt="Echo In The Night · Manaawa, Cole Morehead" src="assets/track-6-082e80-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,782 commits</summary>
+<summary><b>2026</b> · 3,784 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 838 commits</summary>
+<summary>December 2026 · 840 commits</summary>
 <br>
 
 <picture>
