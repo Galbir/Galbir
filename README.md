@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-082e80-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-082e80-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6XHUtuq6uXV1ZYgDhRbuNL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-082e80-dark.svg"><img alt="Lucky N7 · Iyam Fine" src="assets/track-0-082e80-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2XMpj3bqDIa9IBYHvWgAFY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-082e80-dark.svg"><img alt="COLOUR MY HEART · HMWME" src="assets/track-1-082e80-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7HhEt94NDY99LtWUeNwbLh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-082e80-dark.svg"><img alt="you feel like home · iilliaa, sadagain" src="assets/track-2-082e80-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1UgdbBodMzelhIKzUI87sU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-082e80-dark.svg"><img alt="Starz (DnB Remix) · Marz Fay, Gravagerz" src="assets/track-3-082e80-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5QUQKfOB6b9rIIYT9RVbdp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-082e80-dark.svg"><img alt="Fly High · Toby Romeo" src="assets/track-4-082e80-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3iAjg1qlJ4QIlC1cDxzoD7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-082e80-dark.svg"><img alt="Cry · OSVISS" src="assets/track-5-082e80-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1OWrFn5ZO6K9aMpPZ3YCtE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-082e80-dark.svg"><img alt="Echo In The Night · Manaawa, Cole Morehead" src="assets/track-6-082e80-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-07fd7b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5duVr8P4QByYmuK5gV4pvm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-07fd7b-dark.svg"><img alt="Sweet Dreams · Blair Muir" src="assets/track-0-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3sJq4loLuZCHCnh447VGkr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-07fd7b-dark.svg"><img alt="Time Of My Life · NONSENSE" src="assets/track-1-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4Nh7Umpl8YPFPcggcby6JW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-07fd7b-dark.svg"><img alt="Runaway (U &amp; I) · Ian Asher, Galantis" src="assets/track-2-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4x55zV7Kj0yrbVyO395FGX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-07fd7b-dark.svg"><img alt="Ho Hey · Gravagerz" src="assets/track-3-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4LRQcQ2buROhf1fVAF79B7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-07fd7b-dark.svg"><img alt="Faded · Gang Speed" src="assets/track-4-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7dX72nBWi8thmjq0JI8EBk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-07fd7b-dark.svg"><img alt="Reasons · LAVINIA, Ely Oaks" src="assets/track-5-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5rEel71Io6fbuaNtwTf5Dm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-07fd7b-dark.svg"><img alt="Koka Kola · Ely Oaks" src="assets/track-6-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,882 commits</summary>
+<summary><b>2026</b> · 3,885 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 938 commits</summary>
+<summary>December 2026 · 941 commits</summary>
 <br>
 
 <picture>
