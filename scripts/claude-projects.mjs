@@ -77,36 +77,50 @@ function timelineHeaders() {
   };
 }
 
-// Returns { 'YYYY-MM-DD': count } for today and yesterday; throws on failure.
-export async function fetchProjectsPrompts() {
+// Returns { 'YYYY-MM-DD': count } for the last `days` days (the sync uses 2: today and yesterday);
+// throws on failure. After the call, promptsReachedSince is the earliest day counted completely.
+export let promptsReachedSince = null;
+export async function fetchProjectsPrompts(days = 2) {
   ensureFreshToken();
   const h = timelineHeaders();
-  const today = day(Date.now()), yesterday = day(Date.now() - 864e5);
-  const counts = { [yesterday]: 0, [today]: 0 };
+  const yesterday = day(Date.now() - (days - 1) * 864e5); // earliest day counted
+  const counts = {};
+  for (let i = days - 1; i >= 0; i--) counts[day(Date.now() - i * 864e5)] = 0;
+  let reached = yesterday;
+  const maxPages = days > 2 ? 50 : 5;
   const human = (m) => !!m.author_account_id;
   const bump = (m) => { const d = day(m.created_at); if (d in counts && human(m)) counts[d]++; };
   const chans = (await get(`${API}?scope=joined&include_archived=true&limit=200`, h)).data || [];
   for (const c of chans) {
     const last = c.last_activity_at || c.last_message_at || c.updated_at;
-    if (last && day(last) < yesterday) continue; // nothing new since before yesterday
+    if (last && day(last) < yesterday) continue; // nothing new in the window
     const base = `${API}/${encodeURIComponent(c.id)}`;
     const msgs = [];
     let cursor = '';
-    for (let page = 0; page < 5; page++) {
+    for (let page = 0; page < maxPages; page++) {
       const j = await get(`${base}/timeline?limit=200&newest_first=true&omit_display_fields=true${cursor ? '&cursor=' + encodeURIComponent(cursor) : ''}`, h);
       const data = j.data || [];
       msgs.push(...data);
       if (!j.next_cursor || !data.length || day(data.at(-1).created_at) < yesterday) break;
+      if (page === maxPages - 1) { const d = day(Date.parse(data.at(-1).created_at) + 864e5); if (d > reached) reached = d; } // ran out of pages
       cursor = j.next_cursor;
     }
     msgs.forEach(bump);
     // thread replies are not in the timeline; read threads with replies started in the last 7 days
-    for (const r of msgs.filter((m) => Number(m.reply_count) > 0 && Date.now() - Date.parse(m.created_at) < 7 * 864e5)) {
+    for (const r of msgs.filter((m) => Number(m.reply_count) > 0 && Date.now() - Date.parse(m.created_at) < (days + 7) * 864e5)) {
       const t = await get(`${base}/threads/${encodeURIComponent(r.id)}?limit=200`, h);
       (t.data || []).filter((m) => m.id !== r.id).forEach(bump);
     }
   }
+  promptsReachedSince = reached;
   return counts;
+}
+
+// Earliest day a 30-day series covers completely: the stored value, but never before the oldest kept day.
+export function sinceOf(series = {}, stored = null) {
+  const first = Object.keys(series).sort()[0] || null;
+  if (!stored) return first;
+  return first && first > stored ? first : stored;
 }
 
 // Merge fresh counts into the stored ones: keep 30 days, never lower a stored value.
@@ -150,11 +164,12 @@ if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
     const fresh = await fetchProjectsUsage();
     const cur = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : {};
     cur.projectsUsage = { ...(cur.projectsUsage || {}), ...fresh };
-    try { cur.projectsTokens = accrueProjectsTokens(cur.projectsTokens); cur.projectsTokensAt = new Date().toISOString(); }
+    try { cur.projectsTokens = accrueProjectsTokens(cur.projectsTokens); cur.projectsTokensAt = new Date().toISOString(); cur.projectsTokensSince = sinceOf(cur.projectsTokens, cur.projectsTokensSince); }
     catch (e) { console.log(`projects tokens: ${e.message}; kept previous counts`); }
     try {
       cur.projectsPrompts = mergeProjectsPrompts(cur.projectsPrompts, await fetchProjectsPrompts());
       cur.projectsPromptsAt = new Date().toISOString();
+      cur.projectsPromptsSince = sinceOf(cur.projectsPrompts, cur.projectsPromptsSince);
     } catch (e) { console.log(`projects prompts: ${e.message}; kept previous counts`); }
     writeFileSync(OUT, JSON.stringify(cur));
     console.log({ projects: Object.keys(cur.projectsUsage).length, projectsTokens: cur.projectsTokens, projectsPrompts: cur.projectsPrompts, projectsPromptsAt: cur.projectsPromptsAt });

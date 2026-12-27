@@ -6,7 +6,7 @@ import { createInterface } from 'node:readline';
 import { join } from 'node:path';
 import { homedir } from 'node:os';
 import { fetchLimits, fetchApi } from './claude-limits.mjs';
-import { fetchProjectsUsage, fetchProjectsPrompts, mergeProjectsPrompts, accrueProjectsTokens } from './claude-projects.mjs';
+import { fetchProjectsUsage, fetchProjectsPrompts, mergeProjectsPrompts, accrueProjectsTokens, sinceOf } from './claude-projects.mjs';
 
 const ROOT = process.env.CLAUDE_PROJECTS_DIR || join(homedir(), '.claude', 'projects');
 const OUT = 'docs/claude.json';
@@ -104,10 +104,10 @@ if (api) out.api = api;
 const projectsUsage = await fetchProjectsUsage().catch(() => null);
 if (projectsUsage && Object.keys(projectsUsage).length) out.projectsUsage = { ...(prev.projectsUsage || {}), ...projectsUsage };
 else if (prev.projectsUsage) out.projectsUsage = prev.projectsUsage;
-try { out.projectsTokens = accrueProjectsTokens(prev.projectsTokens); out.projectsTokensAt = new Date().toISOString(); }
-catch (e) { console.log(`projects tokens: ${e.message}; kept previous counts`); if (prev.projectsTokens) { out.projectsTokens = prev.projectsTokens; out.projectsTokensAt = prev.projectsTokensAt; } }
-try { out.projectsPrompts = mergeProjectsPrompts(prev.projectsPrompts, await fetchProjectsPrompts()); out.projectsPromptsAt = new Date().toISOString(); }
-catch (e) { console.log(`projects prompts: ${e.message}; kept previous counts`); if (prev.projectsPrompts) { out.projectsPrompts = prev.projectsPrompts; out.projectsPromptsAt = prev.projectsPromptsAt; } }
+try { out.projectsTokens = accrueProjectsTokens(prev.projectsTokens); out.projectsTokensAt = new Date().toISOString(); out.projectsTokensSince = sinceOf(out.projectsTokens, prev.projectsTokensSince); }
+catch (e) { console.log(`projects tokens: ${e.message}; kept previous counts`); if (prev.projectsTokens) { out.projectsTokens = prev.projectsTokens; out.projectsTokensAt = prev.projectsTokensAt; out.projectsTokensSince = prev.projectsTokensSince; } }
+try { out.projectsPrompts = mergeProjectsPrompts(prev.projectsPrompts, await fetchProjectsPrompts()); out.projectsPromptsAt = new Date().toISOString(); out.projectsPromptsSince = sinceOf(out.projectsPrompts, prev.projectsPromptsSince); }
+catch (e) { console.log(`projects prompts: ${e.message}; kept previous counts`); if (prev.projectsPrompts) { out.projectsPrompts = prev.projectsPrompts; out.projectsPromptsAt = prev.projectsPromptsAt; out.projectsPromptsSince = prev.projectsPromptsSince; } }
 out.totals.toolCalls = sum((d) => Object.values(d.tl || {}).reduce((s, c) => s + c, 0));
 mkdirSync('docs', { recursive: true });
 // leave the file untouched when nothing changed, so hourly runs do not create empty commits
