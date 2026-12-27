@@ -1,8 +1,8 @@
 // Token usage of Claude Code Projects (cloud threads), the numbers shown in Project settings > Usage.
 // Reads GET https://api.anthropic.com/v1/code/channels/<chan_id>/usage with the OAuth token from
 // ~/.claude/.credentials.json. The token is only read and never written anywhere.
-// Run: node scripts/claude-projects.mjs  -> patches `projectsUsage` and `projectsPrompts` into docs/claude.json.
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+// Run: node scripts/claude-projects.mjs  -> patches `projectsUsage`, `projectsTokens` and `projectsPrompts` into docs/claude.json.
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { homedir } from 'node:os';
 import { pathToFileURL } from 'node:url';
@@ -29,6 +29,9 @@ async function get(url, h) {
   return res.json();
 }
 
+// Per-session totals seen by the last fetchProjectsUsage() call, for accrueProjectsTokens().
+let sessionTotals = {};
+
 export async function fetchProjectsUsage(retried = false) {
   ensureFreshToken();
   const h = headers();
@@ -41,9 +44,13 @@ export async function fetchProjectsUsage(retried = false) {
   }
   const at = new Date().toISOString();
   const out = {};
+  sessionTotals = {};
   for (const p of list) {
     try {
-      const u = (await get(`${API}/${encodeURIComponent(p.id)}/usage`, h)).totals || {};
+      const j = await get(`${API}/${encodeURIComponent(p.id)}/usage?top_limit=50`, h);
+      const u = j.totals || {};
+      const sess = j.breakdown?.sessions?.length ? j.breakdown.sessions : [...(j.top_sessions || []), ...(j.channel_session ? [j.channel_session] : [])];
+      for (const x of sess) if (x?.session_id) sessionTotals[`${p.id}:${x.session_id}`] = n(x.usage?.total_tokens);
       out[p.id] = {
         name: p.name, icon: p.icon || null, color: p.color || null, lastActive: p.lastActive || null, at,
         input: n(u.input_tokens), output: n(u.output_tokens),
@@ -110,6 +117,32 @@ export function mergeProjectsPrompts(prev = {}, fresh = {}) {
   return Object.fromEntries(Object.entries(out).filter(([d]) => d >= oldest).sort(([a], [b]) => a.localeCompare(b)));
 }
 
+// ---- Tokens per day in Projects ----
+// A project's total is the sum over the sessions it still has; when a thread's session goes away its
+// tokens drop out of the total, so "total now - total this morning" undercounts (even goes negative).
+// Instead each sync adds, per session, how much it grew since the last sync (a new session counts in
+// full). Session ids stay in a local state file (.cache/, not committed); docs/claude.json gets only
+// integers per day: projectsTokens { 'YYYY-MM-DD': tokens }, Europe/Bucharest days, 30 days kept.
+const STATE = '.cache/projects-sessions.json';
+export function accrueProjectsTokens(prev = {}) {
+  const now = sessionTotals;
+  if (!Object.keys(now).length) throw new Error('no session totals (usage fetch failed)');
+  let state = null;
+  try { state = JSON.parse(readFileSync(STATE, 'utf8')); } catch { /* first run */ }
+  const seen = state?.seen || {};
+  let delta = 0;
+  if (state) for (const [k, t] of Object.entries(now)) delta += Math.max(0, t - (seen[k]?.t ?? 0));
+  const at = Date.now();
+  for (const [k, t] of Object.entries(now)) seen[k] = { t: Math.max(t, seen[k]?.t ?? 0), at };
+  for (const [k, v] of Object.entries(seen)) if (at - v.at > 30 * 864e5) delete seen[k];
+  mkdirSync('.cache', { recursive: true });
+  writeFileSync(STATE, JSON.stringify({ seen }));
+  const today = day(at);
+  const out = { ...prev, [today]: (Number(prev[today]) || 0) + delta };
+  const oldest = day(at - 29 * 864e5);
+  return Object.fromEntries(Object.entries(out).filter(([d]) => d >= oldest).sort(([a], [b]) => a.localeCompare(b)));
+}
+
 // run directly: patch projectsUsage into docs/claude.json, keeping the last good value per project
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   const OUT = 'docs/claude.json';
@@ -117,11 +150,13 @@ if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
     const fresh = await fetchProjectsUsage();
     const cur = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : {};
     cur.projectsUsage = { ...(cur.projectsUsage || {}), ...fresh };
+    try { cur.projectsTokens = accrueProjectsTokens(cur.projectsTokens); cur.projectsTokensAt = new Date().toISOString(); }
+    catch (e) { console.log(`projects tokens: ${e.message}; kept previous counts`); }
     try {
       cur.projectsPrompts = mergeProjectsPrompts(cur.projectsPrompts, await fetchProjectsPrompts());
       cur.projectsPromptsAt = new Date().toISOString();
     } catch (e) { console.log(`projects prompts: ${e.message}; kept previous counts`); }
     writeFileSync(OUT, JSON.stringify(cur));
-    console.log({ projects: Object.keys(cur.projectsUsage).length, projectsPrompts: cur.projectsPrompts, projectsPromptsAt: cur.projectsPromptsAt });
+    console.log({ projects: Object.keys(cur.projectsUsage).length, projectsTokens: cur.projectsTokens, projectsPrompts: cur.projectsPrompts, projectsPromptsAt: cur.projectsPromptsAt });
   } catch (e) { console.log(`projects: ${e.message}; nothing written`); }
 }
