@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-07fd7b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5duVr8P4QByYmuK5gV4pvm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-07fd7b-dark.svg"><img alt="Sweet Dreams · Blair Muir" src="assets/track-0-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3sJq4loLuZCHCnh447VGkr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-07fd7b-dark.svg"><img alt="Time Of My Life · NONSENSE" src="assets/track-1-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4Nh7Umpl8YPFPcggcby6JW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-07fd7b-dark.svg"><img alt="Runaway (U &amp; I) · Ian Asher, Galantis" src="assets/track-2-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4x55zV7Kj0yrbVyO395FGX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-07fd7b-dark.svg"><img alt="Ho Hey · Gravagerz" src="assets/track-3-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4LRQcQ2buROhf1fVAF79B7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-07fd7b-dark.svg"><img alt="Faded · Gang Speed" src="assets/track-4-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7dX72nBWi8thmjq0JI8EBk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-07fd7b-dark.svg"><img alt="Reasons · LAVINIA, Ely Oaks" src="assets/track-5-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5rEel71Io6fbuaNtwTf5Dm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-07fd7b-dark.svg"><img alt="Koka Kola · Ely Oaks" src="assets/track-6-07fd7b-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-87439a-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-87439a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0eFqPUbuiobmOEiotEFxGy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-87439a-dark.svg"><img alt="R 2 ME · BL3SS, Tchami" src="assets/track-0-87439a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5duVr8P4QByYmuK5gV4pvm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-87439a-dark.svg"><img alt="Sweet Dreams · Blair Muir" src="assets/track-1-87439a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3sJq4loLuZCHCnh447VGkr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-87439a-dark.svg"><img alt="Time Of My Life · NONSENSE" src="assets/track-2-87439a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4Nh7Umpl8YPFPcggcby6JW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-87439a-dark.svg"><img alt="Runaway (U &amp; I) · Ian Asher, Galantis" src="assets/track-3-87439a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4x55zV7Kj0yrbVyO395FGX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-87439a-dark.svg"><img alt="Ho Hey · Gravagerz" src="assets/track-4-87439a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4LRQcQ2buROhf1fVAF79B7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-87439a-dark.svg"><img alt="Faded · Gang Speed" src="assets/track-5-87439a-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7dX72nBWi8thmjq0JI8EBk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-87439a-dark.svg"><img alt="Reasons · LAVINIA, Ely Oaks" src="assets/track-6-87439a-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,885 commits</summary>
+<summary><b>2026</b> · 3,889 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 941 commits</summary>
+<summary>December 2026 · 945 commits</summary>
 <br>
 
 <picture>
