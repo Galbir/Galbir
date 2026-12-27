@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-0bafff-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-0bafff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2350Kvo0VQ68ZThDU7HlZX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-0bafff-dark.svg"><img alt="Summer On Repeat · GOGGI" src="assets/track-0-0bafff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3YOkRTqknv92aUyOXcTxVg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-0bafff-dark.svg"><img alt="Can&#39;t Forget You · LUM!X, Lucas &amp; Steve" src="assets/track-1-0bafff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0hSU77xrJln8H28BKrSx4R"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-0bafff-dark.svg"><img alt="All of the Lights · Robert Falcon, Caro van Ee" src="assets/track-2-0bafff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6Ya1WHQb2CNpg52ldsNCs5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-0bafff-dark.svg"><img alt="Never Going Home - Toby Romeo Remix · Kungs, Toby Romeo" src="assets/track-3-0bafff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6ZorLNYsF1KjjV9M2OSxAF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-0bafff-dark.svg"><img alt="Out My Head · Topic, A7S" src="assets/track-4-0bafff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/67aNGns9ZH1jm6nruyzBGU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-0bafff-dark.svg"><img alt="Lullaby · BENNETT" src="assets/track-5-0bafff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6vVxFWhXB9oldqCMojNYIt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-0bafff-dark.svg"><img alt="7 in the club · LAVINIA, Ely Oaks" src="assets/track-6-0bafff-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-10c996-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-10c996-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7K1BLb6MpvKuGEPpHw35mO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-10c996-dark.svg"><img alt="Never Going Home Tonight (feat. Madison Love) · David Guetta, Alesso, Madison Love" src="assets/track-0-10c996-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2bbsTQxeYhOTqypwcciGKe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-10c996-dark.svg"><img alt="DELIRIUM - SPED UP · Elley Duhé" src="assets/track-1-10c996-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3GqL6znvuvpQR0x7ios7jS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-10c996-dark.svg"><img alt="All I Know (with Khalid) - Ely Oaks Remix · Rudimental, Khalid, Ely Oaks" src="assets/track-2-10c996-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2gdFB07Ib7uLZYRzLiSRNs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-10c996-dark.svg"><img alt="Better Now · ALEXYS, Strn." src="assets/track-3-10c996-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/47KS94XrovmyIELQnxnHaw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-10c996-dark.svg"><img alt="Here In Your Arms - Ely Oaks Remix · Nathan Dawe, Abi Flynn, Ely Oaks" src="assets/track-4-10c996-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3BKSZRlYdfQejXa5VNsgtO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-10c996-dark.svg"><img alt="Disturbia · Blair Muir" src="assets/track-5-10c996-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0zfeDS0MC8u1JT3gKiPrcw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-10c996-dark.svg"><img alt="Call It Love · felix jaehn, Ray Dalton" src="assets/track-6-10c996-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 3,959 commits</summary>
+<summary><b>2026</b> · 3,963 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,015 commits</summary>
+<summary>December 2026 · 1,019 commits</summary>
 <br>
 
 <picture>
