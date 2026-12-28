@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ca0dea-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0lhoVR74o44bq2HGPNEviO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ca0dea-dark.svg"><img alt="DANCE WITH SOMEBODY (TECHNO) · TECHNO N TEQUILLA, chloe evee" src="assets/track-0-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5EpzGCcC2OYB4JqHADdSQy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ca0dea-dark.svg"><img alt="Life To Begin · BOVSKI" src="assets/track-1-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2v9ySfi8XwVEgoZou7yWLc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ca0dea-dark.svg"><img alt="COLOUR MY HEART - Sped Up · HMWME" src="assets/track-2-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0VQFB7SgdmNTniqLU9cgL7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ca0dea-dark.svg"><img alt="Same Thing · Ely Oaks, LAVINIA" src="assets/track-3-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7yWThuQJPb0a3V50g9sXl2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ca0dea-dark.svg"><img alt="YOU MAKE ME FEEL ALIVE · FoxTune" src="assets/track-4-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2E7AvgTYsaavMkKeH9TH6d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ca0dea-dark.svg"><img alt="ALREADY OVER IT · bystander, emerge" src="assets/track-5-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/16XAWyLqi6qGkbaMnH2TzF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ca0dea-dark.svg"><img alt="La La La - Techno Version · Astech" src="assets/track-6-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-53545b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-53545b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2sgbEfih4ClTQ13fo3zaOl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-53545b-dark.svg"><img alt="Why Do You Hate Me · CH4YN" src="assets/track-0-53545b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/49gwuv5k0Wuv7Y0VfHwsep"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-53545b-dark.svg"><img alt="Walk This Earth · missed." src="assets/track-1-53545b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/619ngieEnR2bM3SPeOpArS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-53545b-dark.svg"><img alt="My Heart · Akros, Unda" src="assets/track-2-53545b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2rVX1TsrEF5D9sD4O6kSA2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-53545b-dark.svg"><img alt="Falling · BOVSKI" src="assets/track-3-53545b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5liSIhAKv4SPYyUp7Q6QAs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-53545b-dark.svg"><img alt="my love tekkno · BananaCar" src="assets/track-4-53545b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/14V5wVAZqXit01rYatHB6J"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-53545b-dark.svg"><img alt="Spectrum (Say My Name) · Ely Oaks" src="assets/track-5-53545b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5M3xzovJtHaW5SpZ168Ydg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-53545b-dark.svg"><img alt="you left me on read · FoxTune, lekri" src="assets/track-6-53545b-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,112 commits</summary>
+<summary><b>2026</b> · 4,115 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,168 commits</summary>
+<summary>December 2026 · 1,171 commits</summary>
 <br>
 
 <picture>
