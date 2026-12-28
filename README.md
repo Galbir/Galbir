@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-95a273-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-95a273-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-95a273-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-0-95a273-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7bkDb5gGvNSD9U61pxmbt2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-95a273-dark.svg"><img alt="All That We Need - Speed Up · LAVISH" src="assets/track-1-95a273-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/477APgc9YFJWb5miIp87Vu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-95a273-dark.svg"><img alt="I need your kiss (iilliaa version) · sadagain, iilliaa" src="assets/track-2-95a273-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-95a273-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-3-95a273-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1hvOGZkTZkqGaUCbNtqFkm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-95a273-dark.svg"><img alt="Broke My Heart On Replay · CH4YN" src="assets/track-4-95a273-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5sKaFoKeqo2cz2ijiqF6OX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-95a273-dark.svg"><img alt="cross my heart · HMWME, bbybliss" src="assets/track-5-95a273-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3rDLhn6T1W0BPSyibS7k1L"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-95a273-dark.svg"><img alt="I Can Feel · Leony, Niklas Dee, VIZE" src="assets/track-6-95a273-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-dd2b55-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-dd2b55-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2rSimyLiVCXuz549VP8Xiq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-dd2b55-dark.svg"><img alt="Some Of Your Love · The Good Son, Jaxxtone" src="assets/track-0-dd2b55-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0A3BJfhYdE8BSOLMBjWlJJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-dd2b55-dark.svg"><img alt="Won&#39;t last, forever · Ford Chupik" src="assets/track-1-dd2b55-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1bBFxzDGyITloroyFHWVug"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-dd2b55-dark.svg"><img alt="These Days · Akros" src="assets/track-2-dd2b55-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-dd2b55-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-3-dd2b55-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bkDb5gGvNSD9U61pxmbt2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-dd2b55-dark.svg"><img alt="All That We Need - Speed Up · LAVISH" src="assets/track-4-dd2b55-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/477APgc9YFJWb5miIp87Vu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-dd2b55-dark.svg"><img alt="I need your kiss (iilliaa version) · sadagain, iilliaa" src="assets/track-5-dd2b55-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-dd2b55-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-6-dd2b55-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,120 commits</summary>
+<summary><b>2026</b> · 4,123 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,176 commits</summary>
+<summary>December 2026 · 1,179 commits</summary>
 <br>
 
 <picture>
