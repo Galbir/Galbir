@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c961f1-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c961f1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6sufQuCZMCfE7TF8vWKbrf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c961f1-dark.svg"><img alt="Break The Rules - TECHNO · DAXTX" src="assets/track-0-c961f1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5XXqbLNU37yCCh0IepBFgG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c961f1-dark.svg"><img alt="The Anthem (White House) · White House" src="assets/track-1-c961f1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6HbkY2GpucVoeGkU1J7vqh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c961f1-dark.svg"><img alt="BAD IDEAS (TEKKNO) (SLOWED + REVERB) · Clarke 99" src="assets/track-2-c961f1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2AntqrOAGgb5JecbPDkxbD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c961f1-dark.svg"><img alt="BAD IDEAS (TEKKNO) (SPED UP) · Clarke 99" src="assets/track-3-c961f1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c961f1-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-4-c961f1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5YMdRD2koM5OnM3nbsRJ6K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c961f1-dark.svg"><img alt="Bad Girl · Misdemeanor" src="assets/track-5-c961f1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/42xo0aegknayo9I764RoM1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c961f1-dark.svg"><img alt="BAD FOR ME · missed." src="assets/track-6-c961f1-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-469304-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-469304-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2Ne3Z7QaIv96tGyGwkYpN5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-469304-dark.svg"><img alt="Outro · YUNIQUE., Deso Latee, Laureta" src="assets/track-0-469304-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6t4FVeX8spb8nl3Eu4TcqT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-469304-dark.svg"><img alt="CIGARETTE DAYDREAMS · CHIEF" src="assets/track-1-469304-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1FJ4EgUAtiZ8ruj4ZW3Vsk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-469304-dark.svg"><img alt="Key To My Heart · BOVSKI" src="assets/track-2-469304-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4ewaOSkjBDXsi07rIizr2d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-469304-dark.svg"><img alt="New Soul · PdeX" src="assets/track-3-469304-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7MrRdAWVEmcZqnQfBiAmWp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-469304-dark.svg"><img alt="Sailor Moon · NONSENSE" src="assets/track-4-469304-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2gwwaKey9eBYYh5RRK39Xf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-469304-dark.svg"><img alt="Dumb Decisions · Ely Oaks, LAVINIA" src="assets/track-5-469304-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0ioP5NQ9LeSqPShk8XTcMc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-469304-dark.svg"><img alt="ALREADY OVER IT - SPED UP · bystander, emerge" src="assets/track-6-469304-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,093 commits</summary>
+<summary><b>2026</b> · 4,098 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,149 commits</summary>
+<summary>December 2026 · 1,154 commits</summary>
 <br>
 
 <picture>
