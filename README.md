@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1659ea-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1659ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/63QdSFwnvURHWrOA7s9Z3n"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1659ea-dark.svg"><img alt="LEAVEUALONE · Misdemeanor" src="assets/track-0-1659ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4q7BQHW9UcBST8umeukohE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1659ea-dark.svg"><img alt="Late Night Ibiza · Matway" src="assets/track-1-1659ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2wbhe8LPFebxFjgtp8nssU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1659ea-dark.svg"><img alt="Fever · KAOS" src="assets/track-2-1659ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7Kc2s5eqBH0SldduCxl41D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1659ea-dark.svg"><img alt="Somebody Told Me - sped up · TRFN" src="assets/track-3-1659ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1zTpXITOORPa5OUrc4G498"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1659ea-dark.svg"><img alt="Hide And Seek · Blura" src="assets/track-4-1659ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/679zOndXpsPhhMdBpJfBGw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1659ea-dark.svg"><img alt="Only Love Can Hurt Like This - Tekk Edit · YUNIQUE., Celle" src="assets/track-5-1659ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1738B8DYoTTsckdzjfr6iJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1659ea-dark.svg"><img alt="The Middle · The Chainsmokers, Crankdat" src="assets/track-6-1659ea-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f36846-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f36846-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5lPRXtYsUNWrMypmqiIgGY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f36846-dark.svg"><img alt="I Wanna Go · Ely Oaks, LAVINIA" src="assets/track-0-f36846-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5rEdF2xJLl40ncFFg6bo96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f36846-dark.svg"><img alt="Side Effect · HUTS, Amanda Collis" src="assets/track-1-f36846-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4J1PBlBUBgD8IMOlqTJ9Ys"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f36846-dark.svg"><img alt="I Don´t Mind · Akros" src="assets/track-2-f36846-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/78hfRYGI7x8bKoWcOzoocf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f36846-dark.svg"><img alt="Beautiful Life · Mattilo, Crooked Bangs" src="assets/track-3-f36846-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4tFHBnXdoMfIMs80HEdSMX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f36846-dark.svg"><img alt="Money On The Dash · LUCØ, Alice Gray" src="assets/track-4-f36846-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1FPGr8MEtD3PuSYIMPQcCi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f36846-dark.svg"><img alt="I Would Like · Gang Speed" src="assets/track-5-f36846-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/04CFffkZMDRBXrpKyBusry"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f36846-dark.svg"><img alt="The Hills · Blura" src="assets/track-6-f36846-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,077 commits</summary>
+<summary><b>2026</b> · 4,081 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,133 commits</summary>
+<summary>December 2026 · 1,137 commits</summary>
 <br>
 
 <picture>
