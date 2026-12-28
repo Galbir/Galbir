@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-fad015-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-fad015-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6I96oT2ZcOypVJkmqSujtr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-fad015-dark.svg"><img alt="Drugs I Like · nate band" src="assets/track-0-fad015-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0jxq5tdp6JAo1iIYM6BBow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-fad015-dark.svg"><img alt="No More Sorries · Kid Kobe" src="assets/track-1-fad015-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2Kyvw9yW0qNaZWwuYepfwt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-fad015-dark.svg"><img alt="LMB · newvo1d, visioner." src="assets/track-2-fad015-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0aCCUVKEAKFYGsUJDrIRsk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-fad015-dark.svg"><img alt="Stand Your Ground · Akros" src="assets/track-3-fad015-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6FRhhrCPKV49craqSPc05c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-fad015-dark.svg"><img alt="Airplane Mode (feat. Limbo) · BOVSKI, ALTA, Limbo" src="assets/track-4-fad015-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1fiu9Ef7G9V2mc64PwMMVu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-fad015-dark.svg"><img alt="Rausgehen · KaaCee, RECALL" src="assets/track-5-fad015-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/63Kmpyscqw048OExyjOekc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-fad015-dark.svg"><img alt="Back to Life · missed." src="assets/track-6-fad015-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ca0dea-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0lhoVR74o44bq2HGPNEviO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ca0dea-dark.svg"><img alt="DANCE WITH SOMEBODY (TECHNO) · TECHNO N TEQUILLA, chloe evee" src="assets/track-0-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5EpzGCcC2OYB4JqHADdSQy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ca0dea-dark.svg"><img alt="Life To Begin · BOVSKI" src="assets/track-1-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2v9ySfi8XwVEgoZou7yWLc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ca0dea-dark.svg"><img alt="COLOUR MY HEART - Sped Up · HMWME" src="assets/track-2-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0VQFB7SgdmNTniqLU9cgL7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ca0dea-dark.svg"><img alt="Same Thing · Ely Oaks, LAVINIA" src="assets/track-3-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7yWThuQJPb0a3V50g9sXl2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ca0dea-dark.svg"><img alt="YOU MAKE ME FEEL ALIVE · FoxTune" src="assets/track-4-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2E7AvgTYsaavMkKeH9TH6d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ca0dea-dark.svg"><img alt="ALREADY OVER IT · bystander, emerge" src="assets/track-5-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/16XAWyLqi6qGkbaMnH2TzF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ca0dea-dark.svg"><img alt="La La La - Techno Version · Astech" src="assets/track-6-ca0dea-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,108 commits</summary>
+<summary><b>2026</b> · 4,112 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,164 commits</summary>
+<summary>December 2026 · 1,168 commits</summary>
 <br>
 
 <picture>
