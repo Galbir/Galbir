@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-78c1b1-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-78c1b1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1ALr0DrAAO2AG2iYC4Hs4m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-78c1b1-dark.svg"><img alt="Around The World (Sped Up) · Niklas Dee, René Miller" src="assets/track-0-78c1b1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7AeO055D3854g5aUQduAmA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-78c1b1-dark.svg"><img alt="Shameless · YUNIQUE., REBI" src="assets/track-1-78c1b1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3n671VTwG3GlBMvUpdAk00"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-78c1b1-dark.svg"><img alt="Stay · Misdemeanor" src="assets/track-2-78c1b1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7DK2J9oOTqXCdMYkluYfjX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-78c1b1-dark.svg"><img alt="Low Again - Niall T Remix · BOVSKI, Niall T" src="assets/track-3-78c1b1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2RgMQ3C5e5FSlAHSYCanFV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-78c1b1-dark.svg"><img alt="One Day · Jason Wats" src="assets/track-4-78c1b1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4vgGLSuAksJkvCCoLf4tSX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-78c1b1-dark.svg"><img alt="Open Up · NONSENSE" src="assets/track-5-78c1b1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1eazMLblFwx60PlH6e506v"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-78c1b1-dark.svg"><img alt="Borderline · Ely Oaks, LAVINIA" src="assets/track-6-78c1b1-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ed850f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ed850f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5QUQKfOB6b9rIIYT9RVbdp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ed850f-dark.svg"><img alt="Fly High · Toby Romeo" src="assets/track-0-ed850f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2R3MW2cj4NkGBiAs2mseCH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ed850f-dark.svg"><img alt="Headlights - Extended Mix · NONSENSE" src="assets/track-1-ed850f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5s18ni4a4NCSFBXaXLwKfO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ed850f-dark.svg"><img alt="BAD IDEA - SPED UP · bystander" src="assets/track-2-ed850f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0fpMmCy0fqQljeGxcXqwdo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ed850f-dark.svg"><img alt="Do It Again · BOVSKI" src="assets/track-3-ed850f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4fdnp49RLeOlUKWjoYx4F0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ed850f-dark.svg"><img alt="SEX, DRUGS, ETC. (TECHNO) · TECHNO N TEQUILLA, chloe evee" src="assets/track-4-ed850f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3ERChRE7Dm39bbszsnfnGb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ed850f-dark.svg"><img alt="Graveyard · missed." src="assets/track-5-ed850f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5TSosWUBCHu3s2se2XdAi7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ed850f-dark.svg"><img alt="Mania - Alice Merton Remix · Ely Oaks, LAVINIA, Alice Merton" src="assets/track-6-ed850f-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,101 commits</summary>
+<summary><b>2026</b> · 4,105 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,157 commits</summary>
+<summary>December 2026 · 1,161 commits</summary>
 <br>
 
 <picture>
