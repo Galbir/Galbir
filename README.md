@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ed850f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ed850f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5QUQKfOB6b9rIIYT9RVbdp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ed850f-dark.svg"><img alt="Fly High · Toby Romeo" src="assets/track-0-ed850f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2R3MW2cj4NkGBiAs2mseCH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ed850f-dark.svg"><img alt="Headlights - Extended Mix · NONSENSE" src="assets/track-1-ed850f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5s18ni4a4NCSFBXaXLwKfO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ed850f-dark.svg"><img alt="BAD IDEA - SPED UP · bystander" src="assets/track-2-ed850f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0fpMmCy0fqQljeGxcXqwdo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ed850f-dark.svg"><img alt="Do It Again · BOVSKI" src="assets/track-3-ed850f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4fdnp49RLeOlUKWjoYx4F0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ed850f-dark.svg"><img alt="SEX, DRUGS, ETC. (TECHNO) · TECHNO N TEQUILLA, chloe evee" src="assets/track-4-ed850f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3ERChRE7Dm39bbszsnfnGb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ed850f-dark.svg"><img alt="Graveyard · missed." src="assets/track-5-ed850f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5TSosWUBCHu3s2se2XdAi7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ed850f-dark.svg"><img alt="Mania - Alice Merton Remix · Ely Oaks, LAVINIA, Alice Merton" src="assets/track-6-ed850f-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-fad015-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-fad015-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6I96oT2ZcOypVJkmqSujtr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-fad015-dark.svg"><img alt="Drugs I Like · nate band" src="assets/track-0-fad015-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0jxq5tdp6JAo1iIYM6BBow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-fad015-dark.svg"><img alt="No More Sorries · Kid Kobe" src="assets/track-1-fad015-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2Kyvw9yW0qNaZWwuYepfwt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-fad015-dark.svg"><img alt="LMB · newvo1d, visioner." src="assets/track-2-fad015-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0aCCUVKEAKFYGsUJDrIRsk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-fad015-dark.svg"><img alt="Stand Your Ground · Akros" src="assets/track-3-fad015-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6FRhhrCPKV49craqSPc05c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-fad015-dark.svg"><img alt="Airplane Mode (feat. Limbo) · BOVSKI, ALTA, Limbo" src="assets/track-4-fad015-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1fiu9Ef7G9V2mc64PwMMVu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-fad015-dark.svg"><img alt="Rausgehen · KaaCee, RECALL" src="assets/track-5-fad015-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/63Kmpyscqw048OExyjOekc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-fad015-dark.svg"><img alt="Back to Life · missed." src="assets/track-6-fad015-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,105 commits</summary>
+<summary><b>2026</b> · 4,108 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,161 commits</summary>
+<summary>December 2026 · 1,164 commits</summary>
 <br>
 
 <picture>
