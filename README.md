@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-81e249-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-81e249-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4tBnMORoWilxIeKxA79ZXJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-81e249-dark.svg"><img alt="I&#39;m Alright · LUM!X" src="assets/track-0-81e249-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0S31yiAffDtBmZzKordmCJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-81e249-dark.svg"><img alt="KILBY GIRL · CHIEF" src="assets/track-1-81e249-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/33THHWrrx3zaHttr2YLP8H"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-81e249-dark.svg"><img alt="Freak Like Me · Gang Speed" src="assets/track-2-81e249-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Ietl66ylhFUMekayCkmot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-81e249-dark.svg"><img alt="Lose Myself - Ian Asher Remix · La Roux, Ian Asher" src="assets/track-3-81e249-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-81e249-dark.svg"><img alt="Sunrise · Swimming Paul" src="assets/track-4-81e249-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/79albGb1Ft9wvDfZDa2J2e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-81e249-dark.svg"><img alt="Housewife · Gravagerz" src="assets/track-5-81e249-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7FYtM25FxXEsTk9rMQzw23"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-81e249-dark.svg"><img alt="Take A Chance · Mattilo" src="assets/track-6-81e249-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-221a64-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-221a64-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7eYv04falch1B5YXYpMBQV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-221a64-dark.svg"><img alt="Know U Don&#39;t · Diplo, Wiz Khalifa" src="assets/track-0-221a64-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5gUptf5u2PnA2Ph9lhl9EW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-221a64-dark.svg"><img alt="i still care · Akros" src="assets/track-1-221a64-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2ePD2fexlnOgZvz35U2IQB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-221a64-dark.svg"><img alt="No Rush · ATALE, Evera" src="assets/track-2-221a64-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0T5GoFBNze40ZGFkTx2SL2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-221a64-dark.svg"><img alt="Heartbreak · BOVSKI, Paraçek" src="assets/track-3-221a64-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bc5Op297bX2hoMMcvldXN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-221a64-dark.svg"><img alt="The Risk - sped up · TRFN" src="assets/track-4-221a64-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0dlDrKnWN2hDNIp0vS12xP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-221a64-dark.svg"><img alt="Superstar · LUCØ, No/Me" src="assets/track-5-221a64-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0dlDrKnWN2hDNIp0vS12xP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-221a64-dark.svg"><img alt="Superstar · LUCØ, No/Me" src="assets/track-6-221a64-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,058 commits</summary>
+<summary><b>2026</b> · 4,061 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,114 commits</summary>
+<summary>December 2026 · 1,117 commits</summary>
 <br>
 
 <picture>
