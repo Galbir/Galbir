@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-5a5d03-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0MxzvMrAsdQNiIZopCHLeh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-5a5d03-dark.svg"><img alt="Yesterdays · Phake, Haley Maze" src="assets/track-0-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0103PM64tmxfxO3Y0LzcmO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-5a5d03-dark.svg"><img alt="COLLATERAL · Emily Roberts, M.O.H.D" src="assets/track-1-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5u9Gd8LS4EAwRkG0iewlqX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-5a5d03-dark.svg"><img alt="I Can&#39;t Sleep · Albi, K.Flay" src="assets/track-2-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/41sc0879bVwlPgDM34Ri51"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-5a5d03-dark.svg"><img alt="Good Enough 4 Me · Tysie Turner" src="assets/track-3-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2XFRcchBUPCzNi613DWMaq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-5a5d03-dark.svg"><img alt="Promises · Niklas Dee" src="assets/track-4-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1MlXDHgKGwYeAWceATyOfZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-5a5d03-dark.svg"><img alt="Where Have You Been · Jason Wats" src="assets/track-5-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4KYpkMtJgkZrlMdoulsg42"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-5a5d03-dark.svg"><img alt="Disparate Youth - speed garage · UK AUX" src="assets/track-6-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e13fea-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e13fea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3zA7L1E95hN5K4rbXtIfAV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e13fea-dark.svg"><img alt="Telephone · Gang Speed" src="assets/track-0-e13fea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2OlWj3MnKCEOELsZ1uM4Mb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e13fea-dark.svg"><img alt="I look sh!t (and i‘m fine with it) · LAVINIA, Ely Oaks" src="assets/track-1-e13fea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6ZLiXdOKjkeWW4oyBIl9FB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e13fea-dark.svg"><img alt="Spinnin&#39; · SORBET" src="assets/track-2-e13fea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/40aY6e7zdpErlxmINKgoIl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e13fea-dark.svg"><img alt="Taste My Love · WHIPPED CREAM, L I F E / L I N E" src="assets/track-3-e13fea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0BGm9hduD9jGSVM6Ndw1FW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e13fea-dark.svg"><img alt="Somebody&#39;s Watching Me · Hi_Tack" src="assets/track-4-e13fea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Wm1nqpRxpV604DvpuA8Cy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e13fea-dark.svg"><img alt="BODY · HAVEN., Lily Denning" src="assets/track-5-e13fea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2oeKwpMHDvl09JQ1gUz7gF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e13fea-dark.svg"><img alt="THE COLOR VIOLET - SPEED GARAGE · SAiiLOR" src="assets/track-6-e13fea-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,065 commits</summary>
+<summary><b>2026</b> · 4,067 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,121 commits</summary>
+<summary>December 2026 · 1,123 commits</summary>
 <br>
 
 <picture>
