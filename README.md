@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f72729-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f72729-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/782EcmrSvkOJw56D6vbNQk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f72729-dark.svg"><img alt="I Run - Ely Oaks Remix · HAVEN., Kaitlin Aragon, Ely Oaks" src="assets/track-0-f72729-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2guutJwUpKFFdpmzoRlc3q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f72729-dark.svg"><img alt="Desire · Jaxomy, Olly Alexander (Years &amp; Years)" src="assets/track-1-f72729-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2A1aS3mwuGuX2yk1bgxOvA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f72729-dark.svg"><img alt="Kisses (feat. bbyclose) · BL3SS, CamrinWatsin, bbyclose" src="assets/track-2-f72729-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3ZWk2BuOkto75OFHSV8R3J"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f72729-dark.svg"><img alt="Shameless · Jason Wats, Julian, Claudia Yang" src="assets/track-3-f72729-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3ZWk2BuOkto75OFHSV8R3J"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f72729-dark.svg"><img alt="Shameless · Jason Wats, Julian, Claudia Yang" src="assets/track-4-f72729-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7K1BLb6MpvKuGEPpHw35mO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f72729-dark.svg"><img alt="Never Going Home Tonight (feat. Madison Love) · David Guetta, Alesso, Madison Love" src="assets/track-5-f72729-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2bbsTQxeYhOTqypwcciGKe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f72729-dark.svg"><img alt="DELIRIUM - SPED UP · Elley Duhé" src="assets/track-6-f72729-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-81e249-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-81e249-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4tBnMORoWilxIeKxA79ZXJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-81e249-dark.svg"><img alt="I&#39;m Alright · LUM!X" src="assets/track-0-81e249-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0S31yiAffDtBmZzKordmCJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-81e249-dark.svg"><img alt="KILBY GIRL · CHIEF" src="assets/track-1-81e249-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/33THHWrrx3zaHttr2YLP8H"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-81e249-dark.svg"><img alt="Freak Like Me · Gang Speed" src="assets/track-2-81e249-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Ietl66ylhFUMekayCkmot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-81e249-dark.svg"><img alt="Lose Myself - Ian Asher Remix · La Roux, Ian Asher" src="assets/track-3-81e249-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-81e249-dark.svg"><img alt="Sunrise · Swimming Paul" src="assets/track-4-81e249-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/79albGb1Ft9wvDfZDa2J2e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-81e249-dark.svg"><img alt="Housewife · Gravagerz" src="assets/track-5-81e249-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7FYtM25FxXEsTk9rMQzw23"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-81e249-dark.svg"><img alt="Take A Chance · Mattilo" src="assets/track-6-81e249-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,051 commits</summary>
+<summary><b>2026</b> · 4,054 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,107 commits</summary>
+<summary>December 2026 · 1,110 commits</summary>
 <br>
 
 <picture>
