@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e13fea-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e13fea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3zA7L1E95hN5K4rbXtIfAV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e13fea-dark.svg"><img alt="Telephone · Gang Speed" src="assets/track-0-e13fea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2OlWj3MnKCEOELsZ1uM4Mb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e13fea-dark.svg"><img alt="I look sh!t (and i‘m fine with it) · LAVINIA, Ely Oaks" src="assets/track-1-e13fea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6ZLiXdOKjkeWW4oyBIl9FB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e13fea-dark.svg"><img alt="Spinnin&#39; · SORBET" src="assets/track-2-e13fea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/40aY6e7zdpErlxmINKgoIl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e13fea-dark.svg"><img alt="Taste My Love · WHIPPED CREAM, L I F E / L I N E" src="assets/track-3-e13fea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0BGm9hduD9jGSVM6Ndw1FW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e13fea-dark.svg"><img alt="Somebody&#39;s Watching Me · Hi_Tack" src="assets/track-4-e13fea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Wm1nqpRxpV604DvpuA8Cy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e13fea-dark.svg"><img alt="BODY · HAVEN., Lily Denning" src="assets/track-5-e13fea-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2oeKwpMHDvl09JQ1gUz7gF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e13fea-dark.svg"><img alt="THE COLOR VIOLET - SPEED GARAGE · SAiiLOR" src="assets/track-6-e13fea-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-229626-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-229626-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2LL0bGy14JkT7zBm4wBjuM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-229626-dark.svg"><img alt="CLOUDS - UKG · SAiiLOR" src="assets/track-0-229626-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0RmhXzlu2OUQcjXeLI86Sk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-229626-dark.svg"><img alt="I DON&#39;T DANCE · Angrybaby" src="assets/track-1-229626-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2At1LurJxRaa3aUDj825PJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-229626-dark.svg"><img alt="Through My Mind - Original Mix · Landis" src="assets/track-2-229626-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5QNDAXO3FFKBzHaZNTVd4I"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-229626-dark.svg"><img alt="Let It Go - sped up · TRFN" src="assets/track-3-229626-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0pEFmRGZ5GsmcZx2B8gipF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-229626-dark.svg"><img alt="1 2 3 (Keep Your Hands On Me) · Tekuno, Sophisticated" src="assets/track-4-229626-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3zA7L1E95hN5K4rbXtIfAV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-229626-dark.svg"><img alt="Telephone · Gang Speed" src="assets/track-5-229626-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2OlWj3MnKCEOELsZ1uM4Mb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-229626-dark.svg"><img alt="I look sh!t (and i‘m fine with it) · LAVINIA, Ely Oaks" src="assets/track-6-229626-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,067 commits</summary>
+<summary><b>2026</b> · 4,069 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,123 commits</summary>
+<summary>December 2026 · 1,125 commits</summary>
 <br>
 
 <picture>
