@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e157e4-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e157e4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0SZKacJ8DMFQjmdUfSJX2C"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e157e4-dark.svg"><img alt="Seratonin · James Hype" src="assets/track-0-e157e4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2JVOWWiAzYoKtAukP1TBWM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e157e4-dark.svg"><img alt="212 · Matway" src="assets/track-1-e157e4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1B6kfdw2oR7Sh59Bqclohe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e157e4-dark.svg"><img alt="FREAKED OUT · Ian Asher" src="assets/track-2-e157e4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2ZoBfe7JetuNgq2bJnDfP6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e157e4-dark.svg"><img alt="I&#39;m Not Angry Anymore · LUCØ, Alice Gray" src="assets/track-3-e157e4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5Dkzvw1WWPF8naTU5gUbY1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e157e4-dark.svg"><img alt="Turn The Tide (ft. Sylver) · Dimitri Vegas, Sylver, Pat B" src="assets/track-4-e157e4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2LyVWojQqFWsBQYmq5dBf8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e157e4-dark.svg"><img alt="Dirty Habit · Blair Muir, cassö" src="assets/track-5-e157e4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6vhAXSN1UqDNjyBDuueMnD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e157e4-dark.svg"><img alt="selfish girl · Ordinary Kid" src="assets/track-6-e157e4-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1659ea-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1659ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/63QdSFwnvURHWrOA7s9Z3n"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1659ea-dark.svg"><img alt="LEAVEUALONE · Misdemeanor" src="assets/track-0-1659ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4q7BQHW9UcBST8umeukohE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1659ea-dark.svg"><img alt="Late Night Ibiza · Matway" src="assets/track-1-1659ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2wbhe8LPFebxFjgtp8nssU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1659ea-dark.svg"><img alt="Fever · KAOS" src="assets/track-2-1659ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7Kc2s5eqBH0SldduCxl41D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1659ea-dark.svg"><img alt="Somebody Told Me - sped up · TRFN" src="assets/track-3-1659ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1zTpXITOORPa5OUrc4G498"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1659ea-dark.svg"><img alt="Hide And Seek · Blura" src="assets/track-4-1659ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/679zOndXpsPhhMdBpJfBGw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1659ea-dark.svg"><img alt="Only Love Can Hurt Like This - Tekk Edit · YUNIQUE., Celle" src="assets/track-5-1659ea-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1738B8DYoTTsckdzjfr6iJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1659ea-dark.svg"><img alt="The Middle · The Chainsmokers, Crankdat" src="assets/track-6-1659ea-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,073 commits</summary>
+<summary><b>2026</b> · 4,077 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,129 commits</summary>
+<summary>December 2026 · 1,133 commits</summary>
 <br>
 
 <picture>
