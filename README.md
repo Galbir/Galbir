@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-f36846-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-f36846-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5lPRXtYsUNWrMypmqiIgGY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-f36846-dark.svg"><img alt="I Wanna Go · Ely Oaks, LAVINIA" src="assets/track-0-f36846-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5rEdF2xJLl40ncFFg6bo96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-f36846-dark.svg"><img alt="Side Effect · HUTS, Amanda Collis" src="assets/track-1-f36846-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4J1PBlBUBgD8IMOlqTJ9Ys"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-f36846-dark.svg"><img alt="I Don´t Mind · Akros" src="assets/track-2-f36846-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/78hfRYGI7x8bKoWcOzoocf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-f36846-dark.svg"><img alt="Beautiful Life · Mattilo, Crooked Bangs" src="assets/track-3-f36846-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4tFHBnXdoMfIMs80HEdSMX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-f36846-dark.svg"><img alt="Money On The Dash · LUCØ, Alice Gray" src="assets/track-4-f36846-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1FPGr8MEtD3PuSYIMPQcCi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-f36846-dark.svg"><img alt="I Would Like · Gang Speed" src="assets/track-5-f36846-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/04CFffkZMDRBXrpKyBusry"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-f36846-dark.svg"><img alt="The Hills · Blura" src="assets/track-6-f36846-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-996c70-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-996c70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5QyG0HfP6iKd4DlhCRVfUx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-996c70-dark.svg"><img alt="Housewife · Tekuno, Chemicals, Jazmine" src="assets/track-0-996c70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2x1291yHoaXYPnvyyOsfMl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-996c70-dark.svg"><img alt="Rollercoaster · R2" src="assets/track-1-996c70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3Me8OAjLWKgybC0obyiQrY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-996c70-dark.svg"><img alt="Front Row Baby · Ely Oaks, LAVINIA" src="assets/track-2-996c70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/33jTyqG9h7RBXHa7p0ZUuV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-996c70-dark.svg"><img alt="Need You · BENNETT" src="assets/track-3-996c70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6418n3JNJeFQZ1C4eTMyqY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-996c70-dark.svg"><img alt="Cobra · Mashmex" src="assets/track-4-996c70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0TFNclTFl16sI2BCfXj7Xm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-996c70-dark.svg"><img alt="Sexy Bitch · Jason Wats, Matthew Clanton" src="assets/track-5-996c70-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6ldz4OzBjE1vxdm0ZCEy00"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-996c70-dark.svg"><img alt="Don&#39;t Have to Be Lonely · LUCØ, Brando" src="assets/track-6-996c70-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,081 commits</summary>
+<summary><b>2026</b> · 4,084 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,137 commits</summary>
+<summary>December 2026 · 1,140 commits</summary>
 <br>
 
 <picture>
