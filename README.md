@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-221a64-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-221a64-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7eYv04falch1B5YXYpMBQV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-221a64-dark.svg"><img alt="Know U Don&#39;t · Diplo, Wiz Khalifa" src="assets/track-0-221a64-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5gUptf5u2PnA2Ph9lhl9EW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-221a64-dark.svg"><img alt="i still care · Akros" src="assets/track-1-221a64-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2ePD2fexlnOgZvz35U2IQB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-221a64-dark.svg"><img alt="No Rush · ATALE, Evera" src="assets/track-2-221a64-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0T5GoFBNze40ZGFkTx2SL2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-221a64-dark.svg"><img alt="Heartbreak · BOVSKI, Paraçek" src="assets/track-3-221a64-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7bc5Op297bX2hoMMcvldXN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-221a64-dark.svg"><img alt="The Risk - sped up · TRFN" src="assets/track-4-221a64-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0dlDrKnWN2hDNIp0vS12xP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-221a64-dark.svg"><img alt="Superstar · LUCØ, No/Me" src="assets/track-5-221a64-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0dlDrKnWN2hDNIp0vS12xP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-221a64-dark.svg"><img alt="Superstar · LUCØ, No/Me" src="assets/track-6-221a64-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-5a5d03-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0MxzvMrAsdQNiIZopCHLeh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-5a5d03-dark.svg"><img alt="Yesterdays · Phake, Haley Maze" src="assets/track-0-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0103PM64tmxfxO3Y0LzcmO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-5a5d03-dark.svg"><img alt="COLLATERAL · Emily Roberts, M.O.H.D" src="assets/track-1-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5u9Gd8LS4EAwRkG0iewlqX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-5a5d03-dark.svg"><img alt="I Can&#39;t Sleep · Albi, K.Flay" src="assets/track-2-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/41sc0879bVwlPgDM34Ri51"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-5a5d03-dark.svg"><img alt="Good Enough 4 Me · Tysie Turner" src="assets/track-3-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2XFRcchBUPCzNi613DWMaq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-5a5d03-dark.svg"><img alt="Promises · Niklas Dee" src="assets/track-4-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1MlXDHgKGwYeAWceATyOfZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-5a5d03-dark.svg"><img alt="Where Have You Been · Jason Wats" src="assets/track-5-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4KYpkMtJgkZrlMdoulsg42"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-5a5d03-dark.svg"><img alt="Disparate Youth - speed garage · UK AUX" src="assets/track-6-5a5d03-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,061 commits</summary>
+<summary><b>2026</b> · 4,065 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,117 commits</summary>
+<summary>December 2026 · 1,121 commits</summary>
 <br>
 
 <picture>
