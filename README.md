@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1a34e5-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/53K1gCo2J4NHbs714DmvRr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1a34e5-dark.svg"><img alt="Cherry Coke · Mausio" src="assets/track-0-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6Mk0zViBBWERDXf5sVw54J"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1a34e5-dark.svg"><img alt="hookedonyou.mp3 · Marcus Cardello" src="assets/track-1-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5leHWyGGcGHxoSQix9qNwV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1a34e5-dark.svg"><img alt="Kiss Me · Harry T, BBYx" src="assets/track-2-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/14ycQuhMTCjrK6B130gHS2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1a34e5-dark.svg"><img alt="I DON&#39;T NEED YOU - SPED UP · bystander" src="assets/track-3-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7uv1GZCZvmQ3rNF2CPlPeZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1a34e5-dark.svg"><img alt="41 days · sadagain" src="assets/track-4-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5KGDy2P0xT4k5YZ5gt80E0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1a34e5-dark.svg"><img alt="Should Have Never Loved You · Toby Romeo" src="assets/track-5-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1UpdoXaPcCZYUjAt6SxDyU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1a34e5-dark.svg"><img alt="Sleeping with the devil · Layzee Gold" src="assets/track-6-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-710a4e-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-710a4e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/623mcUDFWgVNWe7lWeJ1Hk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-710a4e-dark.svg"><img alt="Without Ya · HaZe Schrägstrich Störung, Ostlabor" src="assets/track-0-710a4e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Nys24CG1nGh9AKBrF9GD0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-710a4e-dark.svg"><img alt="BEAUTY · Mausio" src="assets/track-1-710a4e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7IQ1mbYhp1wT8yaQPPh7VG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-710a4e-dark.svg"><img alt="Home · Ben Ivalencia" src="assets/track-2-710a4e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bxdZIOK3zpVOcJhMPLgGq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-710a4e-dark.svg"><img alt="Gonna Dance with Somebody - Extended Mix · Alle Farben, LUM!X, Noel Holler" src="assets/track-3-710a4e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3r4DLC45owczmUBNGKs1EF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-710a4e-dark.svg"><img alt="DOING THIS FOR ME · bystander, emerge" src="assets/track-4-710a4e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0gWRa5RyaaWYyELjYmmsCs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-710a4e-dark.svg"><img alt="in your trance · Its Jakes, m3gatron" src="assets/track-5-710a4e-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3Ulp1eAMmhPq8NaxzxXbDw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-710a4e-dark.svg"><img alt="Wind Me Up · Iyam Fine" src="assets/track-6-710a4e-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,246 commits</summary>
+<summary><b>2026</b> · 4,249 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,302 commits</summary>
+<summary>December 2026 · 1,305 commits</summary>
 <br>
 
 <picture>
