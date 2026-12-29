@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d5e841-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d5e841-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6nbSUzBdCYobsBhLAlJPF7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d5e841-dark.svg"><img alt="Turn Me On · Ely Oaks" src="assets/track-0-d5e841-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Z0XlaMehqybnKfHgdpflw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d5e841-dark.svg"><img alt="IN AND OUT OF INFINITY · HMWME" src="assets/track-1-d5e841-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5cyHqE6XsCHVf9LdJE4s1m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d5e841-dark.svg"><img alt="See The Moon · Subsurface" src="assets/track-2-d5e841-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/469C1OoO3ntFCJ61GG0mnH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d5e841-dark.svg"><img alt="Loving the high · MilleniumKid" src="assets/track-3-d5e841-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2ljBhco4KFaGWG5knIRYOv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d5e841-dark.svg"><img alt="Lonely Ghost · missed." src="assets/track-4-d5e841-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5PWUBCQxyefIgfiBLkfOs9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d5e841-dark.svg"><img alt="Like U · Bachi" src="assets/track-5-d5e841-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/09aUakRmeFZz2bbCXr2xsU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d5e841-dark.svg"><img alt="Team - Techno · VORTRØN" src="assets/track-6-d5e841-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e3e96b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2olXIRG0Nev7cr9D8Z340Q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e3e96b-dark.svg"><img alt="Pool - Gravagerz Version - Slowed Down · Gravagerz, kiki wera" src="assets/track-0-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6nbSUzBdCYobsBhLAlJPF7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e3e96b-dark.svg"><img alt="Turn Me On · Ely Oaks" src="assets/track-1-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Z0XlaMehqybnKfHgdpflw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e3e96b-dark.svg"><img alt="IN AND OUT OF INFINITY · HMWME" src="assets/track-2-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5cyHqE6XsCHVf9LdJE4s1m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e3e96b-dark.svg"><img alt="See The Moon · Subsurface" src="assets/track-3-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/469C1OoO3ntFCJ61GG0mnH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e3e96b-dark.svg"><img alt="Loving the high · MilleniumKid" src="assets/track-4-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2ljBhco4KFaGWG5knIRYOv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e3e96b-dark.svg"><img alt="Lonely Ghost · missed." src="assets/track-5-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5PWUBCQxyefIgfiBLkfOs9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e3e96b-dark.svg"><img alt="Like U · Bachi" src="assets/track-6-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,289 commits</summary>
+<summary><b>2026</b> · 4,292 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,345 commits</summary>
+<summary>December 2026 · 1,348 commits</summary>
 <br>
 
 <picture>
