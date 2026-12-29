@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-2465eb-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-2465eb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5SnGzL6HUhPi68muTOttIf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-2465eb-dark.svg"><img alt="Lose U · Toby Romeo" src="assets/track-0-2465eb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7fxZ3gyttWZKnyVhDTrnIj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-2465eb-dark.svg"><img alt="Tonight - Extended Mix · SOULO" src="assets/track-1-2465eb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7yNQ5oPcuCC4wTqTcMRIrE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-2465eb-dark.svg"><img alt="Running Around · Ely Oaks" src="assets/track-2-2465eb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4kwpJ7ciIeRwNjHWajREva"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-2465eb-dark.svg"><img alt="Still · Noro" src="assets/track-3-2465eb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1lE05OUq0chdD67s3Su6uH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-2465eb-dark.svg"><img alt="All That She Wants · missed." src="assets/track-4-2465eb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/35FEiRpkb0EAB5Exrxz1bo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-2465eb-dark.svg"><img alt="Open Up - Extended Mix · NONSENSE" src="assets/track-5-2465eb-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0JMc5HIprf20UZgrqriq37"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-2465eb-dark.svg"><img alt="your eyes don&#39;t glow · FoxTune" src="assets/track-6-2465eb-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3c12a1-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2quLyfVA6gC66qQ6XLhzgQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3c12a1-dark.svg"><img alt="LET GO · Barlow" src="assets/track-0-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2nVObDdEcHwMsWjq30YWbq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3c12a1-dark.svg"><img alt="I need your kiss (sadagain version) · sadagain, iilliaa" src="assets/track-1-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2Z7YNXaewyttyqU3TelbCa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3c12a1-dark.svg"><img alt="BURN FOR YOU · FoxTune, lekri" src="assets/track-2-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2wUmENDPjBtgNvP2XmnRr7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3c12a1-dark.svg"><img alt="How I Fell in Love · CH4YN" src="assets/track-3-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7KbMwFNvNvxWjBJABrnWfw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3c12a1-dark.svg"><img alt="Sugar Baby · LYOD" src="assets/track-4-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3qt89WzannOnNcmnP1xion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3c12a1-dark.svg"><img alt="Cooler Than Me · KAOS" src="assets/track-5-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2Y55Sajwn3oNi8s6eId9i4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3c12a1-dark.svg"><img alt="Heavy On My Soul · Montee, Rhode" src="assets/track-6-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,261 commits</summary>
+<summary><b>2026</b> · 4,263 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,317 commits</summary>
+<summary>December 2026 · 1,319 commits</summary>
 <br>
 
 <picture>
