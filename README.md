@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-4abab6-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-4abab6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0CyprQxMwhiRfOz0vgowVr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-4abab6-dark.svg"><img alt="Help Me Lose My Mind (Sped Up) · Gravagerz" src="assets/track-0-4abab6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0smPpUafZRcZ42KTbFSa5I"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-4abab6-dark.svg"><img alt="Save Me (feat. Hanniou) · BENNETT, Hanniou" src="assets/track-1-4abab6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5wr2qcL5WxTMQyiEzQvANe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-4abab6-dark.svg"><img alt="ART DECO - (TEKKNO) · Clarke 99, TEKKNO" src="assets/track-2-4abab6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1XRvz15EPRiRZQw32muPwm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-4abab6-dark.svg"><img alt="FEELING LONELY · Beauty &amp; the Beats, NAJA" src="assets/track-3-4abab6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/64PotOrWMBk5ik67Lt0yNx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-4abab6-dark.svg"><img alt="ALL IN MY HEAD · bystander, emerge" src="assets/track-4-4abab6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3pDMYKYPEozLOBrXyknsNG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-4abab6-dark.svg"><img alt="IT ONLY HURTS · AVSTN" src="assets/track-5-4abab6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7bkDb5gGvNSD9U61pxmbt2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-4abab6-dark.svg"><img alt="All That We Need - Speed Up · LAVISH" src="assets/track-6-4abab6-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1a34e5-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/53K1gCo2J4NHbs714DmvRr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1a34e5-dark.svg"><img alt="Cherry Coke · Mausio" src="assets/track-0-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6Mk0zViBBWERDXf5sVw54J"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1a34e5-dark.svg"><img alt="hookedonyou.mp3 · Marcus Cardello" src="assets/track-1-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5leHWyGGcGHxoSQix9qNwV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1a34e5-dark.svg"><img alt="Kiss Me · Harry T, BBYx" src="assets/track-2-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/14ycQuhMTCjrK6B130gHS2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1a34e5-dark.svg"><img alt="I DON&#39;T NEED YOU - SPED UP · bystander" src="assets/track-3-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7uv1GZCZvmQ3rNF2CPlPeZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1a34e5-dark.svg"><img alt="41 days · sadagain" src="assets/track-4-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5KGDy2P0xT4k5YZ5gt80E0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1a34e5-dark.svg"><img alt="Should Have Never Loved You · Toby Romeo" src="assets/track-5-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1UpdoXaPcCZYUjAt6SxDyU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1a34e5-dark.svg"><img alt="Sleeping with the devil · Layzee Gold" src="assets/track-6-1a34e5-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,242 commits</summary>
+<summary><b>2026</b> · 4,246 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,298 commits</summary>
+<summary>December 2026 · 1,302 commits</summary>
 <br>
 
 <picture>
