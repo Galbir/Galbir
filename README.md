@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-89c0b3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2IB9kL5NEP1ViLU9iBZpEJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-89c0b3-dark.svg"><img alt="Blue Strips · Emilio" src="assets/track-0-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/75jolAshddwheKexdxRoFO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-89c0b3-dark.svg"><img alt="I&#39;m Not Angry Anymore - UK HOUSE · UK AUX &amp; UK ARYA (Duo)" src="assets/track-1-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5J4pDWINjUcuOjKF6WEEim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-89c0b3-dark.svg"><img alt="Flames Within · LLALLO, Fella, Marcus Cardello" src="assets/track-2-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3FVwiTK4av6KGkrJ2rxnTI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-89c0b3-dark.svg"><img alt="Spoken Dreams · PdeX" src="assets/track-3-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2OXMjA7s52Ek5VQptbHbH2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-89c0b3-dark.svg"><img alt="Dünne Linien (Fein und Grau) · Butschi, Fairy Mary" src="assets/track-4-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3kx8b4sfaxtFVKVUKNrlmt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-89c0b3-dark.svg"><img alt="Black Out Days - TECHNO · DAXTX" src="assets/track-5-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2gwwaKey9eBYYh5RRK39Xf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-89c0b3-dark.svg"><img alt="Dumb Decisions · Ely Oaks, LAVINIA" src="assets/track-6-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-7f8007-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-7f8007-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1nPPnwjk8gFqBHxRrzAIec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-7f8007-dark.svg"><img alt="Right Here · Ely Oaks" src="assets/track-0-7f8007-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4l8q3SE6Nrwdz5dJgNfWR1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-7f8007-dark.svg"><img alt="Chemical Light - Extended Mix · UK AUX &amp; UK ARYA (Duo)" src="assets/track-1-7f8007-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6pZHezCZ6nER350lMeaNeO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-7f8007-dark.svg"><img alt="daylight - tekkno · TEKKNO" src="assets/track-2-7f8007-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3YolktwmGt2nwFD8KMlJfh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-7f8007-dark.svg"><img alt="1999 · Beauty &amp; the Beats, NAJA" src="assets/track-3-7f8007-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1lTFbSXmKB2DDrvgupU3uO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-7f8007-dark.svg"><img alt="Sky · Supermassive" src="assets/track-4-7f8007-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2MZXlqtqEqp711PQ9ojg9Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-7f8007-dark.svg"><img alt="LIGHTS GO DOWN - Sped Up · HMWME" src="assets/track-5-7f8007-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5Z2CUaaJqtEfFEB5eJhDGT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-7f8007-dark.svg"><img alt="We Are Going To Be Fine · Luzkan" src="assets/track-6-7f8007-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,271 commits</summary>
+<summary><b>2026</b> · 4,275 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,327 commits</summary>
+<summary>December 2026 · 1,331 commits</summary>
 <br>
 
 <picture>
