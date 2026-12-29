@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-4645ff-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-4645ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/02Q8Nh2fGqnoHUf1opzyXR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-4645ff-dark.svg"><img alt="Heartbroken · Bachi" src="assets/track-0-4645ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4YULjpe4q71CrqgXIwoe77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-4645ff-dark.svg"><img alt="Past Lives - Hardtekk · FoxTune" src="assets/track-1-4645ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4nmUevszAHukOrUZkmGRyz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-4645ff-dark.svg"><img alt="On The Run · CH4YN" src="assets/track-2-4645ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4LFAy1d7DQnAIS0fOELbQF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-4645ff-dark.svg"><img alt="video games tekkno · TEKKNO" src="assets/track-3-4645ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3fTDG7wP8Mw2aYo7DddK9u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-4645ff-dark.svg"><img alt="Born To Die - Techno · M1RK0" src="assets/track-4-4645ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/52J5G1z4DN0EWeAVsW7Uob"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-4645ff-dark.svg"><img alt="NOW IT&#39;S GONE - ELY OAKS REMIX · IN PARALLEL, Ely Oaks" src="assets/track-5-4645ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0yQOKvmYpZDzMmOMS9qY1u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-4645ff-dark.svg"><img alt="Pool - Gravagerz Version - Sped Up · Gravagerz, kiki wera" src="assets/track-6-4645ff-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-89c0b3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2IB9kL5NEP1ViLU9iBZpEJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-89c0b3-dark.svg"><img alt="Blue Strips · Emilio" src="assets/track-0-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/75jolAshddwheKexdxRoFO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-89c0b3-dark.svg"><img alt="I&#39;m Not Angry Anymore - UK HOUSE · UK AUX &amp; UK ARYA (Duo)" src="assets/track-1-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5J4pDWINjUcuOjKF6WEEim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-89c0b3-dark.svg"><img alt="Flames Within · LLALLO, Fella, Marcus Cardello" src="assets/track-2-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3FVwiTK4av6KGkrJ2rxnTI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-89c0b3-dark.svg"><img alt="Spoken Dreams · PdeX" src="assets/track-3-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2OXMjA7s52Ek5VQptbHbH2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-89c0b3-dark.svg"><img alt="Dünne Linien (Fein und Grau) · Butschi, Fairy Mary" src="assets/track-4-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3kx8b4sfaxtFVKVUKNrlmt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-89c0b3-dark.svg"><img alt="Black Out Days - TECHNO · DAXTX" src="assets/track-5-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2gwwaKey9eBYYh5RRK39Xf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-89c0b3-dark.svg"><img alt="Dumb Decisions · Ely Oaks, LAVINIA" src="assets/track-6-89c0b3-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,267 commits</summary>
+<summary><b>2026</b> · 4,271 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,323 commits</summary>
+<summary>December 2026 · 1,327 commits</summary>
 <br>
 
 <picture>
