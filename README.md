@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-73c443-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-73c443-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6f8GnHj4aba7zYZKwYL1J2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-73c443-dark.svg"><img alt="forever · iilliaa" src="assets/track-0-73c443-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2rSimyLiVCXuz549VP8Xiq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-73c443-dark.svg"><img alt="Some Of Your Love · The Good Son, Jaxxtone" src="assets/track-1-73c443-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0A3BJfhYdE8BSOLMBjWlJJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-73c443-dark.svg"><img alt="Won&#39;t last, forever · Ford Chupik" src="assets/track-2-73c443-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1bBFxzDGyITloroyFHWVug"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-73c443-dark.svg"><img alt="These Days · Akros" src="assets/track-3-73c443-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-73c443-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-4-73c443-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7bkDb5gGvNSD9U61pxmbt2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-73c443-dark.svg"><img alt="All That We Need - Speed Up · LAVISH" src="assets/track-5-73c443-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/477APgc9YFJWb5miIp87Vu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-73c443-dark.svg"><img alt="I need your kiss (iilliaa version) · sadagain, iilliaa" src="assets/track-6-73c443-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1c1db6-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1c1db6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4FOdgYVV5xaMjY0NCZoFEu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1c1db6-dark.svg"><img alt="Hold My Breath · Albi, Oaks" src="assets/track-0-1c1db6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3p4nKrnEv1LprXB3SjoYtU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1c1db6-dark.svg"><img alt="TRIPPIN · BUNT., Mapei" src="assets/track-1-1c1db6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6f8GnHj4aba7zYZKwYL1J2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1c1db6-dark.svg"><img alt="forever · iilliaa" src="assets/track-2-1c1db6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6f8GnHj4aba7zYZKwYL1J2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1c1db6-dark.svg"><img alt="forever · iilliaa" src="assets/track-3-1c1db6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2rSimyLiVCXuz549VP8Xiq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1c1db6-dark.svg"><img alt="Some Of Your Love · The Good Son, Jaxxtone" src="assets/track-4-1c1db6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0A3BJfhYdE8BSOLMBjWlJJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1c1db6-dark.svg"><img alt="Won&#39;t last, forever · Ford Chupik" src="assets/track-5-1c1db6-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1bBFxzDGyITloroyFHWVug"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1c1db6-dark.svg"><img alt="These Days · Akros" src="assets/track-6-1c1db6-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,235 commits</summary>
+<summary><b>2026</b> · 4,239 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,291 commits</summary>
+<summary>December 2026 · 1,295 commits</summary>
 <br>
 
 <picture>
