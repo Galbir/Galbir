@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-ddee29-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-ddee29-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5wrrrD16NokT83A7zONN2l"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-ddee29-dark.svg"><img alt="WASTING TIME · IN PARALLEL, Baika" src="assets/track-0-ddee29-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3IIoWlZCNbP9jPOAID7G2f"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-ddee29-dark.svg"><img alt="Crimson - Sped Up · Aidan" src="assets/track-1-ddee29-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/15fJ4ZyNRBCryyERk12dFk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-ddee29-dark.svg"><img alt="Wake Up · SOULO" src="assets/track-2-ddee29-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5eKICAgIJyRC6W02Te6xjU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-ddee29-dark.svg"><img alt="Intermission · Ford Chupik" src="assets/track-3-ddee29-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5ICkehiTg9BaM1n8fdgqBp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-ddee29-dark.svg"><img alt="Black Beatles · JKRS, PANE" src="assets/track-4-ddee29-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2oG0H6QaOfGNrVwtVeO3Pw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-ddee29-dark.svg"><img alt="Collapz · Guala" src="assets/track-5-ddee29-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5Uti441hc67t08iUdW8ONe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-ddee29-dark.svg"><img alt="shout · cornelius" src="assets/track-6-ddee29-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a85124-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a85124-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5HlctFqbvJLSHM07UjjUqq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a85124-dark.svg"><img alt="Chihiro - Ice Version · Gravagerz" src="assets/track-0-a85124-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/37VGdoDiN6k4KvX5i8qnwe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a85124-dark.svg"><img alt="DOING THIS FOR ME (SLOWED) · bystander, emerge" src="assets/track-1-a85124-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0QoC2XcKlfcRzSRV1snBX8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a85124-dark.svg"><img alt="ART DECO - TEKKNO SLOWED + REVERB · Clarke 99" src="assets/track-2-a85124-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1C3AMOSfHfoLZ04rtQ7CeH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a85124-dark.svg"><img alt="Stay - Sped Up · Misdemeanor" src="assets/track-3-a85124-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/48HjuSOCti5mGKg6rUjAfB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a85124-dark.svg"><img alt="Crown · BUNT." src="assets/track-4-a85124-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6g7FwBjk5uaJT7LwjpZnM3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a85124-dark.svg"><img alt="All Good Things (Come To An End) · konyg" src="assets/track-5-a85124-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1EQStqv2yXPpGz7MkaGEzQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a85124-dark.svg"><img alt="Tokyo Girl · Milco" src="assets/track-6-a85124-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,253 commits</summary>
+<summary><b>2026</b> · 4,256 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,309 commits</summary>
+<summary>December 2026 · 1,312 commits</summary>
 <br>
 
 <picture>
