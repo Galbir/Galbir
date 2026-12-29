@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3c12a1-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2quLyfVA6gC66qQ6XLhzgQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3c12a1-dark.svg"><img alt="LET GO · Barlow" src="assets/track-0-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2nVObDdEcHwMsWjq30YWbq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3c12a1-dark.svg"><img alt="I need your kiss (sadagain version) · sadagain, iilliaa" src="assets/track-1-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2Z7YNXaewyttyqU3TelbCa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3c12a1-dark.svg"><img alt="BURN FOR YOU · FoxTune, lekri" src="assets/track-2-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2wUmENDPjBtgNvP2XmnRr7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3c12a1-dark.svg"><img alt="How I Fell in Love · CH4YN" src="assets/track-3-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7KbMwFNvNvxWjBJABrnWfw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3c12a1-dark.svg"><img alt="Sugar Baby · LYOD" src="assets/track-4-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3qt89WzannOnNcmnP1xion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3c12a1-dark.svg"><img alt="Cooler Than Me · KAOS" src="assets/track-5-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2Y55Sajwn3oNi8s6eId9i4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3c12a1-dark.svg"><img alt="Heavy On My Soul · Montee, Rhode" src="assets/track-6-3c12a1-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-4645ff-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-4645ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/02Q8Nh2fGqnoHUf1opzyXR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-4645ff-dark.svg"><img alt="Heartbroken · Bachi" src="assets/track-0-4645ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4YULjpe4q71CrqgXIwoe77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-4645ff-dark.svg"><img alt="Past Lives - Hardtekk · FoxTune" src="assets/track-1-4645ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4nmUevszAHukOrUZkmGRyz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-4645ff-dark.svg"><img alt="On The Run · CH4YN" src="assets/track-2-4645ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4LFAy1d7DQnAIS0fOELbQF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-4645ff-dark.svg"><img alt="video games tekkno · TEKKNO" src="assets/track-3-4645ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3fTDG7wP8Mw2aYo7DddK9u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-4645ff-dark.svg"><img alt="Born To Die - Techno · M1RK0" src="assets/track-4-4645ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/52J5G1z4DN0EWeAVsW7Uob"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-4645ff-dark.svg"><img alt="NOW IT&#39;S GONE - ELY OAKS REMIX · IN PARALLEL, Ely Oaks" src="assets/track-5-4645ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0yQOKvmYpZDzMmOMS9qY1u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-4645ff-dark.svg"><img alt="Pool - Gravagerz Version - Sped Up · Gravagerz, kiki wera" src="assets/track-6-4645ff-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,263 commits</summary>
+<summary><b>2026</b> · 4,267 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,319 commits</summary>
+<summary>December 2026 · 1,323 commits</summary>
 <br>
 
 <picture>
