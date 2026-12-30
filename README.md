@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c87845-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c87845-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5SiK0dJjL6TFihlfwz3CxY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c87845-dark.svg"><img alt="Dream · Schleini" src="assets/track-0-c87845-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1ZyjKvOwNmU9PMcAWQBW8Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c87845-dark.svg"><img alt="Fallin back in line - Techno · K-STAN" src="assets/track-1-c87845-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/09aUakRmeFZz2bbCXr2xsU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c87845-dark.svg"><img alt="Team - Techno · VORTRØN" src="assets/track-2-c87845-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3UVz6ixcGqBo2Iumkx9FdC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c87845-dark.svg"><img alt="Feel The Magic · High Tekk, NoCheats, Cy_He, Maheshwara" src="assets/track-3-c87845-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3csQrA6PS6jmDacrkIYHkB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c87845-dark.svg"><img alt="Got Me Hypnotized · Michael Caspar" src="assets/track-4-c87845-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3shlF4VgwcbrQvmj98hE5c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c87845-dark.svg"><img alt="Low Again · BOVSKI" src="assets/track-5-c87845-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5XXqbLNU37yCCh0IepBFgG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c87845-dark.svg"><img alt="The Anthem (White House) · White House" src="assets/track-6-c87845-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-83cc2f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6TJjoT02x2CMmWtYc4z3XD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-83cc2f-dark.svg"><img alt="CHASING HIGHS - TECHNO · TECHNO N TEQUILLA, chloe evee" src="assets/track-0-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2kVdxDRRTgLs7ikCfne8KI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-83cc2f-dark.svg"><img alt="XOXO · Doctor Dussel, Hektic Squad" src="assets/track-1-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4lruxp9gOdBIO3kziFst8C"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-83cc2f-dark.svg"><img alt="Smalltown Boy · Ellister" src="assets/track-2-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4U0bA2JElbMSB11HJzQL2I"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-83cc2f-dark.svg"><img alt="Out Of This World - It&#39;s A Dream · WhyAsk!" src="assets/track-3-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/785ZtKEQchtclHPNjEsOfV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-83cc2f-dark.svg"><img alt="In the Darkest Night · Technoir" src="assets/track-4-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5aRzgBs51auWve1w3wMT3N"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-83cc2f-dark.svg"><img alt="life gets hard - Nicolas Binder Remix · iilliaa, Nicolas Binder" src="assets/track-5-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7CNavngZ0AnL8NLML24fy4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-83cc2f-dark.svg"><img alt="Till The End - Sped Up · Lqier" src="assets/track-6-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,417 commits</summary>
+<summary><b>2026</b> · 4,420 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,473 commits</summary>
+<summary>December 2026 · 1,476 commits</summary>
 <br>
 
 <picture>
