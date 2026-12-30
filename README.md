@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-9e22da-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-9e22da-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4OJQaGOKKlBPOhkKQqmT13"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-9e22da-dark.svg"><img alt="I GOT YOU · dj Joov3yn, Honestlytipe, Camtorrws" src="assets/track-0-9e22da-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/753IL3M004m9xo6EDzu0Yz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-9e22da-dark.svg"><img alt="Techno From Bavaria · German Club Mafia" src="assets/track-1-9e22da-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0QVmdMerB4vriCYKgmJp5x"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-9e22da-dark.svg"><img alt="Love Me Hate Me · Asi" src="assets/track-2-9e22da-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/46it1zNfCh3IvYmS72enpW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-9e22da-dark.svg"><img alt="Shameless (Techno) · ΛTLΛS" src="assets/track-3-9e22da-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4vgGLSuAksJkvCCoLf4tSX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-9e22da-dark.svg"><img alt="Open Up · NONSENSE" src="assets/track-4-9e22da-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5ageqGMg76H0xCbo6hWfj5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-9e22da-dark.svg"><img alt="Beggin (Hardtekk) - Slowed · azi, r0pss" src="assets/track-5-9e22da-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6wSEQjF03gVTMF2gTK3099"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-9e22da-dark.svg"><img alt="All My Life · NSLZ, jnny" src="assets/track-6-9e22da-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-25749c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-25749c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2bxYYonUCgX3gKuHbjpneh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-25749c-dark.svg"><img alt="No Better Feeling · German Club Mafia" src="assets/track-0-25749c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/42O31gY8N28p4DAk7YYkeM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-25749c-dark.svg"><img alt="Get Shaky (Macon&#39;s Remix) · The Ian Carey Project, Macon" src="assets/track-1-25749c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5qlUx9z0dElbbWFP8VRz4p"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-25749c-dark.svg"><img alt="Mirrors · Valexus" src="assets/track-2-25749c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2FWVwfXpwnekqUsCUFiyXz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-25749c-dark.svg"><img alt="I Follow Rivers - Techno Version · Astech" src="assets/track-3-25749c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2Kyvw9yW0qNaZWwuYepfwt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-25749c-dark.svg"><img alt="LMB · newvo1d, visioner." src="assets/track-4-25749c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1K0w2s2CQ1FcFSAZPJdI4R"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-25749c-dark.svg"><img alt="All The Legends · Feta Felice" src="assets/track-5-25749c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4bZG8Rg2mUGDLIYjW5tm4V"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-25749c-dark.svg"><img alt="Set Me Free · Peodsgns" src="assets/track-6-25749c-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,481 commits</summary>
+<summary><b>2026</b> · 4,486 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,537 commits</summary>
+<summary>December 2026 · 1,542 commits</summary>
 <br>
 
 <picture>
