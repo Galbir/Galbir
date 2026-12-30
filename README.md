@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6ef7b8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5lfuQ9C0UOnmH4tRXrDjIK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6ef7b8-dark.svg"><img alt="Last 2 Leave · BL3SS, LAVINIA" src="assets/track-0-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7wC8cza3mdrJ3WuAlVUstR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6ef7b8-dark.svg"><img alt="Bad It Is · Matway" src="assets/track-1-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4FbCfr8aes7ijk4uccuZhv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6ef7b8-dark.svg"><img alt="Trades · OSTEKKE" src="assets/track-2-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4IfN5m708CGe0zO2PlRZIe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6ef7b8-dark.svg"><img alt="Miss You A Little - Techno · VORTRØN" src="assets/track-3-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7qeZYL46ymxke6rTCzoJnX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6ef7b8-dark.svg"><img alt="TYPESHIT · Jakob57, DUALITY" src="assets/track-4-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3KzT60ql73doDwBHzQlrcC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6ef7b8-dark.svg"><img alt="Babydoll - DnB · tripperbeats (uk)" src="assets/track-5-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5QUQKfOB6b9rIIYT9RVbdp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6ef7b8-dark.svg"><img alt="Fly High · Toby Romeo" src="assets/track-6-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-cc5b72-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-cc5b72-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/53KWEmCiWOvYyDWk27ILSB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-cc5b72-dark.svg"><img alt="A Little Bit Of Peace - Sped Up · Dope Amine" src="assets/track-0-cc5b72-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/27PDof4FAFzEctIRIZdq17"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-cc5b72-dark.svg"><img alt="Flying High - Techno · VORTRØN" src="assets/track-1-cc5b72-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5YjxaPC4MeqEcGcXGZuzkL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-cc5b72-dark.svg"><img alt="Still Believe · Luzkan" src="assets/track-2-cc5b72-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3oZR8sKo2HLMSgvjjbTgOK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-cc5b72-dark.svg"><img alt="Where Do We Go? - angst Remix · Bearded Legend, Burgos, angst" src="assets/track-3-cc5b72-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1TvCFECySQJejesGb5Ora0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-cc5b72-dark.svg"><img alt="I Tremble · BASS DRIFTER" src="assets/track-4-cc5b72-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bxdZIOK3zpVOcJhMPLgGq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-cc5b72-dark.svg"><img alt="Gonna Dance with Somebody - Extended Mix · Alle Farben, LUM!X, Noel Holler" src="assets/track-5-cc5b72-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5JhnPJ9sjaLcQ75vhGZzws"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-cc5b72-dark.svg"><img alt="NOW IT&#39;S GONE - BL3SS REMIX · IN PARALLEL, BL3SS" src="assets/track-6-cc5b72-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,407 commits</summary>
+<summary><b>2026</b> · 4,412 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,463 commits</summary>
+<summary>December 2026 · 1,468 commits</summary>
 <br>
 
 <picture>
