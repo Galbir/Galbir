@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-dfd7c6-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-dfd7c6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4nOVDcu9Vv4owjeonZx5Qs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-dfd7c6-dark.svg"><img alt="Stolen Dance - Hypertechno · Macon" src="assets/track-0-dfd7c6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0hEGq8206xu2UZyezFq2PI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-dfd7c6-dark.svg"><img alt="Bonnie and Clyde · CH4YN" src="assets/track-1-dfd7c6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4whwdjHtbTBYuKPOXjoeN5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-dfd7c6-dark.svg"><img alt="Berlin - auf Speed · Nicolas Binder" src="assets/track-2-dfd7c6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/15AlXXrbHUzSt9G614B6te"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-dfd7c6-dark.svg"><img alt="Ferrari Horses - Techno · PRADA" src="assets/track-3-dfd7c6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2ASCVk6mKurUo56yU4Ecz3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-dfd7c6-dark.svg"><img alt="Formula · AJAK" src="assets/track-4-dfd7c6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5h7hlEQh234JYUndmwe2lK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-dfd7c6-dark.svg"><img alt="MOVE · missed." src="assets/track-5-dfd7c6-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5PUvgQIDqnS8SmyXsadEkP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-dfd7c6-dark.svg"><img alt="Shadows · Schleini" src="assets/track-6-dfd7c6-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6a02b3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6a02b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0wj1YxUboSYUffv7byiwum"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6a02b3-dark.svg"><img alt="Supergirl - Techno Version · Astech" src="assets/track-0-6a02b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0i6IwA0yEGjxHaY7O2PKMH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6a02b3-dark.svg"><img alt="Self Aware · Ely Oaks" src="assets/track-1-6a02b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/13JRjckFdJGsmk75YWCpF8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6a02b3-dark.svg"><img alt="Us Two · L.zwo" src="assets/track-2-6a02b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3GrSqB0czQiFkgTBlLykVU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6a02b3-dark.svg"><img alt="Little Talks - Louder Mix · Carter Walsh" src="assets/track-3-6a02b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3JF6tiQGBWZV8QaoYuTMnt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6a02b3-dark.svg"><img alt="(It Goes Like) Nanana - Techno Mix · Copy Paste" src="assets/track-4-6a02b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5EpzGCcC2OYB4JqHADdSQy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6a02b3-dark.svg"><img alt="Life To Begin · BOVSKI" src="assets/track-5-6a02b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/12zVdigZKf0DIyOZPmlRxE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6a02b3-dark.svg"><img alt="Love · DJ Traytex" src="assets/track-6-6a02b3-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,446 commits</summary>
+<summary><b>2026</b> · 4,449 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,502 commits</summary>
+<summary>December 2026 · 1,505 commits</summary>
 <br>
 
 <picture>
