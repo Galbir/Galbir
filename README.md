@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3e07a3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Ko5SpOe66Q1kADA4LiIk3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3e07a3-dark.svg"><img alt="Wicked Game · Toby Romeo" src="assets/track-0-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5CuYJPGCEEOS9PhPkYuWPv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3e07a3-dark.svg"><img alt="Baianà - TECHNO - Radio Edit · M1RK0" src="assets/track-1-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3Ulp1eAMmhPq8NaxzxXbDw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3e07a3-dark.svg"><img alt="Wind Me Up · Iyam Fine" src="assets/track-2-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7AyVWy9yyEYeLHMzGGwdsg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3e07a3-dark.svg"><img alt="She smells like blackcurrant · rusbro." src="assets/track-3-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3UYtRLs6icq6r70eClIIa2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3e07a3-dark.svg"><img alt="One Day · Hektic Squad" src="assets/track-4-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2kiMthQ4uiMk3zkARWX5Q5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3e07a3-dark.svg"><img alt="Fuck You Two · Alfred Heinrichs, Haexxa" src="assets/track-5-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0TRacXQJQUwnAexcZJOZ8t"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3e07a3-dark.svg"><img alt="Feel It In Your Soul (Run It Up) · Feta Felice" src="assets/track-6-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-5c28ff-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0VPT12HYZrAcltnYfFK23A"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-5c28ff-dark.svg"><img alt="Get Shaky (Macon&#39;s Remix) - Extended Mix · Ian Carey Project, Macon" src="assets/track-0-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3xW6Kb3xpdfmmFVZo1It3g"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-5c28ff-dark.svg"><img alt="Bulletproof · Macon" src="assets/track-1-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6qDiT0tIyIi6lt4CFkkTNg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-5c28ff-dark.svg"><img alt="Lonely Boy · L.zwo" src="assets/track-2-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2rVX1TsrEF5D9sD4O6kSA2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-5c28ff-dark.svg"><img alt="Falling · BOVSKI" src="assets/track-3-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1TvCFECySQJejesGb5Ora0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-5c28ff-dark.svg"><img alt="I Tremble · BASS DRIFTER" src="assets/track-4-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5ohhRA1GMQE0iu7zkZbzrK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-5c28ff-dark.svg"><img alt="LIGHT - TEKKNO · TEKKNO GOD" src="assets/track-5-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2E7AvgTYsaavMkKeH9TH6d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-5c28ff-dark.svg"><img alt="ALREADY OVER IT · bystander, emerge" src="assets/track-6-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,469 commits</summary>
+<summary><b>2026</b> · 4,472 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,525 commits</summary>
+<summary>December 2026 · 1,528 commits</summary>
 <br>
 
 <picture>
