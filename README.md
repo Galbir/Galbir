@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-39fd5f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/48Kgy7vzliRbcQ3GAOPbsD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-39fd5f-dark.svg"><img alt="Lights · JOXION, Carlyn" src="assets/track-0-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4z4zpuNgbn9imgNwqFspsX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-39fd5f-dark.svg"><img alt="I&#39;m Not Angry Anymore - UK HOUSE - Extended Mix · UK AUX &amp; UK ARYA (Duo)" src="assets/track-1-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/36ynN6GyVbPfHgVDFHdJJT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-39fd5f-dark.svg"><img alt="The Funeral - Techno · VORTRØN" src="assets/track-2-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1UpdoXaPcCZYUjAt6SxDyU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-39fd5f-dark.svg"><img alt="Sleeping with the devil · Layzee Gold" src="assets/track-3-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6HbkY2GpucVoeGkU1J7vqh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-39fd5f-dark.svg"><img alt="BAD IDEAS (TEKKNO) (SLOWED + REVERB) · Clarke 99" src="assets/track-4-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2AntqrOAGgb5JecbPDkxbD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-39fd5f-dark.svg"><img alt="BAD IDEAS (TEKKNO) (SPED UP) · Clarke 99" src="assets/track-5-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-39fd5f-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-6-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6ef7b8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5lfuQ9C0UOnmH4tRXrDjIK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6ef7b8-dark.svg"><img alt="Last 2 Leave · BL3SS, LAVINIA" src="assets/track-0-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7wC8cza3mdrJ3WuAlVUstR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6ef7b8-dark.svg"><img alt="Bad It Is · Matway" src="assets/track-1-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4FbCfr8aes7ijk4uccuZhv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6ef7b8-dark.svg"><img alt="Trades · OSTEKKE" src="assets/track-2-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4IfN5m708CGe0zO2PlRZIe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6ef7b8-dark.svg"><img alt="Miss You A Little - Techno · VORTRØN" src="assets/track-3-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7qeZYL46ymxke6rTCzoJnX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6ef7b8-dark.svg"><img alt="TYPESHIT · Jakob57, DUALITY" src="assets/track-4-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3KzT60ql73doDwBHzQlrcC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6ef7b8-dark.svg"><img alt="Babydoll - DnB · tripperbeats (uk)" src="assets/track-5-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5QUQKfOB6b9rIIYT9RVbdp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6ef7b8-dark.svg"><img alt="Fly High · Toby Romeo" src="assets/track-6-6ef7b8-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,403 commits</summary>
+<summary><b>2026</b> · 4,407 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,459 commits</summary>
+<summary>December 2026 · 1,463 commits</summary>
 <br>
 
 <picture>
