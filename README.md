@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-5ec821-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-5ec821-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/68A24LdTPdQyUuWCBSBG8E"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-5ec821-dark.svg"><img alt="People You Know - Techno Version · Hyper Fox, Tyanna" src="assets/track-0-5ec821-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5NUabB7tolJNZkVcwJkmwc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-5ec821-dark.svg"><img alt="Lights On · tehnik" src="assets/track-1-5ec821-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2UuFaRPQxv7UUiEfC9ReVr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-5ec821-dark.svg"><img alt="MEET YOU AT THE GRAVEYARD - TECHNO · FUTURAMI" src="assets/track-2-5ec821-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0OdOcPsaLFiUNvNJUaFLSJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-5ec821-dark.svg"><img alt="Bongo Bong · Rene Rodrigezz, Jean Juan, DON SANDRO" src="assets/track-3-5ec821-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/19uOsAdrppA8s45CTyGJEF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-5ec821-dark.svg"><img alt="Where Are You Now - Techno Version · Hypermorph, Snoblack" src="assets/track-4-5ec821-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/141M2i4wlPJG3i8DHakv3Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-5ec821-dark.svg"><img alt="Beamer Boy - Techno · Exhastedd" src="assets/track-5-5ec821-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6H3P8kRTYjYbk1RpprOfiq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-5ec821-dark.svg"><img alt="Frozen · Nicolas Binder" src="assets/track-6-5ec821-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6e95b3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4fnIpHJhCExtKQD8PNIp4A"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6e95b3-dark.svg"><img alt="Wonderful Days · GAZZ" src="assets/track-0-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6HbkY2GpucVoeGkU1J7vqh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6e95b3-dark.svg"><img alt="BAD IDEAS (TEKKNO) (SLOWED + REVERB) · Clarke 99" src="assets/track-1-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2AntqrOAGgb5JecbPDkxbD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6e95b3-dark.svg"><img alt="BAD IDEAS (TEKKNO) (SPED UP) · Clarke 99" src="assets/track-2-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6e95b3-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-3-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0fYVliAYKHuPmECRs1pbRf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6e95b3-dark.svg"><img alt="Renegades · X Ambassadors" src="assets/track-4-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7a86XRg84qjasly9f6bPSD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6e95b3-dark.svg"><img alt="We Are Young (feat. Janelle Monáe) · fun., Janelle Monáe" src="assets/track-5-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6SC9DUmZnaNyrmARkM0wu5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6e95b3-dark.svg"><img alt="Running Home to You · Bee Caves" src="assets/track-6-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,456 commits</summary>
+<summary><b>2026</b> · 4,460 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,512 commits</summary>
+<summary>December 2026 · 1,516 commits</summary>
 <br>
 
 <picture>
