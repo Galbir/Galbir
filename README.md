@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e3e96b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2olXIRG0Nev7cr9D8Z340Q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e3e96b-dark.svg"><img alt="Pool - Gravagerz Version - Slowed Down · Gravagerz, kiki wera" src="assets/track-0-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6nbSUzBdCYobsBhLAlJPF7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e3e96b-dark.svg"><img alt="Turn Me On · Ely Oaks" src="assets/track-1-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0Z0XlaMehqybnKfHgdpflw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e3e96b-dark.svg"><img alt="IN AND OUT OF INFINITY · HMWME" src="assets/track-2-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5cyHqE6XsCHVf9LdJE4s1m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e3e96b-dark.svg"><img alt="See The Moon · Subsurface" src="assets/track-3-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/469C1OoO3ntFCJ61GG0mnH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e3e96b-dark.svg"><img alt="Loving the high · MilleniumKid" src="assets/track-4-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2ljBhco4KFaGWG5knIRYOv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e3e96b-dark.svg"><img alt="Lonely Ghost · missed." src="assets/track-5-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5PWUBCQxyefIgfiBLkfOs9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e3e96b-dark.svg"><img alt="Like U · Bachi" src="assets/track-6-e3e96b-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-64fe2b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4kdIgPz5w5u3YtgkjtQLKK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-64fe2b-dark.svg"><img alt="All Of My Emotions · Baumeister98, BabaBass3000" src="assets/track-0-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2exDvqB0bBpqny655tCpxQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-64fe2b-dark.svg"><img alt="Dark Room in LA · Michael Caspar" src="assets/track-1-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4oDzkgu5WCmcdGmnxlq7wp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-64fe2b-dark.svg"><img alt="Where Do You Want To Go · skywave" src="assets/track-2-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7c4nLK2DUERlJ0JO3mOFBR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-64fe2b-dark.svg"><img alt="Head In The Clouds · UK AUX &amp; UK ARYA (Duo)" src="assets/track-3-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5gHF1EIrJX1CdlyYZ1ZZlD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-64fe2b-dark.svg"><img alt="Cold as Ice · TEKKMODE" src="assets/track-4-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0gRb5QXeE8bXRRRR06R8SW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-64fe2b-dark.svg"><img alt="Drunk Wishing · Distant Matter, Arden Jones" src="assets/track-5-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7p024zy1LBUoStENbvM28K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-64fe2b-dark.svg"><img alt="ride or die · FLOWFAZE" src="assets/track-6-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,392 commits</summary>
+<summary><b>2026</b> · 4,395 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,448 commits</summary>
+<summary>December 2026 · 1,451 commits</summary>
 <br>
 
 <picture>
