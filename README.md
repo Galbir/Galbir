@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-53630d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-53630d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4G7u4sTwL5pwGyTh7UcCwU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-53630d-dark.svg"><img alt="Deep End · TAKTSTÖRER" src="assets/track-0-53630d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0PXXa9VPlHmdZO1Y2ce5mw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-53630d-dark.svg"><img alt="Ur Face · LeDorean" src="assets/track-1-53630d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4CKTzU1sKGCXBthbqbqsjm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-53630d-dark.svg"><img alt="BAD IDEA · bystander" src="assets/track-2-53630d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1CgxOAjn3pQW03LRhIGE49"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-53630d-dark.svg"><img alt="Metamorphosis - MNEEMO Remix · emi, MNEEMO" src="assets/track-3-53630d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/053L7EmQMu2i4en1eMYN8X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-53630d-dark.svg"><img alt="gonna have a good time · NOVEMBER KID" src="assets/track-4-53630d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6xRLvYRfJU5mkirKczGXpJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-53630d-dark.svg"><img alt="love u so · Majes" src="assets/track-5-53630d-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2BrXyws6nGMptYOUB3HmHx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-53630d-dark.svg"><img alt="All Good Things (Come To An End) · Blura" src="assets/track-6-53630d-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-48de30-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-48de30-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4lCgiEtUm2rLnN8Oia50JB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-48de30-dark.svg"><img alt="save your tears hardstyle · HARDSTYLE CHAMP" src="assets/track-0-48de30-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5x46XJ4q8046CZak1LA7cM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-48de30-dark.svg"><img alt="Heads Will Roll - Techno Mix · Orzechuu" src="assets/track-1-48de30-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3UNFxlBjWm6zcu8Dm11XvX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-48de30-dark.svg"><img alt="Cure For Me - Slowed · Dark Triad Hardcore" src="assets/track-2-48de30-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3l5NaXH6XCCLnnEfPolp2o"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-48de30-dark.svg"><img alt="Ares · Bachi" src="assets/track-3-48de30-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3bTZqvSjLOcNmbkpmdhNM1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-48de30-dark.svg"><img alt="Out Of My Life · Baika" src="assets/track-4-48de30-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1Fjvt3hs8mTJHfbj2tCVmz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-48de30-dark.svg"><img alt="Sorry Mama - Techno Mix · Lindberg, Amy Lyons" src="assets/track-5-48de30-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3bcV8Z0eTnh8I7qx2hcytY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-48de30-dark.svg"><img alt="meet you at the graveyard · edphorix, I Don&#39;t Speak French" src="assets/track-6-48de30-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,463 commits</summary>
+<summary><b>2026</b> · 4,465 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,519 commits</summary>
+<summary>December 2026 · 1,521 commits</summary>
 <br>
 
 <picture>
