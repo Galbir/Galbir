@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-5c28ff-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0VPT12HYZrAcltnYfFK23A"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-5c28ff-dark.svg"><img alt="Get Shaky (Macon&#39;s Remix) - Extended Mix · Ian Carey Project, Macon" src="assets/track-0-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3xW6Kb3xpdfmmFVZo1It3g"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-5c28ff-dark.svg"><img alt="Bulletproof · Macon" src="assets/track-1-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6qDiT0tIyIi6lt4CFkkTNg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-5c28ff-dark.svg"><img alt="Lonely Boy · L.zwo" src="assets/track-2-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2rVX1TsrEF5D9sD4O6kSA2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-5c28ff-dark.svg"><img alt="Falling · BOVSKI" src="assets/track-3-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1TvCFECySQJejesGb5Ora0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-5c28ff-dark.svg"><img alt="I Tremble · BASS DRIFTER" src="assets/track-4-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5ohhRA1GMQE0iu7zkZbzrK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-5c28ff-dark.svg"><img alt="LIGHT - TEKKNO · TEKKNO GOD" src="assets/track-5-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2E7AvgTYsaavMkKeH9TH6d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-5c28ff-dark.svg"><img alt="ALREADY OVER IT · bystander, emerge" src="assets/track-6-5c28ff-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c098ec-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c098ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3NS4Ig26lvvVoIz0CngOmm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c098ec-dark.svg"><img alt="Never Fall Down · Mondello&#39;G, LAUWEND" src="assets/track-0-c098ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6BsCZ4Ufsg8pOwi39xbpPN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c098ec-dark.svg"><img alt="Lost · L.zwo" src="assets/track-1-c098ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1ugTwaBedJurhiKzMkc2l1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c098ec-dark.svg"><img alt="Hey Now (Techno Mix) · PARALYZED" src="assets/track-2-c098ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0aCCUVKEAKFYGsUJDrIRsk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c098ec-dark.svg"><img alt="Stand Your Ground · Akros" src="assets/track-3-c098ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3RVkUqBaV3f8TZRESsLtAq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c098ec-dark.svg"><img alt="Jar Of Hearts · YUNIQUE." src="assets/track-4-c098ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7J9UfGlbrztnuRsCl5BPxA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c098ec-dark.svg"><img alt="All The Right Moves - Techno Version · D-Push" src="assets/track-5-c098ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2EFUhgxpNeMSZthPydeeLd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c098ec-dark.svg"><img alt="like a comet · GROMIT, Frederico" src="assets/track-6-c098ec-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,472 commits</summary>
+<summary><b>2026</b> · 4,475 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,528 commits</summary>
+<summary>December 2026 · 1,531 commits</summary>
 <br>
 
 <picture>
