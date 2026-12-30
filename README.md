@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-6e95b3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4fnIpHJhCExtKQD8PNIp4A"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-6e95b3-dark.svg"><img alt="Wonderful Days · GAZZ" src="assets/track-0-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6HbkY2GpucVoeGkU1J7vqh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-6e95b3-dark.svg"><img alt="BAD IDEAS (TEKKNO) (SLOWED + REVERB) · Clarke 99" src="assets/track-1-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2AntqrOAGgb5JecbPDkxbD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-6e95b3-dark.svg"><img alt="BAD IDEAS (TEKKNO) (SPED UP) · Clarke 99" src="assets/track-2-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-6e95b3-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-3-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0fYVliAYKHuPmECRs1pbRf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-6e95b3-dark.svg"><img alt="Renegades · X Ambassadors" src="assets/track-4-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7a86XRg84qjasly9f6bPSD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-6e95b3-dark.svg"><img alt="We Are Young (feat. Janelle Monáe) · fun., Janelle Monáe" src="assets/track-5-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6SC9DUmZnaNyrmARkM0wu5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-6e95b3-dark.svg"><img alt="Running Home to You · Bee Caves" src="assets/track-6-6e95b3-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-53630d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-53630d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4G7u4sTwL5pwGyTh7UcCwU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-53630d-dark.svg"><img alt="Deep End · TAKTSTÖRER" src="assets/track-0-53630d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0PXXa9VPlHmdZO1Y2ce5mw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-53630d-dark.svg"><img alt="Ur Face · LeDorean" src="assets/track-1-53630d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4CKTzU1sKGCXBthbqbqsjm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-53630d-dark.svg"><img alt="BAD IDEA · bystander" src="assets/track-2-53630d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1CgxOAjn3pQW03LRhIGE49"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-53630d-dark.svg"><img alt="Metamorphosis - MNEEMO Remix · emi, MNEEMO" src="assets/track-3-53630d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/053L7EmQMu2i4en1eMYN8X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-53630d-dark.svg"><img alt="gonna have a good time · NOVEMBER KID" src="assets/track-4-53630d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6xRLvYRfJU5mkirKczGXpJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-53630d-dark.svg"><img alt="love u so · Majes" src="assets/track-5-53630d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2BrXyws6nGMptYOUB3HmHx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-53630d-dark.svg"><img alt="All Good Things (Come To An End) · Blura" src="assets/track-6-53630d-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,460 commits</summary>
+<summary><b>2026</b> · 4,463 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,516 commits</summary>
+<summary>December 2026 · 1,519 commits</summary>
 <br>
 
 <picture>
