@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c098ec-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c098ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3NS4Ig26lvvVoIz0CngOmm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c098ec-dark.svg"><img alt="Never Fall Down · Mondello&#39;G, LAUWEND" src="assets/track-0-c098ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6BsCZ4Ufsg8pOwi39xbpPN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c098ec-dark.svg"><img alt="Lost · L.zwo" src="assets/track-1-c098ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1ugTwaBedJurhiKzMkc2l1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c098ec-dark.svg"><img alt="Hey Now (Techno Mix) · PARALYZED" src="assets/track-2-c098ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0aCCUVKEAKFYGsUJDrIRsk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c098ec-dark.svg"><img alt="Stand Your Ground · Akros" src="assets/track-3-c098ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3RVkUqBaV3f8TZRESsLtAq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c098ec-dark.svg"><img alt="Jar Of Hearts · YUNIQUE." src="assets/track-4-c098ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7J9UfGlbrztnuRsCl5BPxA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c098ec-dark.svg"><img alt="All The Right Moves - Techno Version · D-Push" src="assets/track-5-c098ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2EFUhgxpNeMSZthPydeeLd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c098ec-dark.svg"><img alt="like a comet · GROMIT, Frederico" src="assets/track-6-c098ec-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-014b5c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-014b5c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/32nlM6EqRoBQYJDer9AA34"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-014b5c-dark.svg"><img alt="We Can&#39;t Stop · BOVSKI" src="assets/track-0-014b5c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2GUJVz8cDtBePu2hd9oYZx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-014b5c-dark.svg"><img alt="i like the way you kiss me · Valexus" src="assets/track-1-014b5c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1eazMLblFwx60PlH6e506v"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-014b5c-dark.svg"><img alt="Borderline · Ely Oaks, LAVINIA" src="assets/track-2-014b5c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0eUKEde0tLCWEpNY5kdq3U"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-014b5c-dark.svg"><img alt="Come Alive · CheapeX" src="assets/track-3-014b5c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0ioP5NQ9LeSqPShk8XTcMc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-014b5c-dark.svg"><img alt="ALREADY OVER IT - SPED UP · bystander, emerge" src="assets/track-4-014b5c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2ZoBfe7JetuNgq2bJnDfP6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-014b5c-dark.svg"><img alt="I&#39;m Not Angry Anymore · LUCØ, Alice Gray" src="assets/track-5-014b5c-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0jP026rAZNwKyzOKPAGEeQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-014b5c-dark.svg"><img alt="Babydoll - TECHNO · DAXTX" src="assets/track-6-014b5c-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,475 commits</summary>
+<summary><b>2026</b> · 4,477 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,531 commits</summary>
+<summary>December 2026 · 1,533 commits</summary>
 <br>
 
 <picture>
