@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d5b3f8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5NoIDaacAEA4UEWn9qXIhA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d5b3f8-dark.svg"><img alt="Duality · Montee" src="assets/track-0-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0REe8sIYdFPMwXmsCEzxH0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d5b3f8-dark.svg"><img alt="Blue Strips - TECHNO · DAXTX" src="assets/track-1-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7DK2J9oOTqXCdMYkluYfjX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d5b3f8-dark.svg"><img alt="Low Again - Niall T Remix · BOVSKI, Niall T" src="assets/track-2-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4rGKCr6pj3tKNWJvICbOaZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d5b3f8-dark.svg"><img alt="Moment · Nicolas Binder" src="assets/track-3-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4DrDlGJ4NejPWKTd2t3jvo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d5b3f8-dark.svg"><img alt="DISFRUTO - DnB · tripperbeats (uk)" src="assets/track-4-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7yXxtcLkncLplQKCnb06NV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d5b3f8-dark.svg"><img alt="REALIZE · FoxTune, lekri" src="assets/track-5-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2BNdkzxKYSPEias3PegOeE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d5b3f8-dark.svg"><img alt="be around you - FoxTune Remix · Julzs, FoxTune" src="assets/track-6-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-012a75-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-012a75-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1dSKPWw322Aogv293tbjIN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-012a75-dark.svg"><img alt="Insane - Radio Mix · CH4YN" src="assets/track-0-012a75-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5eJDURIMywoJ69TembbwQp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-012a75-dark.svg"><img alt="Self Aware - Techno · FUTURAMI" src="assets/track-1-012a75-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3eNzbY1WUpkve835a1O7iL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-012a75-dark.svg"><img alt="Summertime Sadness - Techno · TEKKNO" src="assets/track-2-012a75-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2ZoBfe7JetuNgq2bJnDfP6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-012a75-dark.svg"><img alt="I&#39;m Not Angry Anymore · LUCØ, Alice Gray" src="assets/track-3-012a75-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1q9tvfBJ59MFGk6MdBht81"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-012a75-dark.svg"><img alt="Black Out Days - speed garage · UK AUX &amp; UK ARYA (Duo)" src="assets/track-4-012a75-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6SKgzKBTOhOwDeJvgRddkz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-012a75-dark.svg"><img alt="TOKYO BY TEKK · FoxTune" src="assets/track-5-012a75-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3358ODoeU1Ql9ntJXKzo3y"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-012a75-dark.svg"><img alt="My Heart Goes Boom · KXXMA, BOVSKI, Corena" src="assets/track-6-012a75-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,424 commits</summary>
+<summary><b>2026</b> · 4,427 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,480 commits</summary>
+<summary>December 2026 · 1,483 commits</summary>
 <br>
 
 <picture>
