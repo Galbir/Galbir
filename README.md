@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d199c4-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d199c4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3H4urQCiMmcwZN6iQiHqzo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d199c4-dark.svg"><img alt="ART DECO - TEKKNO SPED UP · Clarke 99" src="assets/track-0-d199c4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6rtScMusxtb5QSxi1mbWtd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d199c4-dark.svg"><img alt="Never Die - CH4YN Remix · Sono, CH4YN" src="assets/track-1-d199c4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6SnbdAuGo08V06Rija4HQJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d199c4-dark.svg"><img alt="Habits (Stay High) - TECHNO · DAXTX" src="assets/track-2-d199c4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4d2RVaW1zU6Fo70VNN9U4m"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d199c4-dark.svg"><img alt="Sex on Fire · Guala" src="assets/track-3-d199c4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4tFHBnXdoMfIMs80HEdSMX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d199c4-dark.svg"><img alt="Money On The Dash · LUCØ, Alice Gray" src="assets/track-4-d199c4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1XmjxyAtKvFEbUZxN08uZO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d199c4-dark.svg"><img alt="We dont change · Dope Amine" src="assets/track-5-d199c4-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7DcCQuOoQN16qZFOiaJAB6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d199c4-dark.svg"><img alt="Praise The Lord (Da Shine) · TEKKMODE" src="assets/track-6-d199c4-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e95b7d-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e95b7d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2itNe98dt1SRtohPQOIPAv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e95b7d-dark.svg"><img alt="Endjoy · GAZZ" src="assets/track-0-e95b7d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/54MD91u2FSvLu5p5kwktF7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e95b7d-dark.svg"><img alt="Leap Of Faith · Its Jakes" src="assets/track-1-e95b7d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6FLy94dzkNx7uikh1nZTng"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e95b7d-dark.svg"><img alt="i walk this earth all by myself · KXXMA, IOMMI" src="assets/track-2-e95b7d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1PNu7O1OAXLbzV8soONc1K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e95b7d-dark.svg"><img alt="One More Day · DJ Traytex" src="assets/track-3-e95b7d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/11gPgAB32wiwX9RnckkPuv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e95b7d-dark.svg"><img alt="Shut Up And Drive · Techno Mike" src="assets/track-4-e95b7d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/02GPCqwsvBuCi1bd1sq3xC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e95b7d-dark.svg"><img alt="Sonnentanz - Sun Don&#39;t Shine (ELIASDASS Remix) · Klangkarussell, Will Heard, ELIASDASS" src="assets/track-5-e95b7d-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/62F1BVNG6gHWEa08QbH5uU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e95b7d-dark.svg"><img alt="Drugs In My System · JOXION, Ariel Hill" src="assets/track-6-e95b7d-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,432 commits</summary>
+<summary><b>2026</b> · 4,437 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,488 commits</summary>
+<summary>December 2026 · 1,493 commits</summary>
 <br>
 
 <picture>
