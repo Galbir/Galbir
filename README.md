@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-4b096b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-4b096b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5kZPyxSmAvI7Uegx4mSCss"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-4b096b-dark.svg"><img alt="Too Close - Techno Version · Latenz, Mary L. Jane" src="assets/track-0-4b096b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6i2mZ6UDp0hU6yM6lq57ue"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-4b096b-dark.svg"><img alt="Turn L&#39;s Into Lemonade · Spicy Mentality" src="assets/track-1-4b096b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/01Tqud4zlIcF8FbYaMzDaM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-4b096b-dark.svg"><img alt="Cry Baby Cry · CH4YN" src="assets/track-2-4b096b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3QZIWz848L4wL7NGiWeXH4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-4b096b-dark.svg"><img alt="Wake up (Sped Up) · SOULO" src="assets/track-3-4b096b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/034loPMhDruRIVviCdoe08"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-4b096b-dark.svg"><img alt="relax my eyes x children - nightcore · neko" src="assets/track-4-4b096b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7x0SwQUtAYnRShcYcTAI2S"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-4b096b-dark.svg"><img alt="Habits (Stay High)[Techno Edit] · PASSIK, techno rave" src="assets/track-5-4b096b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7HZySx0I1FncDuFlb0J4nA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-4b096b-dark.svg"><img alt="365 (BOVSKI RMX) · BOVSKI, Sampagne" src="assets/track-6-4b096b-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-5ec821-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-5ec821-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/68A24LdTPdQyUuWCBSBG8E"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-5ec821-dark.svg"><img alt="People You Know - Techno Version · Hyper Fox, Tyanna" src="assets/track-0-5ec821-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5NUabB7tolJNZkVcwJkmwc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-5ec821-dark.svg"><img alt="Lights On · tehnik" src="assets/track-1-5ec821-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2UuFaRPQxv7UUiEfC9ReVr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-5ec821-dark.svg"><img alt="MEET YOU AT THE GRAVEYARD - TECHNO · FUTURAMI" src="assets/track-2-5ec821-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0OdOcPsaLFiUNvNJUaFLSJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-5ec821-dark.svg"><img alt="Bongo Bong · Rene Rodrigezz, Jean Juan, DON SANDRO" src="assets/track-3-5ec821-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/19uOsAdrppA8s45CTyGJEF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-5ec821-dark.svg"><img alt="Where Are You Now - Techno Version · Hypermorph, Snoblack" src="assets/track-4-5ec821-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/141M2i4wlPJG3i8DHakv3Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-5ec821-dark.svg"><img alt="Beamer Boy - Techno · Exhastedd" src="assets/track-5-5ec821-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6H3P8kRTYjYbk1RpprOfiq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-5ec821-dark.svg"><img alt="Frozen · Nicolas Binder" src="assets/track-6-5ec821-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,453 commits</summary>
+<summary><b>2026</b> · 4,456 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,509 commits</summary>
+<summary>December 2026 · 1,512 commits</summary>
 <br>
 
 <picture>
