@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-83cc2f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6TJjoT02x2CMmWtYc4z3XD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-83cc2f-dark.svg"><img alt="CHASING HIGHS - TECHNO · TECHNO N TEQUILLA, chloe evee" src="assets/track-0-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2kVdxDRRTgLs7ikCfne8KI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-83cc2f-dark.svg"><img alt="XOXO · Doctor Dussel, Hektic Squad" src="assets/track-1-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4lruxp9gOdBIO3kziFst8C"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-83cc2f-dark.svg"><img alt="Smalltown Boy · Ellister" src="assets/track-2-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4U0bA2JElbMSB11HJzQL2I"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-83cc2f-dark.svg"><img alt="Out Of This World - It&#39;s A Dream · WhyAsk!" src="assets/track-3-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/785ZtKEQchtclHPNjEsOfV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-83cc2f-dark.svg"><img alt="In the Darkest Night · Technoir" src="assets/track-4-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5aRzgBs51auWve1w3wMT3N"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-83cc2f-dark.svg"><img alt="life gets hard - Nicolas Binder Remix · iilliaa, Nicolas Binder" src="assets/track-5-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7CNavngZ0AnL8NLML24fy4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-83cc2f-dark.svg"><img alt="Till The End - Sped Up · Lqier" src="assets/track-6-83cc2f-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d5b3f8-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5NoIDaacAEA4UEWn9qXIhA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d5b3f8-dark.svg"><img alt="Duality · Montee" src="assets/track-0-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0REe8sIYdFPMwXmsCEzxH0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d5b3f8-dark.svg"><img alt="Blue Strips - TECHNO · DAXTX" src="assets/track-1-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7DK2J9oOTqXCdMYkluYfjX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d5b3f8-dark.svg"><img alt="Low Again - Niall T Remix · BOVSKI, Niall T" src="assets/track-2-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4rGKCr6pj3tKNWJvICbOaZ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d5b3f8-dark.svg"><img alt="Moment · Nicolas Binder" src="assets/track-3-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4DrDlGJ4NejPWKTd2t3jvo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d5b3f8-dark.svg"><img alt="DISFRUTO - DnB · tripperbeats (uk)" src="assets/track-4-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7yXxtcLkncLplQKCnb06NV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d5b3f8-dark.svg"><img alt="REALIZE · FoxTune, lekri" src="assets/track-5-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2BNdkzxKYSPEias3PegOeE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d5b3f8-dark.svg"><img alt="be around you - FoxTune Remix · Julzs, FoxTune" src="assets/track-6-d5b3f8-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,420 commits</summary>
+<summary><b>2026</b> · 4,424 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,476 commits</summary>
+<summary>December 2026 · 1,480 commits</summary>
 <br>
 
 <picture>
