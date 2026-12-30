@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-25749c-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-25749c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2bxYYonUCgX3gKuHbjpneh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-25749c-dark.svg"><img alt="No Better Feeling · German Club Mafia" src="assets/track-0-25749c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/42O31gY8N28p4DAk7YYkeM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-25749c-dark.svg"><img alt="Get Shaky (Macon&#39;s Remix) · The Ian Carey Project, Macon" src="assets/track-1-25749c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5qlUx9z0dElbbWFP8VRz4p"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-25749c-dark.svg"><img alt="Mirrors · Valexus" src="assets/track-2-25749c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2FWVwfXpwnekqUsCUFiyXz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-25749c-dark.svg"><img alt="I Follow Rivers - Techno Version · Astech" src="assets/track-3-25749c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2Kyvw9yW0qNaZWwuYepfwt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-25749c-dark.svg"><img alt="LMB · newvo1d, visioner." src="assets/track-4-25749c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1K0w2s2CQ1FcFSAZPJdI4R"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-25749c-dark.svg"><img alt="All The Legends · Feta Felice" src="assets/track-5-25749c-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4bZG8Rg2mUGDLIYjW5tm4V"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-25749c-dark.svg"><img alt="Set Me Free · Peodsgns" src="assets/track-6-25749c-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-b92613-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-b92613-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1JoXq5XK9jrdXi2aebPO9D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-b92613-dark.svg"><img alt="Switchblade · Silencee" src="assets/track-0-b92613-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5l5u3IbEJClrUusMaUaoxf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-b92613-dark.svg"><img alt="Lost Love · overrated" src="assets/track-1-b92613-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3Fm3ksqwSa7QqqdBqsVhnc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-b92613-dark.svg"><img alt="Malo Tebya · SEREBRO, ANGUISH" src="assets/track-2-b92613-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3FNiFHLleiaWNq8TLxFws0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-b92613-dark.svg"><img alt="Love Song · hornja" src="assets/track-3-b92613-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4P16ychcki8M5UtzZH3pmm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-b92613-dark.svg"><img alt="Bubblegum Bitch - Hardstyle · HARDEST" src="assets/track-4-b92613-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4TSBDNe7m4kDMN1orLD46j"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-b92613-dark.svg"><img alt="Sex, Drugs, Etc. · sozer, HARDSTYLE DEMON, vtnmsn, Frenchcore Demon" src="assets/track-5-b92613-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6dAsjqhndrJZSbUQCuwG1p"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-b92613-dark.svg"><img alt="i kissed (Slowed + Reverb) · yungalligator" src="assets/track-6-b92613-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,486 commits</summary>
+<summary><b>2026</b> · 4,491 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,542 commits</summary>
+<summary>December 2026 · 1,547 commits</summary>
 <br>
 
 <picture>
