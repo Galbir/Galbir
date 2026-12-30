@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-884dfd-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-884dfd-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4ZM76gIEEPYA8ze3H4xAou"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-884dfd-dark.svg"><img alt="wings - Techno (sped up) · Abby The Child" src="assets/track-0-884dfd-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/76SwAeFZmaoZnj3wcdYAox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-884dfd-dark.svg"><img alt="LIFT YOU UP · LUCASSO, MAXIMILIAN KOPP" src="assets/track-1-884dfd-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5BTVvyaOXO2eSGHHuMS5IO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-884dfd-dark.svg"><img alt="Lost in Smoke · Peodsgns" src="assets/track-2-884dfd-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/53KWEmCiWOvYyDWk27ILSB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-884dfd-dark.svg"><img alt="A Little Bit Of Peace - Sped Up · Dope Amine" src="assets/track-3-884dfd-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/27PDof4FAFzEctIRIZdq17"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-884dfd-dark.svg"><img alt="Flying High - Techno · VORTRØN" src="assets/track-4-884dfd-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5YjxaPC4MeqEcGcXGZuzkL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-884dfd-dark.svg"><img alt="Still Believe · Luzkan" src="assets/track-5-884dfd-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3oZR8sKo2HLMSgvjjbTgOK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-884dfd-dark.svg"><img alt="Where Do We Go? - angst Remix · Bearded Legend, Burgos, angst" src="assets/track-6-884dfd-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-c87845-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-c87845-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5SiK0dJjL6TFihlfwz3CxY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-c87845-dark.svg"><img alt="Dream · Schleini" src="assets/track-0-c87845-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1ZyjKvOwNmU9PMcAWQBW8Z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-c87845-dark.svg"><img alt="Fallin back in line - Techno · K-STAN" src="assets/track-1-c87845-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/09aUakRmeFZz2bbCXr2xsU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-c87845-dark.svg"><img alt="Team - Techno · VORTRØN" src="assets/track-2-c87845-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3UVz6ixcGqBo2Iumkx9FdC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-c87845-dark.svg"><img alt="Feel The Magic · High Tekk, NoCheats, Cy_He, Maheshwara" src="assets/track-3-c87845-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3csQrA6PS6jmDacrkIYHkB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-c87845-dark.svg"><img alt="Got Me Hypnotized · Michael Caspar" src="assets/track-4-c87845-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3shlF4VgwcbrQvmj98hE5c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-c87845-dark.svg"><img alt="Low Again · BOVSKI" src="assets/track-5-c87845-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5XXqbLNU37yCCh0IepBFgG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-c87845-dark.svg"><img alt="The Anthem (White House) · White House" src="assets/track-6-c87845-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,413 commits</summary>
+<summary><b>2026</b> · 4,417 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,469 commits</summary>
+<summary>December 2026 · 1,473 commits</summary>
 <br>
 
 <picture>
