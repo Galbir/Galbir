@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-48de30-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-48de30-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4lCgiEtUm2rLnN8Oia50JB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-48de30-dark.svg"><img alt="save your tears hardstyle · HARDSTYLE CHAMP" src="assets/track-0-48de30-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5x46XJ4q8046CZak1LA7cM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-48de30-dark.svg"><img alt="Heads Will Roll - Techno Mix · Orzechuu" src="assets/track-1-48de30-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3UNFxlBjWm6zcu8Dm11XvX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-48de30-dark.svg"><img alt="Cure For Me - Slowed · Dark Triad Hardcore" src="assets/track-2-48de30-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3l5NaXH6XCCLnnEfPolp2o"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-48de30-dark.svg"><img alt="Ares · Bachi" src="assets/track-3-48de30-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3bTZqvSjLOcNmbkpmdhNM1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-48de30-dark.svg"><img alt="Out Of My Life · Baika" src="assets/track-4-48de30-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1Fjvt3hs8mTJHfbj2tCVmz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-48de30-dark.svg"><img alt="Sorry Mama - Techno Mix · Lindberg, Amy Lyons" src="assets/track-5-48de30-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3bcV8Z0eTnh8I7qx2hcytY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-48de30-dark.svg"><img alt="meet you at the graveyard · edphorix, I Don&#39;t Speak French" src="assets/track-6-48de30-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-3e07a3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0Ko5SpOe66Q1kADA4LiIk3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-3e07a3-dark.svg"><img alt="Wicked Game · Toby Romeo" src="assets/track-0-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5CuYJPGCEEOS9PhPkYuWPv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-3e07a3-dark.svg"><img alt="Baianà - TECHNO - Radio Edit · M1RK0" src="assets/track-1-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3Ulp1eAMmhPq8NaxzxXbDw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-3e07a3-dark.svg"><img alt="Wind Me Up · Iyam Fine" src="assets/track-2-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7AyVWy9yyEYeLHMzGGwdsg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-3e07a3-dark.svg"><img alt="She smells like blackcurrant · rusbro." src="assets/track-3-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3UYtRLs6icq6r70eClIIa2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-3e07a3-dark.svg"><img alt="One Day · Hektic Squad" src="assets/track-4-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2kiMthQ4uiMk3zkARWX5Q5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-3e07a3-dark.svg"><img alt="Fuck You Two · Alfred Heinrichs, Haexxa" src="assets/track-5-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0TRacXQJQUwnAexcZJOZ8t"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-3e07a3-dark.svg"><img alt="Feel It In Your Soul (Run It Up) · Feta Felice" src="assets/track-6-3e07a3-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,465 commits</summary>
+<summary><b>2026</b> · 4,469 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,521 commits</summary>
+<summary>December 2026 · 1,525 commits</summary>
 <br>
 
 <picture>
