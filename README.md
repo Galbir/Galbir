@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-64fe2b-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4kdIgPz5w5u3YtgkjtQLKK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-64fe2b-dark.svg"><img alt="All Of My Emotions · Baumeister98, BabaBass3000" src="assets/track-0-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2exDvqB0bBpqny655tCpxQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-64fe2b-dark.svg"><img alt="Dark Room in LA · Michael Caspar" src="assets/track-1-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4oDzkgu5WCmcdGmnxlq7wp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-64fe2b-dark.svg"><img alt="Where Do You Want To Go · skywave" src="assets/track-2-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7c4nLK2DUERlJ0JO3mOFBR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-64fe2b-dark.svg"><img alt="Head In The Clouds · UK AUX &amp; UK ARYA (Duo)" src="assets/track-3-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5gHF1EIrJX1CdlyYZ1ZZlD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-64fe2b-dark.svg"><img alt="Cold as Ice · TEKKMODE" src="assets/track-4-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0gRb5QXeE8bXRRRR06R8SW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-64fe2b-dark.svg"><img alt="Drunk Wishing · Distant Matter, Arden Jones" src="assets/track-5-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7p024zy1LBUoStENbvM28K"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-64fe2b-dark.svg"><img alt="ride or die · FLOWFAZE" src="assets/track-6-64fe2b-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-39fd5f-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/48Kgy7vzliRbcQ3GAOPbsD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-39fd5f-dark.svg"><img alt="Lights · JOXION, Carlyn" src="assets/track-0-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4z4zpuNgbn9imgNwqFspsX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-39fd5f-dark.svg"><img alt="I&#39;m Not Angry Anymore - UK HOUSE - Extended Mix · UK AUX &amp; UK ARYA (Duo)" src="assets/track-1-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/36ynN6GyVbPfHgVDFHdJJT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-39fd5f-dark.svg"><img alt="The Funeral - Techno · VORTRØN" src="assets/track-2-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1UpdoXaPcCZYUjAt6SxDyU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-39fd5f-dark.svg"><img alt="Sleeping with the devil · Layzee Gold" src="assets/track-3-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6HbkY2GpucVoeGkU1J7vqh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-39fd5f-dark.svg"><img alt="BAD IDEAS (TEKKNO) (SLOWED + REVERB) · Clarke 99" src="assets/track-4-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2AntqrOAGgb5JecbPDkxbD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-39fd5f-dark.svg"><img alt="BAD IDEAS (TEKKNO) (SPED UP) · Clarke 99" src="assets/track-5-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-39fd5f-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-6-39fd5f-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,399 commits</summary>
+<summary><b>2026</b> · 4,403 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,455 commits</summary>
+<summary>December 2026 · 1,459 commits</summary>
 <br>
 
 <picture>
