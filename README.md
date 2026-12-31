@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1de0ee-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1de0ee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2kQ9AUWiggYieryKrKMe71"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1de0ee-dark.svg"><img alt="Kisses x My Love (feat. bbyclose) - Caleb Laurenson Mashup · BL3SS, CamrinWatsin, bbyclose, Caleb Laurenson" src="assets/track-0-1de0ee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1de0ee-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-1-1de0ee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7bkDb5gGvNSD9U61pxmbt2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1de0ee-dark.svg"><img alt="All That We Need - Speed Up · LAVISH" src="assets/track-2-1de0ee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6alXb4pazgMER0DukD5SCX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1de0ee-dark.svg"><img alt="Loud Enough · Akros" src="assets/track-3-1de0ee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4x55zV7Kj0yrbVyO395FGX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1de0ee-dark.svg"><img alt="Ho Hey · Gravagerz" src="assets/track-4-1de0ee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7thH2ZtqxmFvgVTqZiZLrg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1de0ee-dark.svg"><img alt="BAD IDEAS (TEKKNO) · Clarke 99" src="assets/track-5-1de0ee-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/65X0r4Ssu0pLkKTVHKJCOI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1de0ee-dark.svg"><img alt="your shadows · yungalligator" src="assets/track-6-1de0ee-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-367b45-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-367b45-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6ilevjTuIVGyRkS6xDumYP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-367b45-dark.svg"><img alt="Disparate Youth · Danell Arma" src="assets/track-0-367b45-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1OPi0WyPnCaMfrEReKjVht"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-367b45-dark.svg"><img alt="Catch Me If You Can - Speed Garage · Iyam Fine" src="assets/track-1-367b45-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2kQ9AUWiggYieryKrKMe71"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-367b45-dark.svg"><img alt="Kisses x My Love (feat. bbyclose) - Caleb Laurenson Mashup · BL3SS, CamrinWatsin, bbyclose, Caleb Laurenson" src="assets/track-2-367b45-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-367b45-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-3-367b45-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bkDb5gGvNSD9U61pxmbt2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-367b45-dark.svg"><img alt="All That We Need - Speed Up · LAVISH" src="assets/track-4-367b45-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6alXb4pazgMER0DukD5SCX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-367b45-dark.svg"><img alt="Loud Enough · Akros" src="assets/track-5-367b45-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4x55zV7Kj0yrbVyO395FGX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-367b45-dark.svg"><img alt="Ho Hey · Gravagerz" src="assets/track-6-367b45-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2026</b> · 4,624 commits</summary>
+<summary><b>2026</b> · 4,627 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>December 2026 · 1,680 commits</summary>
+<summary>December 2026 · 1,683 commits</summary>
 <br>
 
 <picture>
