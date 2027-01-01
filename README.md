@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-e77217-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-e77217-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/09aUakRmeFZz2bbCXr2xsU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-e77217-dark.svg"><img alt="Team - Techno · VORTRØN" src="assets/track-0-e77217-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6ilevjTuIVGyRkS6xDumYP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-e77217-dark.svg"><img alt="Disparate Youth · Danell Arma" src="assets/track-1-e77217-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1OPi0WyPnCaMfrEReKjVht"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-e77217-dark.svg"><img alt="Catch Me If You Can - Speed Garage · Iyam Fine" src="assets/track-2-e77217-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2kQ9AUWiggYieryKrKMe71"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-e77217-dark.svg"><img alt="Kisses x My Love (feat. bbyclose) - Caleb Laurenson Mashup · BL3SS, CamrinWatsin, bbyclose, Caleb Laurenson" src="assets/track-3-e77217-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7f9WkDtkzDEZNwJOxb76PE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-e77217-dark.svg"><img alt="Familiar · Distant Matter" src="assets/track-4-e77217-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7bkDb5gGvNSD9U61pxmbt2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-e77217-dark.svg"><img alt="All That We Need - Speed Up · LAVISH" src="assets/track-5-e77217-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6alXb4pazgMER0DukD5SCX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-e77217-dark.svg"><img alt="Loud Enough · Akros" src="assets/track-6-e77217-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-022f71-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-022f71-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6t4FVeX8spb8nl3Eu4TcqT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-022f71-dark.svg"><img alt="CIGARETTE DAYDREAMS · CHIEF" src="assets/track-0-022f71-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4y5sV6XvDRviooN6Zuw7oD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-022f71-dark.svg"><img alt="too close · Nosi, TROJANA" src="assets/track-1-022f71-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3A0W22WJ59mI91oircAW01"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-022f71-dark.svg"><img alt="Vincent Vega · Oliver Malcolm" src="assets/track-2-022f71-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/28sjLQdKo388BPuQ75IirO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-022f71-dark.svg"><img alt="s*x · beverly" src="assets/track-3-022f71-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7aHchxAlDSkmmoa57CR3U5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-022f71-dark.svg"><img alt="I GOT U · FUZION" src="assets/track-4-022f71-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7tXVLfJMAKzpesxfJZ0e2N"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-022f71-dark.svg"><img alt="Feelings on My Mind · Ford Chupik" src="assets/track-5-022f71-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/09aUakRmeFZz2bbCXr2xsU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-022f71-dark.svg"><img alt="Team - Techno · VORTRØN" src="assets/track-6-022f71-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2027</b> · 60 commits</summary>
+<summary><b>2027</b> · 62 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>January 2027 · 60 commits</summary>
+<summary>January 2027 · 62 commits</summary>
 <br>
 
 <picture>
