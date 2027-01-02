@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-a62063-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-a62063-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0T7tmHtBP6KYhdb4B9c8Az"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-a62063-dark.svg"><img alt="Bullet · Modern Tales" src="assets/track-0-a62063-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7Mh8NbSFgo0hMGE3A4oK5G"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-a62063-dark.svg"><img alt="too much (Super Slowed) · bullish" src="assets/track-1-a62063-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/05VF8uNUAbjkZ9W8NmvllT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-a62063-dark.svg"><img alt="Fear · ^^Tobias slaps" src="assets/track-2-a62063-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5KBM1vB9oIFyw95YgAfRbN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-a62063-dark.svg"><img alt="Babydoll · Ely Oaks" src="assets/track-3-a62063-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5KBM1vB9oIFyw95YgAfRbN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-a62063-dark.svg"><img alt="Babydoll · Ely Oaks" src="assets/track-4-a62063-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0MAkJMyMpQ41l8MSBqxsUp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-a62063-dark.svg"><img alt="NO DRAMA · Dominico Andretti" src="assets/track-5-a62063-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7vWkkgBXPU3yFG9fh9iqDA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-a62063-dark.svg"><img alt="YOU TOOK MY HEART · HMWME" src="assets/track-6-a62063-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-1845e4-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-1845e4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2k2blhbZPiA8wt7I2WqueS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-1845e4-dark.svg"><img alt="A Little Bit Of Peace · Dope Amine" src="assets/track-0-1845e4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0T7tmHtBP6KYhdb4B9c8Az"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-1845e4-dark.svg"><img alt="Bullet · Modern Tales" src="assets/track-1-1845e4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7Mh8NbSFgo0hMGE3A4oK5G"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-1845e4-dark.svg"><img alt="too much (Super Slowed) · bullish" src="assets/track-2-1845e4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/05VF8uNUAbjkZ9W8NmvllT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-1845e4-dark.svg"><img alt="Fear · ^^Tobias slaps" src="assets/track-3-1845e4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5KBM1vB9oIFyw95YgAfRbN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-1845e4-dark.svg"><img alt="Babydoll · Ely Oaks" src="assets/track-4-1845e4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5KBM1vB9oIFyw95YgAfRbN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-1845e4-dark.svg"><img alt="Babydoll · Ely Oaks" src="assets/track-5-1845e4-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0MAkJMyMpQ41l8MSBqxsUp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-1845e4-dark.svg"><img alt="NO DRAMA · Dominico Andretti" src="assets/track-6-1845e4-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2027</b> · 208 commits</summary>
+<summary><b>2027</b> · 210 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>January 2027 · 208 commits</summary>
+<summary>January 2027 · 210 commits</summary>
 <br>
 
 <picture>
