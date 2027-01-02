@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-d8b27a-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-d8b27a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5HyzqdOM55hvpXrShgk67i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-d8b27a-dark.svg"><img alt="4AM · emerge, bystander" src="assets/track-0-d8b27a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5CslQxsOd3xmnHSNURS11l"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-d8b27a-dark.svg"><img alt="not my thing · ostaprod" src="assets/track-1-d8b27a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7bxdZIOK3zpVOcJhMPLgGq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-d8b27a-dark.svg"><img alt="Gonna Dance with Somebody - Extended Mix · Alle Farben, LUM!X, Noel Holler" src="assets/track-2-d8b27a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6t4FVeX8spb8nl3Eu4TcqT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-d8b27a-dark.svg"><img alt="CIGARETTE DAYDREAMS · CHIEF" src="assets/track-3-d8b27a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4y5sV6XvDRviooN6Zuw7oD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-d8b27a-dark.svg"><img alt="too close · Nosi, TROJANA" src="assets/track-4-d8b27a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/3A0W22WJ59mI91oircAW01"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-d8b27a-dark.svg"><img alt="Vincent Vega · Oliver Malcolm" src="assets/track-5-d8b27a-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/28sjLQdKo388BPuQ75IirO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-d8b27a-dark.svg"><img alt="s*x · beverly" src="assets/track-6-d8b27a-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-9b5ad3-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-9b5ad3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7a26P0veYLhs2lJA6PRlcj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-9b5ad3-dark.svg"><img alt="You are not alone · Bachi" src="assets/track-0-9b5ad3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5HyzqdOM55hvpXrShgk67i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-9b5ad3-dark.svg"><img alt="4AM · emerge, bystander" src="assets/track-1-9b5ad3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5CslQxsOd3xmnHSNURS11l"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-9b5ad3-dark.svg"><img alt="not my thing · ostaprod" src="assets/track-2-9b5ad3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7bxdZIOK3zpVOcJhMPLgGq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-9b5ad3-dark.svg"><img alt="Gonna Dance with Somebody - Extended Mix · Alle Farben, LUM!X, Noel Holler" src="assets/track-3-9b5ad3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6t4FVeX8spb8nl3Eu4TcqT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-9b5ad3-dark.svg"><img alt="CIGARETTE DAYDREAMS · CHIEF" src="assets/track-4-9b5ad3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4y5sV6XvDRviooN6Zuw7oD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-9b5ad3-dark.svg"><img alt="too close · Nosi, TROJANA" src="assets/track-5-9b5ad3-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3A0W22WJ59mI91oircAW01"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-9b5ad3-dark.svg"><img alt="Vincent Vega · Oliver Malcolm" src="assets/track-6-9b5ad3-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2027</b> · 190 commits</summary>
+<summary><b>2027</b> · 193 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>January 2027 · 190 commits</summary>
+<summary>January 2027 · 193 commits</summary>
 <br>
 
 <picture>
