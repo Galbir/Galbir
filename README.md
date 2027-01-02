@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-caa6ec-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-caa6ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/1TvCFECySQJejesGb5Ora0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-caa6ec-dark.svg"><img alt="I Tremble · BASS DRIFTER" src="assets/track-0-caa6ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7a26P0veYLhs2lJA6PRlcj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-caa6ec-dark.svg"><img alt="You are not alone · Bachi" src="assets/track-1-caa6ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7a26P0veYLhs2lJA6PRlcj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-caa6ec-dark.svg"><img alt="You are not alone · Bachi" src="assets/track-2-caa6ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5HyzqdOM55hvpXrShgk67i"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-caa6ec-dark.svg"><img alt="4AM · emerge, bystander" src="assets/track-3-caa6ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/5CslQxsOd3xmnHSNURS11l"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-caa6ec-dark.svg"><img alt="not my thing · ostaprod" src="assets/track-4-caa6ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/7bxdZIOK3zpVOcJhMPLgGq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-caa6ec-dark.svg"><img alt="Gonna Dance with Somebody - Extended Mix · Alle Farben, LUM!X, Noel Holler" src="assets/track-5-caa6ec-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/6t4FVeX8spb8nl3Eu4TcqT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-caa6ec-dark.svg"><img alt="CIGARETTE DAYDREAMS · CHIEF" src="assets/track-6-caa6ec-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-be0c51-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-be0c51-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0MAkJMyMpQ41l8MSBqxsUp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-be0c51-dark.svg"><img alt="NO DRAMA · Dominico Andretti" src="assets/track-0-be0c51-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7vWkkgBXPU3yFG9fh9iqDA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-be0c51-dark.svg"><img alt="YOU TOOK MY HEART · HMWME" src="assets/track-1-be0c51-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/2L5FCkyzwgpPMsgoTuB7qr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-be0c51-dark.svg"><img alt="Confused 133 · Ninezz" src="assets/track-2-be0c51-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5u9Gd8LS4EAwRkG0iewlqX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-be0c51-dark.svg"><img alt="I Can&#39;t Sleep · Albi, K.Flay" src="assets/track-3-be0c51-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6459mr6pTz0WUQRWOXZlAT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-be0c51-dark.svg"><img alt="I FEEL SO COLD · LIUFO" src="assets/track-4-be0c51-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/1TvCFECySQJejesGb5Ora0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-be0c51-dark.svg"><img alt="I Tremble · BASS DRIFTER" src="assets/track-5-be0c51-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/7a26P0veYLhs2lJA6PRlcj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-be0c51-dark.svg"><img alt="You are not alone · Bachi" src="assets/track-6-be0c51-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2027</b> · 195 commits</summary>
+<summary><b>2027</b> · 198 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>January 2027 · 195 commits</summary>
+<summary>January 2027 · 198 commits</summary>
 <br>
 
 <picture>
