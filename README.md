@@ -55,14 +55,14 @@
   <img alt="Building with Claude Code" src="assets/claude-light.svg" width="100%">
 </picture>
 
-<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-b25684-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-b25684-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4fLnoXqsxHZFvGKppc7kCr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-b25684-dark.svg"><img alt="Cynical · twocolors, Safri Duo, Chris de Sarandy" src="assets/track-0-b25684-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/78BBuc8L0Li1nnCsLaI0vL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-b25684-dark.svg"><img alt="New Religion · Bebe Rexha, Faithless" src="assets/track-1-b25684-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4gA4ndECS37Q9EtanM0SVG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-b25684-dark.svg"><img alt="Last Night (feat. Sadie Rose Van) · Henri PFR, Sadie Rose Van" src="assets/track-2-b25684-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/2devxXJUTEIFmgt8cXaqmO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-b25684-dark.svg"><img alt="Why Boy · Steff da Campo, Dave Crusher" src="assets/track-3-b25684-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/4paPZYcTcMQmY6hX9JFfiC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-b25684-dark.svg"><img alt="Miles Away · Ofenbach" src="assets/track-4-b25684-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/0IlhLP63tfSCVJyPF5KYnk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-b25684-dark.svg"><img alt="Overdrive (feat. Norma Jean Martine) - Extended Mix · Ofenbach, Norma Jean Martine" src="assets/track-5-b25684-light.svg" width="100%" align="absmiddle"></picture></a><br>
-<a href="https://open.spotify.com/track/14QxAfVyMTaTpYvR5z1Mrj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-b25684-dark.svg"><img alt="Cava Sella · L.zwo" src="assets/track-6-b25684-light.svg" width="100%" align="absmiddle"></picture></a>
+<a href="https://open.spotify.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-head-077cde-dark.svg"><img alt="Recently played on Spotify" src="assets/spotify-head-077cde-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/5P4rvjohM7IEd3znZ6ijwY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-0-077cde-dark.svg"><img alt="That&#39;s So True · YORRY" src="assets/track-0-077cde-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4idV4UhKatC5h4Na8dhBQo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-1-077cde-dark.svg"><img alt="Coming Home (feat. Norma Jean Martine) · YouNotUs, Shift K3Y, Norma Jean Martine" src="assets/track-1-077cde-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/0o5wGBkGP0KsQYesmLj9P6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-077cde-dark.svg"><img alt="Baby When The Lights Go Out · Dwin" src="assets/track-2-077cde-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3bK1zVFBKIzYjmptmI4NsJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-077cde-dark.svg"><img alt="Overdrive (feat. Norma Jean Martine) · Ofenbach, Norma Jean Martine" src="assets/track-3-077cde-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/3gXIjiWiJvXZAycQCoCsws"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-4-077cde-dark.svg"><img alt="Walk With Me - Edit · felix jaehn, Shouse" src="assets/track-4-077cde-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/6whv4cMPhgbBCVhhffQP4u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-5-077cde-dark.svg"><img alt="Outta My Head · Hypaton, Norma Jean Martine, Henri PFR" src="assets/track-5-077cde-light.svg" width="100%" align="absmiddle"></picture></a><br>
+<a href="https://open.spotify.com/track/4fLnoXqsxHZFvGKppc7kCr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-6-077cde-dark.svg"><img alt="Cynical · twocolors, Safri Duo, Chris de Sarandy" src="assets/track-6-077cde-light.svg" width="100%" align="absmiddle"></picture></a>
 
 <sub>Listening data and cover art from <a href="https://open.spotify.com">Spotify</a> · times in Europe/Bucharest</sub>
 
@@ -70,7 +70,7 @@
 <sub>click a year, then a month</sub>
 
 <details>
-<summary><b>2027</b> · 224 commits</summary>
+<summary><b>2027</b> · 226 commits</summary>
 <br>
 
 <picture>
@@ -79,7 +79,7 @@
 </picture>
 
 <details>
-<summary>January 2027 · 224 commits</summary>
+<summary>January 2027 · 226 commits</summary>
 <br>
 
 <picture>
